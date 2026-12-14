@@ -1,0 +1,2023 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>صبايا إب لتجميل السيدات | Ibb Sabya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-body: #FAF8F5;
+      --bg-card: #FFFFFF;
+      --bg-soft: #F3EFEA;
+      --gold-primary: #C59B27;
+      --gold-dark: #9E7816;
+      --gold-light: #F7F1E1;
+      --text-main: #231F20;
+      --text-muted: #6E6862;
+      --border-color: #EAE3D9;
+      --shadow-sm: 0 2px 10px rgba(35, 31, 32, 0.04);
+      --shadow-md: 0 8px 24px rgba(197, 155, 39, 0.12);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --whatsapp: #25D366;
+      --danger: #D9534F;
+    }
+
+    body.dark-mode {
+      --bg-body: #141312;
+      --bg-card: #1F1D1B;
+      --bg-soft: #292623;
+      --gold-primary: #D8AF3B;
+      --gold-dark: #B68F24;
+      --gold-light: rgba(216, 175, 59, 0.14);
+      --text-main: #F5F2EE;
+      --text-muted: #A69F98;
+      --border-color: #332F2B;
+      --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.3);
+      --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Cairo', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      background-color: var(--bg-body);
+      color: var(--text-main);
+      padding-bottom: 88px;
+      transition: background-color 0.25s ease, color 0.25s ease;
+      overflow-x: hidden;
+    }
+
+    /* ================= الهيدر العلوي (نفس هيكل فايتالي) ================= */
+    .top-header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border-color);
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .icon-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-soft);
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      position: relative;
+      flex-shrink: 0;
+      transition: transform 0.15s ease, background 0.2s;
+    }
+
+    .icon-btn:active {
+      transform: scale(0.94);
+    }
+
+    .brand-logo-box {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      flex-shrink: 0;
+      text-decoration: none;
+    }
+
+    .brand-logo-img {
+      height: 36px;
+      width: 36px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid var(--gold-primary);
+      display: none;
+    }
+
+    .brand-logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .brand-logo-text .ar {
+      font-weight: 800;
+      font-size: 14px;
+      color: var(--gold-primary);
+    }
+
+    .brand-logo-text .en {
+      font-family: 'Playfair Display', serif;
+      font-size: 10px;
+      color: var(--text-muted);
+      letter-spacing: 0.4px;
+    }
+
+    .search-trigger {
+      flex: 1;
+      height: 40px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      padding: 0 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-muted);
+      font-size: 13px;
+      cursor: pointer;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    .badge-count {
+      position: absolute;
+      top: -5px;
+      right: -5px;
+      background: var(--gold-primary);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+      min-width: 18px;
+      height: 18px;
+      border-radius: 9px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 4px;
+      border: 2px solid var(--bg-card);
+    }
+
+    /* ================= إعلانات نفس أسلوب آيهيرب ================= */
+    .promo-wrapper {
+      padding: 14px 14px 6px;
+    }
+
+    .promo-slider {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      gap: 12px;
+      scrollbar-width: none;
+    }
+
+    .promo-slider::-webkit-scrollbar {
+      display: none;
+    }
+
+    .promo-slide {
+      min-width: 100%;
+      scroll-snap-align: center;
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      background: linear-gradient(135deg, #F8F1E3 0%, #EFE2C6 100%);
+      border: 1px solid rgba(197, 155, 39, 0.3);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    body.dark-mode .promo-slide {
+      background: linear-gradient(135deg, #2A241B 0%, #1F1B15 100%);
+    }
+
+    .promo-content {
+      flex: 1;
+      z-index: 2;
+    }
+
+    .promo-tag {
+      display: inline-block;
+      background: var(--gold-primary);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 20px;
+      margin-bottom: 8px;
+    }
+
+    .promo-title {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    .promo-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+      line-height: 1.5;
+    }
+
+    .promo-btn {
+      background: var(--bg-card);
+      color: var(--gold-dark);
+      border: 1px solid var(--gold-primary);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .promo-img-slot {
+      width: 84px;
+      height: 84px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.65);
+      border: 1.5px dashed var(--gold-primary);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold-dark);
+      font-size: 10px;
+      text-align: center;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .promo-img-slot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .promo-dots {
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .promo-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 4px;
+      background: var(--border-color);
+      transition: all 0.25s;
+    }
+
+    .promo-dot.active {
+      width: 20px;
+      background: var(--gold-primary);
+    }
+
+    /* ================= القوائم الأربع الرئيسية ================= */
+    .categories-bar {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 12px 14px;
+      scrollbar-width: none;
+    }
+
+    .categories-bar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .cat-pill {
+      padding: 9px 15px;
+      border-radius: 14px;
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-color);
+      color: var(--text-main);
+      font-size: 13px;
+      font-weight: 700;
+      white-space: nowrap;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+
+    .cat-pill.active {
+      background: var(--gold-light);
+      border-color: var(--gold-primary);
+      color: var(--gold-dark);
+      box-shadow: 0 3px 10px rgba(197, 155, 39, 0.15);
+    }
+
+    body.dark-mode .cat-pill.active {
+      color: var(--gold-primary);
+    }
+
+    /* ================= عنوان القسم وشبكة المنتجات ================= */
+    .section-header {
+      padding: 4px 14px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .section-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .section-title span {
+      color: var(--gold-primary);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .view-toggle {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-card);
+      color: var(--gold-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      padding: 0 14px;
+    }
+
+    .products-grid.list-view {
+      grid-template-columns: 1fr;
+    }
+
+    .product-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      position: relative;
+      cursor: pointer;
+    }
+
+    .product-card:active {
+      transform: scale(0.98);
+    }
+
+    .product-img-box {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      background: var(--bg-soft);
+      border-radius: var(--radius-sm);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 10px;
+      border: 1px dashed var(--border-color);
+    }
+
+    .product-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border: none;
+    }
+
+    .img-placeholder-ui {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-muted);
+      gap: 6px;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .img-placeholder-ui span {
+      font-size: 11px;
+      opacity: 0.8;
+    }
+
+    .card-actions-float {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      z-index: 3;
+    }
+
+    .float-circle-btn {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid var(--border-color);
+      color: #444;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+
+    .float-circle-btn.fav-active {
+      color: #E0245E;
+      border-color: #E0245E;
+    }
+
+    .product-brand {
+      font-size: 11px;
+      color: var(--gold-dark);
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    body.dark-mode .product-brand {
+      color: var(--gold-primary);
+    }
+
+    .product-name {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.4;
+      margin-bottom: 8px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .product-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-top: auto;
+      padding-top: 6px;
+      border-top: 1px solid var(--bg-soft);
+    }
+
+    .product-price {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .add-quick-btn {
+      background: var(--gold-primary);
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      padding: 6px 10px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    /* ================= شريط التنقل السفلي (4 قوائم متوازنة) ================= */
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 70px;
+      background: var(--bg-card);
+      border-top: 1px solid var(--border-color);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      align-items: center;
+      z-index: 95;
+      padding: 4px 8px;
+      box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.04);
+    }
+
+    .nav-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      color: var(--text-muted);
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      padding: 6px 4px;
+      border-radius: 14px;
+      position: relative;
+      transition: all 0.2s;
+    }
+
+    .nav-item.active {
+      background: var(--gold-light);
+      color: var(--gold-dark);
+    }
+
+    body.dark-mode .nav-item.active {
+      color: var(--gold-primary);
+    }
+
+    .nav-badge {
+      position: absolute;
+      top: 2px;
+      right: 22%;
+      background: var(--danger);
+      color: #fff;
+      font-size: 10px;
+      min-width: 17px;
+      height: 17px;
+      border-radius: 9px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 4px;
+      font-weight: 700;
+    }
+
+    /* ================= النوافذ والصفحات الفرعية مع أزرار رجوع ثابتة ================= */
+    .overlay-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.45);
+      z-index: 110;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+
+    .overlay-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    /* القائمة الجانبية نفس تصميم الصورة المحددة بالأزرق */
+    .side-drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      width: 84%;
+      max-width: 340px;
+      background: var(--bg-card);
+      z-index: 120;
+      transform: translateX(105%);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+      display: flex;
+      flex-direction: column;
+      overflow-y: auto;
+    }
+
+    .side-drawer.open {
+      transform: translateX(0);
+    }
+
+    .drawer-header {
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .drawer-brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 16px;
+      color: var(--gold-primary);
+    }
+
+    .customer-card-box {
+      margin: 14px;
+      padding: 12px 14px;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      background: var(--bg-soft);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+    }
+
+    .customer-info-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .customer-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--gold-light);
+      color: var(--gold-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+    }
+
+    .drawer-list {
+      padding: 4px 14px 24px;
+    }
+
+    .drawer-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 8px;
+      border-bottom: 1px solid var(--bg-soft);
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .drawer-item-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .drawer-icon-pill {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--gold-light);
+      color: var(--gold-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .drawer-divider-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin: 16px 8px 6px;
+      font-weight: 700;
+    }
+
+    /* الصفحات المنبثقة الكاملة (صفحة المنتج، البحث، السلة، حسابي) */
+    .full-modal {
+      position: fixed;
+      inset: 0;
+      background: var(--bg-body);
+      z-index: 130;
+      transform: translateY(100%);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+      display: flex;
+      flex-direction: column;
+      overflow-y: auto;
+    }
+
+    .full-modal.open {
+      transform: translateY(0);
+    }
+
+    .modal-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border-color);
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .back-btn {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border-color);
+      color: var(--text-main);
+      padding: 7px 12px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* صفحة البحث مثل آيهيرب */
+    .iherb-search-bar {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      background: var(--bg-soft);
+      border: 1.5px solid var(--gold-primary);
+      border-radius: 22px;
+      padding: 0 12px;
+      height: 42px;
+      gap: 8px;
+    }
+
+    .iherb-search-bar input {
+      flex: 1;
+      border: none;
+      background: transparent;
+      outline: none;
+      color: var(--text-main);
+      font-size: 14px;
+    }
+
+    .search-section-box {
+      padding: 14px;
+    }
+
+    .search-section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .clear-history-btn {
+      color: var(--gold-dark);
+      background: none;
+      border: none;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .search-row-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 11px 6px;
+      border-bottom: 1px solid var(--border-color);
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .trending-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .trend-chip {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      padding: 6px 12px;
+      border-radius: 18px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* صفحة تفاصيل المنتج والحجز */
+    .detail-body {
+      padding: 16px;
+      padding-bottom: 95px;
+    }
+
+    .detail-img-wrap {
+      width: 100%;
+      max-height: 290px;
+      aspect-ratio: 1 / 1;
+      background: var(--bg-card);
+      border: 1.5px dashed var(--border-color);
+      border-radius: var(--radius-lg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      overflow: hidden;
+    }
+
+    .detail-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .detail-badge {
+      display: inline-block;
+      background: var(--gold-light);
+      color: var(--gold-dark);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .detail-title {
+      font-size: 19px;
+      font-weight: 800;
+      margin-bottom: 8px;
+      line-height: 1.4;
+    }
+
+    .detail-price {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--gold-primary);
+      margin-bottom: 14px;
+    }
+
+    .features-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      margin-bottom: 16px;
+    }
+
+    .features-box h4 {
+      font-size: 14px;
+      margin-bottom: 8px;
+      color: var(--text-main);
+    }
+
+    .features-box ul {
+      padding-right: 18px;
+      color: var(--text-muted);
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    .booking-box {
+      background: var(--gold-light);
+      border: 1px solid var(--gold-primary);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      margin-bottom: 16px;
+    }
+
+    .booking-box h4 {
+      font-size: 14px;
+      color: var(--gold-dark);
+      margin-bottom: 10px;
+    }
+
+    .form-group {
+      margin-bottom: 12px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 5px;
+      color: var(--text-main);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-card);
+      color: var(--text-main);
+      font-size: 13px;
+      outline: none;
+    }
+
+    .sticky-bottom-action {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--bg-card);
+      border-top: 1px solid var(--border-color);
+      padding: 12px 16px;
+      display: flex;
+      gap: 10px;
+      z-index: 135;
+    }
+
+    .btn-primary {
+      flex: 1;
+      background: var(--gold-primary);
+      color: #fff;
+      border: none;
+      border-radius: 14px;
+      padding: 12px 16px;
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .btn-whatsapp {
+      background: var(--whatsapp);
+      color: #fff;
+      border: none;
+      border-radius: 14px;
+      padding: 12px 16px;
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    /* السلة والدفع عبر الكريمي */
+    .cart-item-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 12px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .qty-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-soft);
+      padding: 4px 8px;
+      border-radius: 10px;
+    }
+
+    .qty-btn {
+      width: 24px;
+      height: 24px;
+      border: none;
+      background: var(--bg-card);
+      border-radius: 6px;
+      font-weight: 800;
+      cursor: pointer;
+      color: var(--text-main);
+    }
+
+    .payment-methods {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 10px 0 14px;
+    }
+
+    .pay-option {
+      border: 1.5px solid var(--border-color);
+      background: var(--bg-card);
+      border-radius: 12px;
+      padding: 12px 10px;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .pay-option.selected {
+      border-color: var(--gold-primary);
+      background: var(--gold-light);
+      color: var(--gold-dark);
+    }
+
+    .kuraimi-box {
+      background: var(--bg-card);
+      border: 1px dashed var(--gold-primary);
+      border-radius: 12px;
+      padding: 12px;
+      margin-bottom: 14px;
+      font-size: 13px;
+    }
+
+    .copy-btn {
+      background: var(--gold-primary);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-right: 6px;
+    }
+
+    /* إشعار عائم Toast */
+    .toast-msg {
+      position: fixed;
+      bottom: 85px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #231F20;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 24px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 200;
+      white-space: nowrap;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    }
+
+    .toast-msg.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= الهيدر العلوي ================= -->
+  <header class="top-header">
+    <!-- زر القائمة الجانبية (التأشير الأزرق) -->
+    <button class="icon-btn" onclick="openDrawer()" aria-label="القائمة">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+
+    <!-- مكان شعار متجرك (التأشير الأصفر) -->
+    <div class="brand-logo-box" onclick="resetHome()">
+      <img id="headerLogoImg" class="brand-logo-img" src="" alt="شعار صبايا إب" />
+      <div class="brand-logo-text">
+        <span class="ar">صبايا إب</span>
+        <span class="en">Ibb Sabya</span>
+      </div>
+    </div>
+
+    <!-- شريط البحث في نفس مكانه ويفتح واجهة بحث آيهيرب -->
+    <div class="search-trigger" onclick="openSearchModal()">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <span>ابحثي عن خدمة، مكمل، أو منتج...</span>
+    </div>
+
+    <!-- زر الوضع الليلي -->
+    <button class="icon-btn" onclick="toggleTheme()" aria-label="المظهر">
+      <svg id="themeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--gold-primary)" stroke-width="2.2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+
+    <!-- أيقونة السلة العلوية -->
+    <button class="icon-btn" onclick="openCartModal()" aria-label="السلة">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      <span class="badge-count" id="topCartBadge">0</span>
+    </button>
+  </header>
+
+  <!-- ================= إعلانات بنظام شرائح آيهيرب ================= -->
+  <section class="promo-wrapper">
+    <div class="promo-slider" id="promoSlider" onscroll="updatePromoDots()">
+      <div class="promo-slide">
+        <div class="promo-content">
+          <span class="promo-tag">✨ حجوزات الكوافير</span>
+          <h2 class="promo-title">إطلالة ملكية تليق بكِ</h2>
+          <p class="promo-desc">احجزي موعدك الآن بكل سهولة في قسم الكوافير والعناية بالبشرة والشعر.</p>
+          <button class="promo-btn" onclick="selectCategory('كوافير')">احجزي موعدك ←</button>
+        </div>
+        <div class="promo-img-slot">
+          <!-- ضع رابط صورة الإعلان الأول هنا داخل src -->
+          <img src="" alt="" style="display:none;" onload="this.style.display='block'; this.nextElementSibling.style.display='none';" />
+          <span>مكان صورة<br>الإعلان 1</span>
+        </div>
+      </div>
+
+      <div class="promo-slide">
+        <div class="promo-content">
+          <span class="promo-tag">🌿 عروض الجمال والمكملات</span>
+          <h2 class="promo-title">منتجات أصلية 100%</h2>
+          <p class="promo-desc">تشكيلة مختارة من منتجات العناية، المكملات الغذائية، وأزياء شي إن.</p>
+          <button class="promo-btn" onclick="selectCategory('منتجات الجمال والعناية الشخصية')">تصفحي المنتجات ←</button>
+        </div>
+        <div class="promo-img-slot">
+          <!-- ضع رابط صورة الإعلان الثاني هنا داخل src -->
+          <img src="" alt="" style="display:none;" onload="this.style.display='block'; this.nextElementSibling.style.display='none';" />
+          <span>مكان صورة<br>الإعلان 2</span>
+        </div>
+      </div>
+    </div>
+    <div class="promo-dots" id="promoDots">
+      <div class="promo-dot active"></div>
+      <div class="promo-dot"></div>
+    </div>
+  </section>
+
+  <!-- ================= القوائم الأربع الرئيسية ================= -->
+  <nav class="categories-bar" id="categoriesBar">
+    <button class="cat-pill active" data-cat="الكل" onclick="selectCategory('الكل')">✨ الكل</button>
+    <button class="cat-pill" data-cat="كوافير" onclick="selectCategory('كوافير')">💇‍♀️ كوافير</button>
+    <button class="cat-pill" data-cat="منتجات الجمال والعناية الشخصية" onclick="selectCategory('منتجات الجمال والعناية الشخصية')">💄 الجمال والعناية</button>
+    <button class="cat-pill" data-cat="المكملات" onclick="selectCategory('المكملات')">💊 المكملات</button>
+    <button class="cat-pill" data-cat="منتجات شي إن" onclick="selectCategory('منتجات شي إن')">👗 منتجات شي إن</button>
+  </nav>
+
+  <!-- ================= رأس قسم العرض ================= -->
+  <div class="section-header">
+    <div class="section-title" id="currentCategoryTitle">صبايا إب <span>(20 منتج وخدمة)</span></div>
+    <button class="view-toggle" onclick="toggleGridView()" title="تغيير طريقة العرض">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+    </button>
+  </div>
+
+  <!-- ================= شبكة المنتجات والخدمات ================= -->
+  <main class="products-grid" id="productsGrid"></main>
+
+  <!-- ================= شريط التنقل السفلي (4 أزرار) ================= -->
+  <nav class="bottom-nav">
+    <div class="nav-item active" id="navHome" onclick="resetHome()">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>الرئيسية</span>
+    </div>
+
+    <div class="nav-item" onclick="openDirectWhatsApp()">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span>الواتساب</span>
+    </div>
+
+    <div class="nav-item" onclick="openCartModal()">
+      <span class="nav-badge" id="bottomCartBadge">0</span>
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+      <span>السلة</span>
+    </div>
+
+    <div class="nav-item" id="navAccount" onclick="openAccountModal()">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      <span id="navAccountLabel">حسابي</span>
+    </div>
+  </nav>
+
+  <!-- ================= خلفية التعتيم ================= -->
+  <div class="overlay-backdrop" id="backdrop" onclick="closeAllOverlays()"></div>
+
+  <!-- ================= القائمة الجانبية (نفس تصميم الصورة المؤشرة بالأزرق) ================= -->
+  <aside class="side-drawer" id="sideDrawer">
+    <div class="drawer-header">
+      <div class="drawer-brand">
+        <img id="drawerLogoImg" src="" alt="" style="width:32px;height:32px;border-radius:50%;border:1px solid var(--gold-primary);display:none;" />
+        <span>أقسام صبايا إب</span>
+      </div>
+      <button class="icon-btn" onclick="goBackOrClose()" aria-label="إغلاق">✕</button>
+    </div>
+
+    <!-- بطاقة الزبون الاختيارية -->
+    <div class="customer-card-box" onclick="openAccountModal()">
+      <div class="customer-info-row">
+        <div class="customer-avatar">👤</div>
+        <div>
+          <div id="drawerUserName" style="font-size:14px; font-weight:800;">زائرة صبايا إب</div>
+          <div id="drawerUserPhone" style="font-size:12px; color:var(--text-muted);">اضغطي لتسجيل بياناتك (اختياري)</div>
+        </div>
+      </div>
+      <span>‹</span>
+    </div>
+
+    <div class="drawer-list">
+      <div class="drawer-item" onclick="drawerSelectCat('الكل')">
+        <div class="drawer-item-right">
+          <div class="drawer-icon-pill">✨</div>
+          <span>جميع الأقسام</span>
+        </div>
+        <span>‹</span>
+      </div>
+
+      <div class="drawer-item" onclick="drawerSelectCat('كوافير')">
+        <div class="drawer-item-right">
+          <div class="drawer-icon-pill">💇‍♀️</div>
+          <span>كوافير (حجز المواعيد)</span>
+        </div>
+        <span>‹</span>
+      </div>
+
+      <div class="drawer-item" onclick="drawerSelectCat('منتجات الجمال والعناية الشخصية')">
+        <div class="drawer-item-right">
+          <div class="drawer-icon-pill">💄</div>
+          <span>منتجات الجمال والعناية الشخصية</span>
+        </div>
+        <span>‹</span>
+      </div>
+
+      <div class="drawer-item" onclick="drawerSelectCat('المكملات')">
+        <div class="drawer-item-right">
+          <div class="drawer-icon-pill">💊</div>
+          <span>المكملات الغذائية</span>
+        </div>
+        <span>‹</span>
+      </div>
+
+      <div class="drawer-item" onclick="drawerSelectCat('منتجات شي إن')">
+        <div class="drawer-item-right">
+          <div class="drawer-icon-pill">👗</div>
+          <span>منتجات شي إن (SHEIN)</span>
+        </div>
+        <span>‹</span>
+      </div>
+
+      <div class="drawer-divider-label">تصفح سريع</div>
+
+      <div class="drawer-item" onclick="showFavorites()">
+        <div class="drawer-item-right">
+          <div class="drawer-icon-pill" style="color:#E0245E;">♥</div>
+          <span>المفضلة لدي</span>
+        </div>
+        <span>‹</span>
+      </div>
+
+      <div class="drawer-item" onclick="openCartModal()">
+        <div class="drawer-item-right">
+          <div class="drawer-icon-pill">🛍️</div>
+          <span>سلة المشتريات والحجوزات</span>
+        </div>
+        <span>‹</span>
+      </div>
+
+      <div class="drawer-item" onclick="openDirectWhatsApp()">
+        <div class="drawer-item-right">
+          <div class="drawer-icon-pill" style="color:var(--whatsapp);">💬</div>
+          <span>تواصلي معنا واتساب</span>
+        </div>
+        <span>‹</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ================= نافذة البحث على طريقة آيهيرب ================= -->
+  <section class="full-modal" id="searchModal">
+    <div class="modal-topbar">
+      <button class="back-btn" onclick="goBackOrClose()">→ رجوع</button>
+      <div class="iherb-search-bar">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--gold-primary)" stroke-width="2.3"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="searchInput" placeholder="البحث في صبايا إب..." oninput="handleSearchInput()" />
+        <button id="clearSearchBtn" onclick="clearSearchInput()" style="display:none;border:none;background:none;font-size:16px;color:var(--text-muted);cursor:pointer;">✕</button>
+      </div>
+    </div>
+
+    <div id="searchSuggestionsArea">
+      <div class="search-section-box" id="historyBox">
+        <div class="search-section-head">
+          <span>سجل محفوظات البحث</span>
+          <button class="clear-history-btn" onclick="clearSearchHistory()">مسح</button>
+        </div>
+        <div id="searchHistoryList"></div>
+      </div>
+
+      <div class="search-section-box">
+        <div class="search-section-head">
+          <span>الأكثر رواجاً اليوم</span>
+        </div>
+        <div class="trending-chips">
+          <span class="trend-chip" onclick="quickSearch('بروتين')">بروتين الشعر</span>
+          <span class="trend-chip" onclick="quickSearch('تنظيف بشرة')">تنظيف بشرة</span>
+          <span class="trend-chip" onclick="quickSearch('كولاجين')">كولاجين</span>
+          <span class="trend-chip" onclick="quickSearch('فستان')">فستان شي إن</span>
+          <span class="trend-chip" onclick="quickSearch('مكياج')">مكياج سهرة</span>
+          <span class="trend-chip" onclick="quickSearch('فيتامين')">فيتامينات</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="liveSuggestionsList" style="padding: 0 14px;"></div>
+    <div class="products-grid" id="searchResultsGrid" style="padding-top:12px; padding-bottom:30px;"></div>
+  </section>
+
+  <!-- ================= صفحة تفاصيل المنتج أو خدمة الكوافير ================= -->
+  <section class="full-modal" id="productDetailModal">
+    <div class="modal-topbar">
+      <button class="back-btn" onclick="goBackOrClose()">→ رجوع للمتجر</button>
+      <span style="font-weight:800; font-size:14px;">تفاصيل الاختيار</span>
+      <button class="icon-btn" id="detailFavBtn" onclick="toggleDetailFav()">♡</button>
+    </div>
+
+    <div class="detail-body" id="detailContentArea"></div>
+
+    <div class="sticky-bottom-action">
+      <button class="btn-primary" id="detailAddBtn" onclick="confirmAddFromDetail()">إضافة إلى السلة</button>
+      <button class="btn-whatsapp" onclick="orderSingleViaWhatsApp()">طلب سريع واتساب</button>
+    </div>
+  </section>
+
+  <!-- ================= صفحة السلة والدفع عبر الكريمي ================= -->
+  <section class="full-modal" id="cartModal">
+    <div class="modal-topbar">
+      <button class="back-btn" onclick="goBackOrClose()">→ رجوع</button>
+      <span style="font-weight:800; font-size:15px;">السلة وإتمام الحجز / الشراء</span>
+      <button class="clear-history-btn" onclick="clearCart()">إفراغ</button>
+    </div>
+
+    <div style="padding:14px; padding-bottom:100px;">
+      <div id="cartItemsList"></div>
+
+      <div id="checkoutSection" style="display:none; margin-top:16px;">
+        <div class="features-box">
+          <h4>بيانات التوصيل أو الحجز</h4>
+          <div class="form-group">
+            <label>الاسم الكامل</label>
+            <input type="text" id="orderName" class="form-control" placeholder="اكتبي اسمك هنا" />
+          </div>
+          <div class="form-group">
+            <label>رقم الجوال / الواتساب</label>
+            <input type="tel" id="orderPhone" class="form-control" placeholder="77XXXXXXX" />
+          </div>
+          <div class="form-group">
+            <label>العنوان في إب أو ملاحظات إضافية</label>
+            <input type="text" id="orderNotes" class="form-control" placeholder="مثال: إب - شارع تعز / أو ملاحظة على الحجز" />
+          </div>
+
+          <h4 style="margin-top:14px;">طريقة الدفع</h4>
+          <div class="payment-methods">
+            <div class="pay-option selected" id="payCash" onclick="selectPayment('الدفع عند الاستلام / الحضور')">
+              💵 عند الاستلام / الحضور
+            </div>
+            <div class="pay-option" id="payKuraimi" onclick="selectPayment('التحويل عبر الكريمي')">
+              🏦 بنك الكريمي
+            </div>
+          </div>
+
+          <!-- تفاصيل الدفع عبر الكريمي -->
+          <div class="kuraimi-box" id="kuraimiDetailsBox" style="display:none;">
+            <div style="font-weight:800; color:var(--gold-dark); margin-bottom:6px;">بيانات التحويل عبر بنك الكريمي:</div>
+            <div style="margin-bottom:6px;">
+              رقم الحساب (ريال يمني): <strong id="kuraimiAccNum">ضع_رقم_حساب_الكريمي_هنا</strong>
+              <button class="copy-btn" onclick="copyKuraimi()">نسخ</button>
+            </div>
+            <div style="font-size:12px; color:var(--text-muted);">
+              بعد التحويل، اضغطي على زر إرسال الطلب بالأسفل لإرسال الفاتورة وإشعار التحويل عبر الواتساب لتأكيد الحجز أو الشحن فوراً.
+            </div>
+          </div>
+
+          <div style="display:flex; justify-content:space-between; align-items:center; padding-top:10px; border-top:1px solid var(--border-color); font-size:16px; font-weight:800;">
+            <span>الإجمالي الكلي:</span>
+            <span id="cartTotalDisplay" style="color:var(--gold-primary);">0 ر.ي</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sticky-bottom-action" id="cartFooterAction" style="display:none;">
+      <button class="btn-whatsapp" style="flex:1;" onclick="submitOrderWhatsApp()">
+        إرسال الطلب والحجز عبر الواتساب ✓
+      </button>
+    </div>
+  </section>
+
+  <!-- ================= صفحة تسجيل الزبون الاختياري (حسابي) ================= -->
+  <section class="full-modal" id="accountModal">
+    <div class="modal-topbar">
+      <button class="back-btn" onclick="goBackOrClose()">→ رجوع</button>
+      <span style="font-weight:800; font-size:15px;">حساب الزبون (اختياري)</span>
+      <div style="width:50px;"></div>
+    </div>
+
+    <div style="padding:18px;">
+      <div class="features-box">
+        <h4>أهلاً بكِ في متجر صبايا إب ✨</h4>
+        <p style="font-size:13px; color:var(--text-muted); margin-bottom:14px; line-height:1.6;">
+          تسجيل بياناتك هنا <strong>اختياري تماماً</strong>؛ يساعدك على حفظ اسمك ورقمك لتسهيل الحجز والطلب في المرات القادمة دون الحاجة لإعادة كتابتها.
+        </p>
+        <div class="form-group">
+          <label>الاسم</label>
+          <input type="text" id="accNameInput" class="form-control" placeholder="أدخلي اسمك" />
+        </div>
+        <div class="form-group">
+          <label>رقم الجوال</label>
+          <input type="tel" id="accPhoneInput" class="form-control" placeholder="77XXXXXXX" />
+        </div>
+        <div class="form-group">
+          <label>العنوان المفضل (اختياري)</label>
+          <input type="text" id="accAddressInput" class="form-control" placeholder="إب - الحي أو الشارع" />
+        </div>
+        <button class="btn-primary" style="width:100%; margin-top:8px;" onclick="saveCustomerAccount()">حفظ البيانات</button>
+        <button class="back-btn" style="width:100%; justify-content:center; margin-top:10px;" onclick="goBackOrClose()">متابعة التصفح بدون تسجيل</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- إشعار عائم -->
+  <div class="toast-msg" id="toastBox"></div>
+
+  <script>
+    /* =====================================================================
+       1. إعدادات المتجر الأساسية (عدل رقم الواتساب والشعار وحساب الكريمي هنا)
+       ===================================================================== */
+    const STORE_CONFIG = {
+      whatsappNumber: "967770000000", // ضع رقم الواتساب هنا بصيغة دولية بدون +
+      logoUrl: "", // ضع رابط صورة شعار "صبايا إب" هنا ليظهر في الهيدر والقائمة
+      kuraimiAccount: "123456789", // ضع رقم حساب الكريمي هنا
+      currency: "ر.ي"
+    };
+
+    /* =====================================================================
+       2. قائمة المنتجات والخدمات (كل عنصر في سطر واحد لسهولة التعديل وإضافة الصور)
+       ===================================================================== */
+    const PRODUCTS = [
+      // --- القسم الأول: كوافير (5 خدمات حجز) ---
+      { id: 1, brand: "كوافير صبايا إب", name: "باقة مكياج سهرة ملكي مع رموش", price: 15000, category: "كوافير", img: "", features: ["تجهيز كامل للبشرة قبل المكياج", "ثبات عالي يدوم طوال المناسبة", "شامل تركيب الرموش وتنسيق الإطلالة"] },
+      { id: 2, brand: "كوافير صبايا إب", name: "جلسة بروتين ومعالجة الشعر المتكاملة", price: 25000, category: "كوافير", img: "", features: ["فرد وتنعيم طبيعي للشعر", "خالي من الفورمالين الضار", "يمنح الشعر لمعاناً وانسيابية فائقة"] },
+      { id: 3, brand: "كوافير صبايا إب", name: "تنظيف بشرة عميق بالبخار والماسكات", price: 8000, category: "كوافير", img: "", features: ["إزالة الرؤوس السوداء والشوائب", "ترطيب وتغذية عميقة للبشرة", "جلسة استرخاء ونضارة فورية"] },
+      { id: 4, brand: "كوافير صبايا إب", name: "تسريحة شعر عرائسي / مناسبات خاصة", price: 12000, category: "كوافير", img: "", features: ["أحدث موديلات التساريح العصرية", "حماية الشعر من الحرارة", "تثبيت احترافي طوال اليوم"] },
+      { id: 5, brand: "كوافير صبايا إب", name: "صبغة شعر وخصلات هادئة مع حمام زيت", price: 18000, category: "كوافير", img: "", features: ["ألوان عصرية ثابتة وجذابة", "حماية ألياف الشعر أثناء الصبغ", "يشمل جلسة ترطيب وحمام زيت"] },
+
+      // --- القسم الثاني: منتجات الجمال والعناية الشخصية (5 منتجات) ---
+      { id: 6, brand: "العناية بالبشرة", name: "سيروم فيتامين سي النقي لنضارة الوجه", price: 6500, category: "منتجات الجمال والعناية الشخصية", img: "", features: ["يوحد لون البشرة ويقلل التصبغات", "سريع الامتصاص ومناسب لجميع البشرات", "عبوة محكمة للحفاظ على فعالية السيروم"] },
+      { id: 7, brand: "مكياج", name: "بخاخ مثبت مكياج مطفي يدوم 16 ساعة", price: 5500, category: "منتجات الجمال والعناية الشخصية", img: "", features: ["ثبات وإشراقة تدوم طويلاً", "مقاوم للتعرق والرطوبة", "تركيبة لطيفة لا تسد المسام"] },
+      { id: 8, brand: "العناية بالشعر", name: "زيت الأرغان المغربي الأصلي للشعر", price: 7000, category: "منتجات الجمال والعناية الشخصية", img: "", features: ["يعالج التقصف والجفاف", "يمنح نعومة ولمعاناً طبيعياً", "مناسب للاستخدام اليومي وبعد الاستشوار"] },
+      { id: 9, brand: "العناية بالجسم", name: "مجموعة مقشر ومرطب الجسم برائحة الفانيليا", price: 8500, category: "منتجات الجمال والعناية الشخصية", img: "", features: ["يزيل الجلد الميت بلطف", "ترطيب عميق يدوم 24 ساعة", "رائحة هادئة وجذابة"] },
+      { id: 10, brand: "العناية بالبشرة", name: "غسول رغوي لطيف بالهيالورونيك أسيد", price: 4800, category: "منتجات الجمال والعناية الشخصية", img: "", features: ["ينظف البشرة بعمق دون جفاف", "يحافظ على توازن رطوبة البشرة", "مناسب للاستخدام الصباحي والمسائي"] },
+
+      // --- القسم الثالث: المكملات (5 منتجات) ---
+      { id: 11, brand: "كاليفورنيا جولد", name: "بيوتين 10,000 مكجم لصحة الشعر والأظافر", price: 9500, category: "المكملات", img: "", features: ["يدعم كثافة الشعر وقوة الأظافر", "60 كبسولة نباتية", "خالي من الجلوتين والمكونات المعدلة"] },
+      { id: 12, brand: "ناو فودز", name: "كولاجين بحري متحلل مع حمض الهيالورونيك", price: 14500, category: "المكملات", img: "", features: ["يعزز مرونة ونضارة البشرة", "سريع الامتصاص والذوبان", "يدعم صحة الشعر والمفاصل"] },
+      { id: 13, brand: "جارو فورميلاز", name: "فولات الميثيل النباتية 400 مكجم، 60 كبسولة", price: 8200, category: "المكملات", img: "", features: ["الصيغة النشطة عالية الامتصاص", "يدعم الطاقة وصحة الخلايا", "مناسب للنباتيين"] },
+      { id: 14, brand: "دكتورز بيست", name: "فيتامين ب المركب النشط كلياً، 30 كبسولة", price: 7800, category: "المكملات", img: "", features: ["يدعم النشاط والحيوية اليومية", "تركيبة نشطة جاهزة للامتصاص", "خالي من الجلوتين"] },
+      { id: 15, brand: "ناو فودز", name: "أوميغا 3 زيت السمك النقي، 100 كبسولة", price: 11000, category: "المكملات", img: "", features: ["يدعم صحة القلب والبشرة والمناعة", "نقي ومقطر جزيئياً", "سهل البلع بدون طعم مزعج"] },
+
+      // --- القسم الرابع: منتجات شي إن (5 منتجات) ---
+      { id: 16, brand: "SHEIN Modely", name: "فستان سهرة ناعم بقصة أنيقة ولون هادئ", price: 19500, category: "منتجات شي إن", img: "", features: ["قماش فاخر ومريح في اللبس", "تصميم عصري يناسب المناسبات", "متوفر بمقاسات متعددة"] },
+      { id: 17, brand: "SHEIN Bags", name: "حقيبة يد نسائية عصرية بإطار ذهبي", price: 8800, category: "منتجات شي إن", img: "", features: ["تصميم أنيق يناسب الخروج والمناسبات", "حزام كتف قابل للتعديل", "جودة عالية وتشطيب متقن"] },
+      { id: 18, brand: "SHEIN", name: "طقم إكسسوارات مطلي بالذهب (عقد وأقراط)", price: 4200, category: "منتجات شي إن", img: "", features: ["لمعة ذهبية هادئة وجذابة", "خفيف الوزن ومريح", "يأتي في علبة أنيقة"] },
+      { id: 19, brand: "SHEIN Cozy", name: "طقم بيجاما قطنية ناعمة مكون من قطعتين", price: 9200, category: "منتجات شي إن", img: "", features: ["قطن ناعم ومريح طوال اليوم", "ألوان هادئة ثابتة مع الغسيل", "قصة مريحة وعصرية"] },
+      { id: 20, brand: "SHEIN Shoes", name: "حذاء كعب منخفض أنيق ومريح للمناسبات", price: 11500, category: "منتجات شي إن", img: "", features: ["تصميم عصري مريح للمشي", "نعل ثابت وجودة ممتازة", "يناسب الفساتين والملابس الرسمية"] }
+    ];
+
+    /* =====================================================================
+       3. حالة التطبيق والتخزين المحلي
+       ===================================================================== */
+    let currentCategory = "الكل";
+    let isListView = false;
+    let cart = JSON.parse(localStorage.getItem("sabya_cart") || "[]");
+    let favorites = JSON.parse(localStorage.getItem("sabya_favs") || "[]");
+    let searchHistory = JSON.parse(localStorage.getItem("sabya_search_hist") || '["بروتين الشعر", "سيروم فيتامين سي", "كولاجين"]');
+    let customerData = JSON.parse(localStorage.getItem("sabya_customer") || '{"name":"","phone":"","address":""}');
+    let selectedPaymentMethod = "الدفع عند الاستلام / الحضور";
+    let activeProductId = null;
+
+    /* =====================================================================
+       4. التهيئة الأولية عند فتح المتجر
+       ===================================================================== */
+    window.addEventListener("DOMContentLoaded", () => {
+      // تطبيق الشعار إن وُجد رابط
+      if (STORE_CONFIG.logoUrl) {
+        const hImg = document.getElementById("headerLogoImg");
+        const dImg = document.getElementById("drawerLogoImg");
+        hImg.src = STORE_CONFIG.logoUrl;
+        hImg.style.display = "block";
+        dImg.src = STORE_CONFIG.logoUrl;
+        dImg.style.display = "block";
+      }
+
+      document.getElementById("kuraimiAccNum").textContent = STORE_CONFIG.kuraimiAccount;
+      syncCustomerUI();
+      updateCartBadges();
+      renderProducts(PRODUCTS);
+    });
+
+    /* =====================================================================
+       5. إدارة أزرار الرجوع والإغلاق بسلاسة (دعم زر رجوع الهاتف والمتصفح)
+       ===================================================================== */
+    function pushModalState(modalName) {
+      history.pushState({ modal: modalName }, "", "#" + modalName);
+    }
+
+    function goBackOrClose() {
+      if (history.state && history.state.modal) {
+        history.back();
+      } else {
+        closeAllOverlays();
+      }
+    }
+
+    window.addEventListener("popstate", () => {
+      closeAllOverlays();
+    });
+
+    function closeAllOverlays() {
+      document.getElementById("backdrop").classList.remove("open");
+      document.getElementById("sideDrawer").classList.remove("open");
+      document.getElementById("searchModal").classList.remove("open");
+      document.getElementById("productDetailModal").classList.remove("open");
+      document.getElementById("cartModal").classList.remove("open");
+      document.getElementById("accountModal").classList.remove("open");
+    }
+
+    /* =====================================================================
+       6. عرض المنتجات والأقسام
+       ===================================================================== */
+    function selectCategory(cat) {
+      currentCategory = cat;
+      document.querySelectorAll(".cat-pill").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.cat === cat);
+      });
+
+      const filtered = cat === "الكل" ? PRODUCTS : PRODUCTS.filter(p => p.category === cat);
+      const label = cat === "الكل" ? "صبايا إب" : cat;
+      document.getElementById("currentCategoryTitle").innerHTML = `${label} <span>(${filtered.length})</span>`;
+      renderProducts(filtered);
+    }
+
+    function drawerSelectCat(cat) {
+      closeAllOverlays();
+      selectCategory(cat);
+      window.scrollTo({ top: 180, behavior: "smooth" });
+    }
+
+    function resetHome() {
+      closeAllOverlays();
+      selectCategory("الكل");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function toggleGridView() {
+      isListView = !isListView;
+      document.getElementById("productsGrid").classList.toggle("list-view", isListView);
+    }
+
+    function renderProducts(list, containerId = "productsGrid") {
+      const grid = document.getElementById(containerId);
+      if (!list.length) {
+        grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:30px;color:var(--text-muted);">لا توجد عناصر مطابقة حالياً.</div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map(item => {
+        const isFav = favorites.includes(item.id);
+        const isService = item.category === "كوافير";
+        const imgHtml = item.img
+          ? `<img src="${item.img}" alt="${item.name}" loading="lazy" />`
+          : `<div class="img-placeholder-ui">
+               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--gold-primary)" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+               <span>مكان الصورة</span>
+             </div>`;
+
+        return `
+          <div class="product-card" onclick="openProductDetail(${item.id})">
+            <div class="product-img-box">
+              ${imgHtml}
+              <div class="card-actions-float" onclick="event.stopPropagation()">
+                <button class="float-circle-btn ${isFav ? 'fav-active' : ''}" onclick="toggleFav(${item.id})" aria-label="مفضلة">
+                  ${isFav ? '♥' : '♡'}
+                </button>
+              </div>
+            </div>
+            <div>
+              <div class="product-brand">${item.brand}</div>
+              <div class="product-name">${item.name}</div>
+            </div>
+            <div class="product-footer" onclick="event.stopPropagation()">
+              <div class="product-price">${item.price.toLocaleString()} ${STORE_CONFIG.currency}</div>
+              <button class="add-quick-btn" onclick="${isService ? `openProductDetail(${item.id})` : `addToCart(${item.id})`}">
+                ${isService ? 'حجز موعد' : '+ للسلة'}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    /* =====================================================================
+       7. صفحة تفاصيل المنتج أو خدمة الكوافير
+       ===================================================================== */
+    function openProductDetail(id) {
+      const item = PRODUCTS.find(p => p.id === id);
+      if (!item) return;
+      activeProductId = id;
+
+      const isService = item.category === "كوافير";
+      const isFav = favorites.includes(item.id);
+      document.getElementById("detailFavBtn").textContent = isFav ? "♥" : "♡";
+      document.getElementById("detailFavBtn").style.color = isFav ? "#E0245E" : "inherit";
+
+      const imgHtml = item.img
+        ? `<img src="${item.img}" alt="${item.name}" />`
+        : `<div class="img-placeholder-ui">
+             <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="var(--gold-primary)" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+             <span>صورة المنتج / الخدمة (تُضاف من الكود)</span>
+           </div>`;
+
+      const bookingHtml = isService ? `
+        <div class="booking-box">
+          <h4>📅 حددي موعد الحجز المناسب لكِ</h4>
+          <div class="form-group">
+            <label>التاريخ المفضل</label>
+            <input type="date" id="bookingDateInput" class="form-control" />
+          </div>
+          <div class="form-group" style="margin-bottom:0;">
+            <label>الفترة / الوقت المناسب</label>
+            <select id="bookingTimeInput" class="form-control">
+              <option value="صباحاً (9:00 - 12:00)">صباحاً (9:00 - 12:00)</option>
+              <option value="ظهراً (12:00 - 3:00)">ظهراً (12:00 - 3:00)</option>
+              <option value="عصراً (3:00 - 6:00)" selected>عصراً (3:00 - 6:00)</option>
+              <option value="مساءً (6:00 - 9:00)">مساءً (6:00 - 9:00)</option>
+            </select>
+          </div>
+        </div>
+      ` : "";
+
+      document.getElementById("detailContentArea").innerHTML = `
+        <div class="detail-img-wrap">${imgHtml}</div>
+        <span class="detail-badge">${item.category} • ${item.brand}</span>
+        <h1 class="detail-title">${item.name}</h1>
+        <div class="detail-price">${item.price.toLocaleString()} ${STORE_CONFIG.currency}</div>
+        ${bookingHtml}
+        <div class="features-box">
+          <h4>المميزات والتفاصيل:</h4>
+          <ul>
+            ${item.features.map(f => `<li>${f}</li>`).join("")}
+          </ul>
+        </div>
+      `;
+
+      document.getElementById("detailAddBtn").textContent = isService ? "تأكيد وإضافة الحجز للسلة" : "إضافة إلى السلة";
+      document.getElementById("productDetailModal").classList.add("open");
+      pushModalState("product");
+    }
+
+    function toggleDetailFav() {
+      if (!activeProductId) return;
+      toggleFav(activeProductId);
+      const isFav = favorites.includes(activeProductId);
+      document.getElementById("detailFavBtn").textContent = isFav ? "♥" : "♡";
+      document.getElementById("detailFavBtn").style.color = isFav ? "#E0245E" : "inherit";
+    }
+
+    function confirmAddFromDetail() {
+      const item = PRODUCTS.find(p => p.id === activeProductId);
+      if (!item) return;
+
+      let bookingInfo = "";
+      if (item.category === "كوافير") {
+        const d = document.getElementById("bookingDateInput")?.value || "غير محدد";
+        const t = document.getElementById("bookingTimeInput")?.value || "";
+        bookingInfo = `موعد: ${d} (${t})`;
+      }
+
+      addToCart(item.id, bookingInfo);
+      goBackOrClose();
+    }
+
+    function orderSingleViaWhatsApp() {
+      const item = PRODUCTS.find(p => p.id === activeProductId);
+      if (!item) return;
+
+      let extra = "";
+      if (item.category === "كوافير") {
+        const d = document.getElementById("bookingDateInput")?.value || "غير محدد";
+        const t = document.getElementById("bookingTimeInput")?.value || "";
+        extra = `\n📅 *موعد الحجز:* ${d} - ${t}`;
+      }
+
+      const msg = `مرحباً صبايا إب ✨\nأرغب في طلب / حجز:\n• *${item.name}*\n• السعر: ${item.price.toLocaleString()} ${STORE_CONFIG.currency}${extra}`;
+      window.open(`https://wa.me/${STORE_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`, "_blank");
+    }
+
+    /* =====================================================================
+       8. نظام البحث الشبيه بآيهيرب
+       ===================================================================== */
+    function openSearchModal() {
+      document.getElementById("searchModal").classList.add("open");
+      renderSearchHistory();
+      setTimeout(() => document.getElementById("searchInput").focus(), 200);
+      pushModalState("search");
+    }
+
+    function handleSearchInput() {
+      const q = document.getElementById("searchInput").value.trim();
+      document.getElementById("clearSearchBtn").style.display = q ? "block" : "none";
+
+      const suggestionsArea = document.getElementById("searchSuggestionsArea");
+      const liveList = document.getElementById("liveSuggestionsList");
+      const resultsGrid = document.getElementById("searchResultsGrid");
+
+      if (!q) {
+        suggestionsArea.style.display = "block";
+        liveList.innerHTML = "";
+        resultsGrid.innerHTML = "";
+        return;
+      }
+
+      suggestionsArea.style.display = "none";
+      const matches = PRODUCTS.filter(p =>
+        p.name.includes(q) || p.brand.includes(q) || p.category.includes(q) || p.features.some(f => f.includes(q))
+      );
+
+      liveList.innerHTML = matches.slice(0, 4).map(m => `
+        <div class="search-row-item" onclick="selectSearchSuggestion('${m.name}')">
+          <span>🔍 ${m.name}</span>
+          <span style="color:var(--text-muted);">↖</span>
+        </div>
+      `).join("");
+
+      renderProducts(matches, "searchResultsGrid");
+    }
+
+    function selectSearchSuggestion(text) {
+      document.getElementById("searchInput").value = text;
+      saveToSearchHistory(text);
+      handleSearchInput();
+    }
+
+    function quickSearch(term) {
+      document.getElementById("searchInput").value = term;
+      saveToSearchHistory(term);
+      handleSearchInput();
+    }
+
+    function clearSearchInput() {
+      document.getElementById("searchInput").value = "";
+      handleSearchInput();
+    }
+
+    function saveToSearchHistory(term) {
+      if (!term) return;
+      searchHistory = [term, ...searchHistory.filter(t => t !== term)].slice(0, 6);
+      localStorage.setItem("sabya_search_hist", JSON.stringify(searchHistory));
+      renderSearchHistory();
+    }
+
+    function renderSearchHistory() {
+      const box = document.getElementById("searchHistoryList");
+      const wrapper = document.getElementById("historyBox");
+      if (!searchHistory.length) {
+        wrapper.style.display = "none";
+        return;
+      }
+      wrapper.style.display = "block";
+      box.innerHTML = searchHistory.map(term => `
+        <div class="search-row-item" onclick="quickSearch('${term}')">
+          <span>🕒 ${term}</span>
+          <span style="color:var(--text-muted);font-size:12px;">بحث</span>
+        </div>
+      `).join("");
+    }
+
+    function clearSearchHistory() {
+      searchHistory = [];
+      localStorage.setItem("sabya_search_hist", "[]");
+      renderSearchHistory();
+    }
+
+    /* =====================================================================
+       9. السلة والدفع عبر الكريمي وإرسال الطلب واتساب
+       ===================================================================== */
+    function addToCart(id, note = "") {
+      const item = PRODUCTS.find(p => p.id === id);
+      if (!item) return;
+
+      const existing = cart.find(c => c.id === id && c.note === note);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ id: item.id, name: item.name, price: item.price, category: item.category, qty: 1, note });
+      }
+
+      saveCart();
+      showToast("تمت الإضافة إلى السلة بنجاح ✓");
+    }
+
+    function saveCart() {
+      localStorage.setItem("sabya_cart", JSON.stringify(cart));
+      updateCartBadges();
+    }
+
+    function updateCartBadges() {
+      const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById("topCartBadge").textContent = totalQty;
+      document.getElementById("bottomCartBadge").textContent = totalQty;
+    }
+
+    function openCartModal() {
+      closeAllOverlays();
+      renderCartItems();
+      document.getElementById("cartModal").classList.add("open");
+      pushModalState("cart");
+    }
+
+    function renderCartItems() {
+      const container = document.getElementById("cartItemsList");
+      const checkout = document.getElementById("checkoutSection");
+      const footer = document.getElementById("cartFooterAction");
+
+      if (!cart.length) {
+        container.innerHTML = `
+          <div style="text-align:center; padding:50px 20px; color:var(--text-muted);">
+            <div style="font-size:40px; margin-bottom:10px;">🛍️</div>
+            <div style="font-weight:800; font-size:16px; color:var(--text-main); margin-bottom:6px;">سلتك فارغة حالياً</div>
+            <p style="font-size:13px;">تصفحي خدمات الكوافير ومنتجات الجمال والمكملات وأضيفي ما يناسبك.</p>
+          </div>`;
+        checkout.style.display = "none";
+        footer.style.display = "none";
+        return;
+      }
+
+      checkout.style.display = "block";
+      footer.style.display = "flex";
+
+      let total = 0;
+      container.innerHTML = cart.map((item, idx) => {
+        total += item.price * item.qty;
+        return `
+          <div class="cart-item-card">
+            <div style="flex:1;">
+              <div style="font-size:11px; color:var(--gold-dark); font-weight:700;">${item.category}</div>
+              <div style="font-size:14px; font-weight:800;">${item.name}</div>
+              ${item.note ? `<div style="font-size:11px; color:var(--text-muted); margin-top:2px;">${item.note}</div>` : ''}
+              <div style="font-size:13px; font-weight:700; color:var(--gold-primary); margin-top:4px;">
+                ${(item.price * item.qty).toLocaleString()} ${STORE_CONFIG.currency}
+              </div>
+            </div>
+            <div class="qty-controls">
+              <button class="qty-btn" onclick="changeQty(${idx}, -1)">-</button>
+              <span style="font-weight:800; font-size:13px;">${item.qty}</span>
+              <button class="qty-btn" onclick="changeQty(${idx}, 1)">+</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      document.getElementById("cartTotalDisplay").textContent = `${total.toLocaleString()} ${STORE_CONFIG.currency}`;
+
+      // تعبئة بيانات الزبون المحفوظة تلقائياً إن وجدت
+      if (customerData.name && !document.getElementById("orderName").value) {
+        document.getElementById("orderName").value = customerData.name;
+      }
+      if (customerData.phone && !document.getElementById("orderPhone").value) {
+        document.getElementById("orderPhone").value = customerData.phone;
+      }
+      if (customerData.address && !document.getElementById("orderNotes").value) {
+        document.getElementById("orderNotes").value = customerData.address;
+      }
+    }
+
+    function changeQty(index, delta) {
+      cart[index].qty += delta;
+      if (cart[index].qty <= 0) {
+        cart.splice(index, 1);
+      }
+      saveCart();
+      renderCartItems();
+    }
+
+    function clearCart() {
+      cart = [];
+      saveCart();
+      renderCartItems();
+    }
+
+    function selectPayment(method) {
+      selectedPaymentMethod = method;
+      document.getElementById("payCash").classList.toggle("selected", method.includes("الاستلام"));
+      document.getElementById("payKuraimi").classList.toggle("selected", method.includes("الكريمي"));
+      document.getElementById("kuraimiDetailsBox").style.display = method.includes("الكريمي") ? "block" : "none";
+    }
+
+    function copyKuraimi() {
+      navigator.clipboard?.writeText(STORE_CONFIG.kuraimiAccount);
+      showToast("تم نسخ رقم حساب الكريمي ✓");
+    }
+
+    function submitOrderWhatsApp() {
+      if (!cart.length) return;
+      const name = document.getElementById("orderName").value.trim() || "عميلة صبايا إب";
+      const phone = document.getElementById("orderPhone").value.trim() || "غير محدد";
+      const notes = document.getElementById("orderNotes").value.trim() || "لا يوجد";
+
+      let total = 0;
+      const itemsText = cart.map((c, i) => {
+        const sub = c.price * c.qty;
+        total += sub;
+        return `${i + 1}. ${c.name} (${c.qty}×) = ${sub.toLocaleString()} ${STORE_CONFIG.currency}${c.note ? ` [${c.note}]` : ''}`;
+      }).join("\n");
+
+      const message =
+`✨ *طلب / حجز جديد - متجر صبايا إب* ✨
+━━━━━━━━━━━━━━
+👤 *الاسم:* ${name}
+📱 *الجوال:* ${phone}
+📍 *العنوان/ملاحظات:* ${notes}
+💳 *طريقة الدفع:* ${selectedPaymentMethod}
+━━━━━━━━━━━━━━
+🛍️ *التفاصيل:*
+${itemsText}
+━━━━━━━━━━━━━━
+💰 *الإجمالي:* ${total.toLocaleString()} ${STORE_CONFIG.currency}`;
+
+      window.open(`https://wa.me/${STORE_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`, "_blank");
+    }
+
+    /* =====================================================================
+       10. حساب الزبون الاختياري والمفضلة والقائمة الجانبية
+       ===================================================================== */
+    function openAccountModal() {
+      closeAllOverlays();
+      document.getElementById("accNameInput").value = customerData.name || "";
+      document.getElementById("accPhoneInput").value = customerData.phone || "";
+      document.getElementById("accAddressInput").value = customerData.address || "";
+      document.getElementById("accountModal").classList.add("open");
+      pushModalState("account");
+    }
+
+    function saveCustomerAccount() {
+      customerData = {
+        name: document.getElementById("accNameInput").value.trim(),
+        phone: document.getElementById("accPhoneInput").value.trim(),
+        address: document.getElementById("accAddressInput").value.trim()
+      };
+      localStorage.setItem("sabya_customer", JSON.stringify(customerData));
+      syncCustomerUI();
+      showToast("تم حفظ بياناتك بنجاح ✓");
+      goBackOrClose();
+    }
+
+    function syncCustomerUI() {
+      const label = document.getElementById("navAccountLabel");
+      const dName = document.getElementById("drawerUserName");
+      const dPhone = document.getElementById("drawerUserPhone");
+
+      if (customerData.name) {
+        label.textContent = customerData.name.split(" ")[0];
+        dName.textContent = customerData.name;
+        dPhone.textContent = customerData.phone ? `الجوال: ${customerData.phone}` : "مسجلة في صبايا إب";
+      } else {
+        label.textContent = "حسابي";
+        dName.textContent = "زائرة صبايا إب";
+        dPhone.textContent = "اضغطي لتسجيل بياناتك (اختياري)";
+      }
+    }
+
+    function toggleFav(id) {
+      if (favorites.includes(id)) {
+        favorites = favorites.filter(f => f !== id);
+        showToast("تمت الإزالة من المفضلة");
+      } else {
+        favorites.push(id);
+        showToast("تمت الإضافة للمفضلة ♥");
+      }
+      localStorage.setItem("sabya_favs", JSON.stringify(favorites));
+      selectCategory(currentCategory);
+    }
+
+    function showFavorites() {
+      closeAllOverlays();
+      const favList = PRODUCTS.filter(p => favorites.includes(p.id));
+      document.getElementById("currentCategoryTitle").innerHTML = `المفضلة لدي <span>(${favList.length})</span>`;
+      renderProducts(favList);
+    }
+
+    function openDrawer() {
+      document.getElementById("backdrop").classList.add("open");
+      document.getElementById("sideDrawer").classList.add("open");
+      pushModalState("drawer");
+    }
+
+    function openDirectWhatsApp() {
+      const msg = "مرحباً متجر صبايا إب ✨ لدي استفسار بخصوص خدماتكم ومنتجاتكم.";
+      window.open(`https://wa.me/${STORE_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`, "_blank");
+    }
+
+    function toggleTheme() {
+      document.body.classList.toggle("dark-mode");
+    }
+
+    function updatePromoDots() {
+      const slider = document.getElementById("promoSlider");
+      const index = Math.round(slider.scrollLeft / slider.offsetWidth);
+      const dots = document.querySelectorAll(".promo-dot");
+      dots.forEach((d, i) => d.classList.toggle("active", Math.abs(index) === i));
+    }
+
+    function showToast(text) {
+      const t = document.getElementById("toastBox");
+      t.textContent = text;
+      t.classList.add("show");
+      setTimeout(() => t.classList.remove("show"), 2200);
+    }
+  </script>
+</body>
+</html>
