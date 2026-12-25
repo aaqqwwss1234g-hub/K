@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>صبايا إب لتجميل السيدات | Ibb Sabya</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Tajawal', 'sans-serif'] },
+          colors: {
+            gold: { 50: '#FBF7EB', 100: '#F5E9C8', 200: '#EAD190', 300: '#DFB958', 400: '#D4A537', 500: '#C89B3C', 600: '#A67D28', 700: '#825F1C', 800: '#5E4414' },
+            cream: { 50: '#FEFCF9', 100: '#FBF8F3', 200: '#F3ECE0', 300: '#E6DAC6' },
+            emeraldDark: { 800: '#102F27', 900: '#0B241E', 950: '#071915' },
+            bronze: { 800: '#3D2E1E', 900: '#261C12' }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Tajawal', sans-serif; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .dark body { background-color: #071915; color: #F5F2EA; }
+    @keyframes floatSlow { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-3px)} }
+    .story-ring { background: conic-gradient(from 0deg, #E5C158, #C89B3C, #F5E9C8, #C89B3C); }
+    .card-hover { transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+    .card-hover:hover { transform: translateY(-3px); box-shadow: 0 16px 32px -12px rgba(200,155,60,.28); }
+    .glass-gold { background: linear-gradient(135deg, rgba(255,255,255,0.92), rgba(251,247,235,0.86)); }
+    .dark .glass-gold { background: linear-gradient(135deg, rgba(16,47,39,0.92), rgba(7,25,21,0.96)); }
+    @keyframes goldShimmer { 0%{background-position:200% 0} 100%{background-position:-200% 0} }
+    .gold-shimmer { background: linear-gradient(110deg, #C89B3C 15%, #F5E9C8 45%, #D4A537 55%, #C89B3C 85%); background-size: 200% 100%; animation: goldShimmer 4.5s linear infinite; }
+    .royal-card { background: linear-gradient(145deg, #0B241E 0%, #102F27 55%, #261C12 100%); box-shadow: 0 20px 45px -18px rgba(11,36,30,0.65); }
+    .bento-shadow { box-shadow: 0 12px 30px -14px rgba(38,28,18,0.16); }
+    .dark .bento-shadow { box-shadow: 0 16px 36px -14px rgba(0,0,0,0.55); }
+  </style>
+</head>
+<body class="bg-cream-100 text-bronze-900 dark:bg-emeraldDark-950 dark:text-cream-100 min-h-screen pb-24 transition-colors duration-300">
+
+  <!-- الشريط العلوي الترويجي -->
+  <div class="bg-gradient-to-l from-gold-700 via-gold-500 to-gold-600 text-white text-xs sm:text-sm py-2 px-3">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2 truncate">
+        <span class="bg-white/20 px-2 py-0.5 rounded-full font-bold text-[11px]">جديد</span>
+        <span class="truncate font-medium">حجز كوافير فوري • منتجات أصلية • توصيل داخل إب وجميع المحافظات</span>
+      </div>
+      <button onclick="openInstallModal()" class="shrink-0 bg-white text-gold-700 hover:bg-cream-50 font-bold px-3 py-1 rounded-full text-xs shadow-sm transition">
+        ⬇ حمّل التطبيق
+      </button>
+    </div>
+  </div>
+
+  <!-- الترويسة الرئيسية (Header) -->
+  <header class="sticky top-0 z-40 bg-white/95 dark:bg-emeraldDark-900/95 backdrop-blur border-b border-cream-200 dark:border-emeraldDark-800 shadow-sm">
+    <div class="max-w-7xl mx-auto px-3 py-2.5 flex items-center gap-2 sm:gap-3">
+      <!-- زر القائمة الجانبية الدائري -->
+      <button onclick="openDrawer()" aria-label="القائمة" class="w-10 h-10 rounded-full bg-cream-100 dark:bg-emeraldDark-800 border border-cream-200 dark:border-gold-500/30 flex flex-col items-center justify-center gap-1 shrink-0 hover:border-gold-400 transition">
+        <span class="w-5 h-0.5 bg-bronze-800 dark:bg-gold-300 rounded-full"></span>
+        <span class="w-3.5 h-0.5 bg-bronze-800 dark:bg-gold-300 rounded-full self-start mr-2.5"></span>
+        <span class="w-5 h-0.5 bg-bronze-800 dark:bg-gold-300 rounded-full"></span>
+      </button>
+
+      <!-- الشعار -->
+      <button onclick="navigate('home')" class="flex items-center gap-2.5 shrink-0 text-right group">
+        <div id="headerLogo" class="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-gradient-to-br from-gold-300 via-gold-500 to-gold-700 p-[2px] shadow-md ring-2 ring-gold-400/35 overflow-hidden flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
+          <span class="w-full h-full rounded-full bg-emeraldDark-900 dark:bg-cream-50 flex items-center justify-center font-black text-gold-300 dark:text-gold-700 text-xs">صبايا</span>
+        </div>
+        <div class="leading-tight">
+          <div class="font-black text-sm sm:text-base text-bronze-900 dark:text-gold-200 tracking-wide">صبايا إب</div>
+          <div class="text-[10px] sm:text-[11px] font-medium text-gold-700 dark:text-gold-400">لتجميل السيدات</div>
+        </div>
+      </button>
+
+      <!-- شريط البحث لسطح المكتب -->
+      <div class="hidden md:block flex-1 max-w-2xl relative">
+        <input id="searchDesktop" type="search" oninput="handleSearch(this.value)" placeholder="ابحثي عن كوافير، مكملات، شي إن، عطور، عناية..." class="w-full bg-cream-100 dark:bg-emeraldDark-800 border border-cream-200 dark:border-gold-500/20 rounded-full py-2 pr-4 pl-10 text-sm focus:outline-none focus:border-gold-500" />
+        <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-bronze-800/50 dark:text-gold-300">🔍</span>
+      </div>
+
+      <!-- أزرار اليسار: الوضع الليلي/النهاري + السلة -->
+      <div class="flex items-center gap-1.5 mr-auto">
+        <button id="themeToggleBtn" onclick="toggleTheme()" aria-label="تبديل الوضع" class="w-10 h-10 rounded-full bg-cream-100 dark:bg-emeraldDark-800 border border-cream-200 dark:border-gold-500/30 flex items-center justify-center text-lg hover:border-gold-400 transition">
+          🌙
+        </button>
+        <button onclick="navigate('cart')" aria-label="السلة" class="relative w-10 h-10 rounded-full bg-cream-100 dark:bg-emeraldDark-800 border border-cream-200 dark:border-gold-500/30 flex items-center justify-center text-lg hover:border-gold-400 transition">
+          🛒
+          <span id="cartBadge" class="absolute -top-1 -right-1 bg-gold-500 text-white text-[10px] font-bold min-w-[18px] h-[18px] rounded-full flex items-center justify-center px-1 hidden">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- شريط البحث للجوال -->
+    <div class="md:hidden px-3 pb-2.5">
+      <div class="relative">
+        <input id="searchMobile" type="search" oninput="handleSearch(this.value)" placeholder="ابحثي عن كوافير، مكملات، شي إن، عطور..." class="w-full bg-cream-100 dark:bg-emeraldDark-800 border border-cream-200 dark:border-gold-500/20 rounded-full py-2 pr-4 pl-10 text-sm focus:outline-none focus:border-gold-500" />
+        <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-bronze-800/50 dark:text-gold-300">🔍</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- القائمة الجانبية المنزلقة -->
+  <div id="drawerBackdrop" onclick="closeDrawer()" class="fixed inset-0 bg-black/50 backdrop-blur-xs z-50 hidden"></div>
+  <aside id="sideDrawer" class="fixed top-0 right-0 h-full w-80 max-w-[85vw] bg-white dark:bg-emeraldDark-900 z-50 shadow-2xl translate-x-full transition-transform duration-300 flex flex-col overflow-y-auto">
+    <div class="p-4 bg-gradient-to-l from-gold-600 to-gold-500 text-white flex items-center justify-between">
+      <div>
+        <div class="font-black text-base">أقسام متجر صبايا إب</div>
+        <div class="text-xs text-white/85">تسوّقي بكل أناقة وسهولة</div>
+      </div>
+      <button onclick="closeDrawer()" class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center font-bold">✕</button>
+    </div>
+
+    <div class="p-3 space-y-1.5 flex-1">
+      <button onclick="closeDrawer(); openCategoryPage('الكوافير')" class="w-full flex items-center justify-between px-3 py-3 rounded-2xl bg-gradient-to-l from-gold-100 to-amber-50 dark:from-gold-500/20 dark:to-emeraldDark-800 border border-gold-300/60 font-bold">
+        <span class="flex items-center gap-3"><span class="text-lg">👑</span><span>كوافير صبايا إب</span></span>
+        <span class="bg-gold-500 text-white text-[10px] px-2 py-0.5 rounded-full">احجزي</span>
+      </button>
+
+      <div class="pt-2 text-[11px] font-bold text-bronze-800/60 dark:text-gold-300/80 px-3">التصنيفات</div>
+      <button onclick="closeDrawer(); openCategoryPage('مكملات غذائية')" class="w-full flex items-center justify-between px-3 py-2.5 rounded-2xl hover:bg-gold-50 dark:hover:bg-emeraldDark-800 transition">
+        <span class="flex items-center gap-3"><span class="w-8 h-8 rounded-xl bg-gold-50 dark:bg-emeraldDark-800 text-gold-600 flex items-center justify-center text-sm">✦</span><span>مكملات غذائية</span></span>
+        <span class="text-bronze-800/40 dark:text-gold-300/60 text-lg">‹</span>
+      </button>
+      <button onclick="closeDrawer(); openCategoryPage('شي إن')" class="w-full flex items-center justify-between px-3 py-2.5 rounded-2xl hover:bg-gold-50 dark:hover:bg-emeraldDark-800 transition">
+        <span class="flex items-center gap-3"><span class="w-8 h-8 rounded-xl bg-rose-50 dark:bg-emeraldDark-800 text-rose-500 flex items-center justify-center text-sm">👗</span><span>شي إن</span></span>
+        <span class="bg-gold-100 text-gold-800 text-[10px] font-bold px-2 py-0.5 rounded-full">ترند</span>
+      </button>
+      <button onclick="closeDrawer(); openCategoryPage('الجمال والعناية')" class="w-full flex items-center justify-between px-3 py-2.5 rounded-2xl hover:bg-gold-50 dark:hover:bg-emeraldDark-800 transition">
+        <span class="flex items-center gap-3"><span class="w-8 h-8 rounded-xl bg-gold-50 dark:bg-emeraldDark-800 text-gold-600 flex items-center justify-center text-sm">✦</span><span>الجمال والعناية</span></span>
+        <span class="text-bronze-800/40 dark:text-gold-300/60 text-lg">‹</span>
+      </button>
+      <button onclick="closeDrawer(); openCategoryPage('الفيتامينات')" class="w-full flex items-center justify-between px-3 py-2.5 rounded-2xl hover:bg-gold-50 dark:hover:bg-emeraldDark-800 transition">
+        <span class="flex items-center gap-3"><span class="w-8 h-8 rounded-xl bg-gold-50 dark:bg-emeraldDark-800 text-gold-600 flex items-center justify-center text-sm">✦</span><span>الفيتامينات</span></span>
+        <span class="text-bronze-800/40 dark:text-gold-300/60 text-lg">‹</span>
+      </button>
+      <button onclick="closeDrawer(); openCategoryPage('التغذية الرياضية')" class="w-full flex items-center justify-between px-3 py-2.5 rounded-2xl hover:bg-gold-50 dark:hover:bg-emeraldDark-800 transition">
+        <span class="flex items-center gap-3"><span class="w-8 h-8 rounded-xl bg-gold-50 dark:bg-emeraldDark-800 text-gold-600 flex items-center justify-center text-sm">✦</span><span>التغذية الرياضية</span></span>
+        <span class="text-bronze-800/40 dark:text-gold-300/60 text-lg">‹</span>
+      </button>
+
+      <div class="border-t border-cream-200 dark:border-emeraldDark-800 my-2 pt-2 text-[11px] font-bold text-bronze-800/60 dark:text-gold-300/80 px-3">حسابي وخدماتي</div>
+      <button onclick="closeDrawer(); navigate('favorites')" class="w-full flex items-center justify-between px-3 py-2.5 rounded-2xl hover:bg-gold-50 dark:hover:bg-emeraldDark-800 transition">
+        <span class="flex items-center gap-3"><span>❤️</span><span>المفضلة</span></span>
+        <span class="text-bronze-800/40 text-lg">‹</span>
+      </button>
+      <button onclick="closeDrawer(); navigate('account')" class="w-full flex items-center justify-between px-3 py-2.5 rounded-2xl hover:bg-gold-50 dark:hover:bg-emeraldDark-800 transition">
+        <span class="flex items-center gap-3"><span>🔐</span><span>حسابي / لوحة المالك</span></span>
+        <span class="text-bronze-800/40 text-lg">‹</span>
+      </button>
+      <a href="https://wa.me/967777502849" target="_blank" rel="noopener" class="w-full flex items-center justify-between px-3 py-2.5 rounded-2xl bg-emerald-50 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 font-bold">
+        <span class="flex items-center gap-3"><span>💬</span><span>واتساب المتجر (777502849)</span></span>
+        <span>↗</span>
+      </a>
+    </div>
+
+    <div class="p-3 border-t border-cream-200 dark:border-emeraldDark-800">
+      <button onclick="closeDrawer(); openOffers()" class="w-full py-2.5 rounded-2xl bg-rose-900 text-white font-bold text-sm shadow">
+        🔥 عروض وخصومات صبايا إب
+      </button>
+    </div>
+  </aside>
+
+  <!-- المحتوى الرئيسي -->
+  <main id="appRoot" class="max-w-7xl mx-auto px-3 pt-3"></main>
+
+  <!-- شريط التنقل السفلي (4 أيقونات متناسقة بدون المفضلة) -->
+  <nav class="fixed bottom-0 inset-x-0 z-30 bg-white/95 dark:bg-emeraldDark-900/95 backdrop-blur border-t border-cream-200 dark:border-emeraldDark-800 py-2 px-4">
+    <div class="max-w-md mx-auto grid grid-cols-4 gap-2 text-center">
+      <button onclick="navigate('home')" data-nav="home" class="nav-btn flex flex-col items-center gap-0.5 text-xs font-bold text-gold-600">
+        <span class="text-lg">🏠</span><span>الرئيسية</span>
+      </button>
+      <button onclick="navigate('categories')" data-nav="categories" class="nav-btn flex flex-col items-center gap-0.5 text-xs font-bold text-bronze-800/60 dark:text-cream-200/60">
+        <span class="text-lg">▦</span><span>الأقسام</span>
+      </button>
+      <button onclick="navigate('cart')" data-nav="cart" class="nav-btn relative flex flex-col items-center gap-0.5 text-xs font-bold text-bronze-800/60 dark:text-cream-200/60">
+        <span class="text-lg">🛒</span><span>السلة</span>
+      </button>
+      <button onclick="navigate('account')" data-nav="account" class="nav-btn flex flex-col items-center gap-0.5 text-xs font-bold text-bronze-800/60 dark:text-cream-200/60">
+        <span class="text-lg">👤</span><span>حسابي</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- نافذة تثبيت التطبيق -->
+  <div id="installModal" class="fixed inset-0 bg-black/60 z-50 hidden items-center justify-center p-4">
+    <div class="bg-white dark:bg-emeraldDark-900 rounded-3xl max-w-sm w-full p-5 text-center shadow-2xl border border-gold-300/40">
+      <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-gold-400 to-gold-600 text-white text-3xl flex items-center justify-center mb-3 shadow">👑</div>
+      <h3 class="font-black text-lg mb-1">حمّل تطبيق صبايا إب</h3>
+      <p class="text-xs text-bronze-800/70 dark:text-cream-200/70 mb-4">تسوق أسرع وأسهل وحجز كوافير فوري مباشرة من شاشة هاتفك.</p>
+      <div class="text-right bg-cream-100 dark:bg-emeraldDark-800 rounded-2xl p-3 text-xs space-y-1.5 mb-4">
+        <p>• <b>أندرويد (Chrome):</b> اضغط القائمة (⋮) ثم <b>تثبيت التطبيق</b>.</p>
+        <p>• <b>آيفون (Safari):</b> اضغط زر المشاركة ثم <b>إضافة إلى الشاشة الرئيسية</b>.</p>
+      </div>
+      <button onclick="closeInstallModal()" class="w-full py-2.5 rounded-2xl bg-gold-500 text-white font-bold text-sm">حسناً</button>
+    </div>
+  </div>
+
+  <!-- نافذة المعاينة السريعة للمنتج -->
+  <div id="quickViewModal" class="fixed inset-0 bg-black/60 backdrop-blur-xs z-50 hidden items-end sm:items-center justify-center p-0 sm:p-4" onclick="if(event.target===this) closeQuickView()">
+    <div id="quickViewContent" class="bg-white dark:bg-emeraldDark-900 rounded-t-3xl sm:rounded-3xl max-w-md w-full p-5 shadow-2xl border border-gold-300/40 max-h-[85vh] overflow-y-auto"></div>
+  </div>
+
+  <!-- إشعار Toast -->
+  <div id="toast" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 bg-bronze-900 text-white text-xs font-bold px-4 py-2.5 rounded-full shadow-xl hidden whitespace-nowrap"></div>
+
+  <script>
+    const STORE_PHONE = '777502849';
+    const STORE_WA = '967777502849';
+    const DEFAULT_OWNER_PIN = '7775';
+
+    // ✅ 1) ضع رابط صورة الشعار هنا (بين علامتي التنصيص) - إذا تركته فارغاً سيظهر شعار "صبايا"
+    const LOGO_URL = 'https://i.postimg.cc/QtshBgcX/Gemini-Generated-Image.png';
+
+    const CATEGORIES = [
+      { id: 'الكوافير', name: 'الكوافير', icon: '👑', color: 'from-gold-200 to-amber-100' },
+      { id: 'مكملات غذائية', name: 'مكملات غذائية', icon: '🍃', color: 'from-emerald-50 to-gold-50' },
+      { id: 'شي إن', name: 'شي إن', icon: '👗', color: 'from-rose-50 to-amber-100' },
+      { id: 'الجمال والعناية', name: 'الجمال والعناية', icon: '💄', color: 'from-rose-50 to-pink-100' },
+      { id: 'الفيتامينات', name: 'الفيتامينات', icon: '💊', color: 'from-amber-50 to-orange-100' },
+      { id: 'الجهاز الهضمي', name: 'الجهاز الهضمي', icon: '🌿', color: 'from-emerald-50 to-teal-100' },
+      { id: 'التغذية الرياضية', name: 'التغذية الرياضية', icon: '💪', color: 'from-sky-50 to-blue-100' },
+      { id: 'الصحة العامة والمناعة', name: 'الصحة العامة والمناعة', icon: '🛡️', color: 'from-purple-50 to-amber-50' },
+      { id: 'الرضع والأطفال', name: 'الرضع والأطفال', icon: '🍼', color: 'from-yellow-50 to-gold-100' }
+    ];
+
+    const SALON_PACKAGES = [
+      { id: 's1', name: 'باقة مكياج عرائس ملكي', price: 45000, duration: '3 ساعات', badge: 'الأكثر طلباً', emoji: '👰', desc: 'مكياج عرائس كامل + رموش + تجهيز بشرة وتثبيت 24 ساعة.' },
+      { id: 's2', name: 'مكياج سهرة ناعم أو فخم', price: 15000, duration: 'ساعة ونصف', badge: 'مميز', emoji: '💄', desc: 'إطلالة سهرة متناسقة مع لون الفستان وملامح الوجه.' },
+      { id: 's3', name: 'تسريحة شعر عرائس / سهرة', price: 12000, duration: 'ساعة', badge: 'جديد', emoji: '💇‍♀️', desc: 'تسريحة مرفوعة أو ويفي مع تثبيت احترافي وإكسسوار.' },
+      { id: 's4', name: 'جلسة تنظيف بشرة عميق', price: 10000, duration: '50 دقيقة', badge: 'عناية', emoji: '✨', desc: 'تنظيف عميق، بخار، تقشير لطيف وماسك نضارة.' }
+    ];
+
+    // كل منتج في سطر واحد لسهولة التعديل والإضافة
+    const BASE_PRODUCTS = [
+      { id: "p1", brand: "Sabya Gold", name: "سيروم فيتامين سي للنضارة والإشراق", priceYER: 8500, oldPriceYER: 10500, category: "الجمال والعناية", rating: 4.9, reviews: 184, badge: "الأكثر طلباً", emoji: "✨", img: "", features: ["نضارة فورية", "تفتيح لطيف"], desc: "سيروم مركز يمنح البشرة إشراقة ونضارة طبيعية." },
+      { id: "p2", brand: "Sabya Luxury", name: "مجموعة عطور ملكية نسائية 100 مل", priceYER: 19500, oldPriceYER: 24000, category: "الجمال والعناية", rating: 4.8, reviews: 129, badge: "جديد", emoji: "🌸", img: "", features: ["ثبات عالي", "رائحة فاخرة"], desc: "عطر نسائي فاخر بثبات يدوم طوال اليوم." },
+      { id: "p9", brand: "Vitality Pure", name: "مكمل فيتامينات متعددة للصحة العامة والمناعة", priceYER: 11200, oldPriceYER: 13800, category: "الفيتامينات", rating: 4.9, reviews: 215, badge: "الأكثر طلباً", emoji: "💊", img: "", features: ["فيتامين D3", "فيتامين C", "زنك"], desc: "تركيبة متكاملة لدعم المناعة والنشاط اليومي." },
+      { id: "p10", brand: "Vitality Pure", name: "بروتين نقي 100% للتغذية الرياضية واللياقة", priceYER: 18500, oldPriceYER: 22000, category: "التغذية الرياضية", rating: 4.8, reviews: 164, badge: "جديد", emoji: "💪", img: "", features: ["بروتين نقي", "بدون سكر مضاف"], desc: "بروتين نباتي نقي سريع الامتصاص لدعم اللياقة." },
+      { id: "p11", brand: "SHEIN Curve & Chic", name: "فستان سهرة ناعم بقصة عصرية - إصدار شي إن", priceYER: 16500, oldPriceYER: 20500, category: "شي إن", rating: 4.9, reviews: 142, badge: "ترند شي إن", emoji: "👗", img: "", features: ["قماش ناعم ومريح", "مقاسات متعددة"], desc: "قطعة مختارة من تشكيلة شي إن للسهرات والمناسبات." },
+      { id: "p12", brand: "SHEIN Beauty", name: "حقيبة يد صغيرة ذهبية وإكسسوارات تنسيق - شي إن", priceYER: 9800, oldPriceYER: 12000, category: "شي إن", rating: 4.8, reviews: 96, badge: "جديد", emoji: "👜", img: "", features: ["سلسلة قابلة للإزالة", "خفيفة الوزن"], desc: "إكسسوار أنيق من شي إن يكمّل إطلالتكِ اليومية." },
+      { id: "p13", brand: "Vitality Herbs", name: "مكمل غذائي طبيعي للشعر والأظافر", priceYER: 12500, oldPriceYER: 15000, category: "مكملات غذائية", rating: 4.9, reviews: 178, badge: "الأكثر مبيعاً", emoji: "🍃", img: "", features: ["بيوتين", "كولاجين بحري"], desc: "مكمل غذائي يدعم كثافة الشعر وقوة الأظافر." }
+    ];
+
+    // ✅ 2) ضع روابط صور الإعلانات في خانة img: "" لكل إعلان
+    const BANNERS = [
+      { badge: "👑 جديد صبايا إب", title: "كوافير ومكياج عرائس 100%", sub: "احجزي موعدكِ الآن بكل سهولة", bg: "from-emeraldDark-900 via-gold-800 to-bronze-900", cat: "الكوافير", img: "" },
+      { badge: "👑 ترند شي إن", title: "أحدث أزياء وإكسسوارات شي إن", sub: "قطع مختارة وصلت حديثاً", bg: "from-rose-900 via-bronze-900 to-gold-800", cat: "شي إن", img: "" },
+      { badge: "👑 الأكثر طلباً", title: "فيتامينات ومكملات غذائية أصلية", sub: "لدعم صحتكِ وجمالكِ الداخلي", bg: "from-emeraldDark-950 via-emerald-900 to-gold-700", cat: "مكملات غذائية", img: "" }
+    ];
+
+    let state = {
+      route: 'home',
+      activeCategory: 'الكوافير',
+      search: '',
+      sortBy: 'default',
+      gridCols: 2,
+      slideIdx: 0,
+      cart: JSON.parse(localStorage.getItem('sabya_cart') || '[]'),
+      favs: JSON.parse(localStorage.getItem('sabya_favs') || '[]'),
+      customProducts: JSON.parse(localStorage.getItem('sabya_custom_products') || '[]'),
+      ownerUnlocked: false,
+      paymentMethod: 'واتساب'
+    };
+
+    const STORIES = [
+      { title: 'عرائس إب', icon: '👰', cat: 'الكوافير', hot: true },
+      { title: 'ترند شي إن', icon: '👗', cat: 'شي إن', hot: true },
+      { title: 'خصم اليوم', icon: '🔥', cat: 'الجمال والعناية', hot: true },
+      { title: 'مكملات', icon: '🍃', cat: 'مكملات غذائية', hot: false },
+      { title: 'فيتامينات', icon: '💊', cat: 'الفيتامينات', hot: false },
+      { title: 'رياضة', icon: '💪', cat: 'التغذية الرياضية', hot: false }
+    ];
+
+    const SUPP_SUBCATS = ['الفيتامينات', 'الجهاز الهضمي', 'التغذية الرياضية', 'الصحة العامة والمناعة', 'الرضع والأطفال'];
+    // ✅ 3) ضع رابط الصورة الكاملة لكل بطاقة داخل خانة img: ""
+    const MAIN_TABS = [
+      { id: 'الكوافير', name: 'الكوافير', icon: '👑', sub: '4 باقات حجز', bg: 'from-gold-100 to-amber-50 dark:from-gold-500/20 dark:to-emeraldDark-800', img: '' },
+      { id: 'مكملات غذائية', name: 'المكملات', icon: '🍃', sub: `${SUPP_SUBCATS.length} أقسام`, bg: 'from-emerald-50 to-gold-50 dark:from-emerald-900/40 dark:to-emeraldDark-800', img: '' },
+      { id: 'شي إن', name: 'شي إن', icon: '👗', sub: 'أزياء وترند', bg: 'from-rose-50 to-amber-50 dark:from-rose-900/30 dark:to-emeraldDark-800', img: '' },
+      { id: 'الجمال والعناية', name: 'الجمال والعناية', icon: '💄', sub: 'بشرة وعطور', bg: 'from-pink-50 to-cream-100 dark:from-emeraldDark-800 dark:to-emeraldDark-900', img: '' }
+    ];
+
+    function getCategoryCount(catId) {
+      if (catId === 'الكوافير') return SALON_PACKAGES.length;
+      if (catId === 'مكملات غذائية') return getAllProducts().filter(p => p.category === 'مكملات غذائية' || SUPP_SUBCATS.includes(p.category)).length;
+      return getAllProducts().filter(p => p.category === catId).length;
+    }
+
+    function escapeHTML(str) {
+      return String(str || '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+    }
+
+    function getAllProducts() {
+      return [...state.customProducts, ...BASE_PRODUCTS];
+    }
+
+    function formatYER(n) {
+      return Number(n || 0).toLocaleString('en-US') + ' ر.ي';
+    }
+
+    function toggleFav(id) {
+      if (state.favs.includes(id)) state.favs = state.favs.filter(x => x !== id);
+      else state.favs.push(id);
+      localStorage.setItem('sabya_favs', JSON.stringify(state.favs));
+      render();
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => t.classList.add('hidden'), 2600);
+    }
+
+    // الوضع الليلي والنهاري
+    function applyTheme() {
+      const isDark = localStorage.getItem('sabya_theme') === 'dark';
+      document.documentElement.classList.toggle('dark', isDark);
+      const btn = document.getElementById('themeToggleBtn');
+      if (btn) btn.textContent = isDark ? '☀️' : '🌙';
+    }
+    function toggleTheme() {
+      const next = document.documentElement.classList.contains('dark') ? 'light' : 'dark';
+      localStorage.setItem('sabya_theme', next);
+      applyTheme();
+    }
+
+    // القائمة الجانبية
+    function openDrawer() {
+      document.getElementById('drawerBackdrop').classList.remove('hidden');
+      document.getElementById('sideDrawer').classList.remove('translate-x-full');
+    }
+    function closeDrawer() {
+      document.getElementById('drawerBackdrop').classList.add('hidden');
+      document.getElementById('sideDrawer').classList.add('translate-x-full');
+    }
+
+    function openInstallModal() {
+      const m = document.getElementById('installModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+    function closeInstallModal() {
+      const m = document.getElementById('installModal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function navigate(route, push = true) {
+      state.route = route;
+      if (push) history.pushState({ route, cat: state.activeCategory }, '', '#' + route);
+      document.querySelectorAll('.nav-btn').forEach(b => {
+        const active = b.dataset.nav === route;
+        b.classList.toggle('text-gold-600', active);
+        b.classList.toggle('text-bronze-800/60', !active);
+      });
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    window.addEventListener('popstate', e => {
+      if (e.state?.route) {
+        state.route = e.state.route;
+        if (e.state.cat) state.activeCategory = e.state.cat;
+        render();
+      }
+    });
+
+    function selectCategory(cat) {
+      state.activeCategory = cat;
+      state.search = '';
+      navigate('home');
+    }
+
+    function openCategoryPage(cat) {
+      state.activeCategory = cat;
+      state.search = '';
+      navigate('category');
+    }
+
+    function handleSearch(val) {
+      state.search = val.trim();
+      const d = document.getElementById('searchDesktop');
+      const m = document.getElementById('searchMobile');
+      if (d && d.value !== val) d.value = val;
+      if (m && m.value !== val) m.value = val;
+      if (state.route !== 'home') state.route = 'home';
+      render();
+    }
+
+    function cycleCols() {
+      state.gridCols = state.gridCols === 2 ? 3 : state.gridCols === 3 ? 4 : 2;
+      render();
+    }
+
+    function setSort(val) {
+      state.sortBy = val;
+      render();
+    }
+
+    function openQuickView(id) {
+      const p = getAllProducts().find(x => x.id === id);
+      if (!p) return;
+      const isFav = state.favs.includes(p.id);
+      const disc = p.oldPriceYER > p.priceYER ? Math.round((1 - p.priceYER / p.oldPriceYER) * 100) : 0;
+      const box = document.getElementById('quickViewContent');
+      box.innerHTML = `
+        <div class="flex items-center justify-between mb-3">
+          <span class="text-xs font-bold text-gold-600">${escapeHTML(p.brand)} • ${escapeHTML(p.category)}</span>
+          <button onclick="closeQuickView()" class="w-8 h-8 rounded-full bg-cream-100 dark:bg-emeraldDark-800 font-bold">✕</button>
+        </div>
+        <div class="relative h-44 rounded-2xl bg-cream-50 dark:bg-emeraldDark-800 flex items-center justify-center mb-3">
+          ${p.img ? `<img src="${escapeHTML(p.img)}" alt="${escapeHTML(p.name)}" class="w-full h-full object-contain p-3" />` : `<span class="text-7xl">${p.emoji || '✨'}</span>`}
+          ${disc ? `<span class="absolute top-3 right-3 bg-rose-600 text-white text-[11px] font-black px-2.5 py-0.5 rounded-full">خصم ${disc}%</span>` : ''}
+        </div>
+        <h3 class="font-black text-base mb-1">${escapeHTML(p.name)}</h3>
+        <div class="flex items-center gap-2 text-xs text-gold-600 font-bold mb-2">
+          <span>★ ${p.rating || 4.9}</span>
+          <span class="text-bronze-800/50 dark:text-cream-200/50">(${p.reviews || 120} تقييم)</span>
+        </div>
+        <p class="text-xs text-bronze-800/80 dark:text-cream-200/80 mb-3 leading-relaxed">${escapeHTML(p.desc || '')}</p>
+        ${(p.features && p.features.length) ? `<div class="flex flex-wrap gap-1.5 mb-3">${p.features.map(f => `<span class="text-[10px] font-bold px-2.5 py-1 rounded-full bg-gold-50 dark:bg-emeraldDark-800 text-gold-700 dark:text-gold-300 border border-gold-200/60">✓ ${escapeHTML(f)}</span>`).join('')}</div>` : ''}
+        <div class="flex items-baseline gap-2 mb-4">
+          <span class="font-black text-xl text-bronze-900 dark:text-gold-300">${formatYER(p.priceYER)}</span>
+          ${p.oldPriceYER > p.priceYER ? `<span class="text-xs line-through text-bronze-800/40 dark:text-cream-200/40">${formatYER(p.oldPriceYER)}</span>` : ''}
+        </div>
+        <div class="flex gap-2">
+          <button onclick="addToCart('${p.id}'); closeQuickView();" class="flex-1 py-3 rounded-2xl bg-gradient-to-l from-gold-600 to-gold-500 text-white font-bold text-sm shadow">أضيفي للسلة 🛒</button>
+          <button onclick="toggleFav('${p.id}'); openQuickView('${p.id}');" class="w-12 rounded-2xl bg-cream-100 dark:bg-emeraldDark-800 text-lg">${isFav ? '❤️' : '🤍'}</button>
+          <button onclick="shareProduct('${p.id}')" class="w-12 rounded-2xl bg-cream-100 dark:bg-emeraldDark-800 text-base">🔗</button>
+        </div>
+      `;
+      const m = document.getElementById('quickViewModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function closeQuickView() {
+      const m = document.getElementById('quickViewModal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function startCountdown() {
+      let secs = 6 * 3600 + 24 * 60 + 18;
+      setInterval(() => {
+        secs = secs > 0 ? secs - 1 : 6 * 3600;
+        const el = document.getElementById('flashTimer');
+        if (!el) return;
+        const h = String(Math.floor(secs / 3600)).padStart(2, '0');
+        const m = String(Math.floor((secs % 3600) / 60)).padStart(2, '0');
+        const s = String(secs % 60).padStart(2, '0');
+        el.textContent = `${h}:${m}:${s}`;
+      }, 1000);
+    }
+
+    function shareProduct(id) {
+      const p = getAllProducts().find(x => x.id === id);
+      if (!p) return;
+      const text = `${p.name} - ${formatYER(p.priceYER)} | متجر صبايا إب لتجميل السيدات`;
+      if (navigator.share) {
+        navigator.share({ title: p.name, text }).catch(() => {});
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+        showToast('تم نسخ تفاصيل المنتج للمشاركة');
+      }
+    }
+
+    function addToCart(id) {
+      const found = state.cart.find(x => x.id === id);
+      if (found) found.qty++;
+      else state.cart.push({ id, qty: 1 });
+      localStorage.setItem('sabya_cart', JSON.stringify(state.cart));
+      updateCartBadge();
+      showToast('تمت الإضافة إلى السلة 🛒');
+    }
+
+    function updateCartQty(id, delta) {
+      const item = state.cart.find(x => x.id === id);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) state.cart = state.cart.filter(x => x.id !== id);
+      localStorage.setItem('sabya_cart', JSON.stringify(state.cart));
+      updateCartBadge();
+      render();
+    }
+
+    function updateCartBadge() {
+      const total = state.cart.reduce((s, x) => s + x.qty, 0);
+      const b = document.getElementById('cartBadge');
+      if (total > 0) { b.textContent = total; b.classList.remove('hidden'); }
+      else b.classList.add('hidden');
+    }
+
+    function openOffers() {
+      state.activeCategory = 'الجمال والعناية';
+      navigate('home');
+      showToast('أفضل العروض والخصومات متاحة الآن');
+    }
+
+    function copyText(txt, msg) {
+      const ta = document.createElement('textarea');
+      ta.value = txt;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      ta.remove();
+      showToast(msg || 'تم النسخ بنجاح');
+    }
+
+    function sendSalonBooking(e) {
+      e.preventDefault();
+      const name = document.getElementById('bName').value.trim();
+      const phone = document.getElementById('bPhone').value.trim();
+      const pkg = document.getElementById('bPkg').value;
+      const date = document.getElementById('bDate').value;
+      const notes = document.getElementById('bNotes').value.trim();
+      const msg = `حجز كوافير جديد - صبايا إب\nالاسم: ${name}\nالجوال: ${phone}\nالباقة: ${pkg}\nالتاريخ: ${date}\nملاحظات: ${notes || 'لا يوجد'}`;
+      window.open(`https://wa.me/${STORE_WA}?text=${encodeURIComponent(msg)}`, '_blank');
+    }
+
+    function sendCartOrder(e) {
+      e.preventDefault();
+      const name = document.getElementById('cName').value.trim();
+      const phone = document.getElementById('cPhone').value.trim();
+      const addr = document.getElementById('cAddr').value.trim();
+      const products = getAllProducts();
+      let total = 0;
+      const lines = state.cart.map(item => {
+        const p = products.find(x => x.id === item.id);
+        if (!p) return '';
+        total += p.priceYER * item.qty;
+        return `- ${p.name} × ${item.qty} (${formatYER(p.priceYER * item.qty)})`;
+      }).filter(Boolean).join('\n');
+      const msg = `طلب جديد من متجر صبايا إب\nالاسم: ${name}\nالجوال: ${phone}\nالعنوان: ${addr}\nطريقة الدفع: ${state.paymentMethod}\n\nالمنتجات:\n${lines}\n\nالإجمالي: ${formatYER(total)}`;
+      window.open(`https://wa.me/${STORE_WA}?text=${encodeURIComponent(msg)}`, '_blank');
+    }
+
+    function unlockOwner() {
+      const pin = document.getElementById('ownerPinInput').value.trim();
+      if (pin === DEFAULT_OWNER_PIN) {
+        state.ownerUnlocked = true;
+        showToast('تم فتح لوحة المالك بنجاح');
+        render();
+      } else {
+        showToast('رمز PIN غير صحيح');
+      }
+    }
+
+    function addCustomProduct(e) {
+      e.preventDefault();
+      const name = document.getElementById('npName').value.trim();
+      const priceYER = Number(document.getElementById('npPrice').value);
+      const category = document.getElementById('npCat').value;
+      const brand = document.getElementById('npBrand').value.trim() || 'صبايا إب';
+      const img = document.getElementById('npImg').value.trim();
+      const emoji = document.getElementById('npEmoji').value.trim() || '✨';
+      if (!name || !priceYER) return;
+      state.customProducts.unshift({ id: 'c' + Date.now(), brand, name, priceYER, oldPriceYER: Math.round(priceYER * 1.15), category, rating: 5.0, reviews: 1, badge: 'جديد', emoji, img, features: [], desc: 'منتج مضاف من لوحة المالك.' });
+      localStorage.setItem('sabya_custom_products', JSON.stringify(state.customProducts));
+      showToast('تمت إضافة المنتج للمتجر بنجاح');
+      render();
+    }
+
+    function deleteCustomProduct(id) {
+      state.customProducts = state.customProducts.filter(x => x.id !== id);
+      localStorage.setItem('sabya_custom_products', JSON.stringify(state.customProducts));
+      showToast('تم حذف المنتج');
+      render();
+    }
+
+    function renderHome() {
+      const b = BANNERS[state.slideIdx % BANNERS.length];
+      const q = (state.search || '').trim().toLowerCase();
+      const filteredProducts = q
+        ? getAllProducts().filter(p =>
+            (p.name || '').toLowerCase().includes(q) ||
+            (p.brand || '').toLowerCase().includes(q) ||
+            (p.category || '').toLowerCase().includes(q)
+          )
+        : getAllProducts().slice(0, 6);
+
+      const gridClass = state.gridCols === 4 ? 'grid-cols-2 sm:grid-cols-4' : state.gridCols === 3 ? 'grid-cols-2 sm:grid-cols-3' : 'grid-cols-2';
+
+      return `
+        ${q ? `
+          <!-- نتائج البحث الفوري -->
+          <div class="mb-6">
+            <div class="flex items-center justify-between mb-3">
+              <h2 class="font-black text-base text-bronze-900 dark:text-gold-200">نتائج البحث عن: «${escapeHTML(state.search)}» (${filteredProducts.length})</h2>
+              <button onclick="handleSearch('')" class="text-xs font-bold text-rose-600 bg-rose-50 dark:bg-rose-900/30 px-3 py-1 rounded-full">إلغاء البحث ✕</button>
+            </div>
+          </div>
+        ` : `
+          <!-- 1. بنر رئيسي سينمائي نظيف -->
+          <div onclick="openCategoryPage('${b.cat}')" class="relative rounded-[28px] overflow-hidden bg-gradient-to-l ${b.bg} text-white p-6 sm:p-10 bento-shadow mb-5 cursor-pointer border border-gold-400/25">
+            ${b.img ? `<img src="${escapeHTML(b.img)}" alt="${escapeHTML(b.title)}" class="absolute inset-0 w-full h-full object-cover opacity-50" />` : ''}
+            <div class="absolute -top-20 -left-20 w-56 h-56 rounded-full bg-gold-400/20 blur-3xl pointer-events-none"></div>
+            <div class="relative z-10 max-w-lg">
+              <span class="inline-block bg-gold-400 text-bronze-900 text-[11px] font-black px-3.5 py-1 rounded-full mb-3 shadow">${b.badge}</span>
+              <h1 class="text-2xl sm:text-4xl font-black leading-tight">${b.title}</h1>
+              <p class="text-xs sm:text-sm text-white/85 mt-1.5 mb-5">${b.sub}</p>
+              <div class="flex items-center justify-between gap-3">
+                <span class="inline-flex items-center gap-2 bg-white text-bronze-900 font-black text-xs px-5 py-2.5 rounded-full shadow-lg">
+                  <span>تصفّحي الآن</span><span class="text-gold-600">←</span>
+                </span>
+                <div class="flex items-center gap-1.5">
+                  ${BANNERS.map((_, i) => `<button type="button" onclick="event.stopPropagation(); state.slideIdx=${i}; render();" class="h-1.5 rounded-full transition-all ${i === state.slideIdx ? 'w-7 bg-gold-300' : 'w-1.5 bg-white/40'}"></button>`).join('')}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. أقسام المتجر الرئيسية (نظيفة ومختصرة) -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
+            ${MAIN_TABS.map(tab => {
+              const count = getCategoryCount(tab.id);
+              const hasImg = Boolean(tab.img && tab.img.trim());
+              return `
+                <button onclick="openCategoryPage('${tab.id}')" class="card-hover bento-shadow relative overflow-hidden p-4 rounded-3xl min-h-[132px] bg-white dark:bg-emeraldDark-900 border border-cream-200/90 dark:border-gold-500/20 text-right flex flex-col justify-between">
+                  ${hasImg ? `
+                    <img src="${escapeHTML(tab.img)}" alt="${escapeHTML(tab.name)}" onerror="this.style.display='none'" class="absolute inset-0 w-full h-full object-cover" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/35 to-black/15"></div>
+                  ` : ''}
+                  <div class="relative z-10 flex items-center justify-between mb-3">
+                    <div class="w-11 h-11 rounded-2xl ${hasImg ? 'bg-white/20 backdrop-blur text-white' : `bg-gradient-to-br ${tab.bg}`} flex items-center justify-center text-2xl">${tab.icon}</div>
+                    <span class="text-[10px] font-black px-2 py-0.5 rounded-full ${hasImg ? 'bg-gold-400 text-bronze-900' : 'bg-cream-100 dark:bg-emeraldDark-800 text-gold-700 dark:text-gold-300'}">${count}</span>
+                  </div>
+                  <div class="relative z-10">
+                    <div class="font-black text-sm ${hasImg ? 'text-white' : 'text-bronze-900 dark:text-gold-100'}">${tab.name}</div>
+                    <div class="text-[11px] ${hasImg ? 'text-white/85' : 'text-bronze-800/60 dark:text-cream-200/60'} mt-0.5 flex items-center justify-between">
+                      <span>${tab.sub}</span><span class="${hasImg ? 'text-gold-300' : 'text-gold-500'} font-bold">‹</span>
+                    </div>
+                  </div>
+                </button>
+              `;
+            }).join('')}
+          </div>
+
+          <!-- 3. عنوان قسم المختارات -->
+          <div class="flex items-center justify-between mb-3">
+            <h2 class="font-black text-base sm:text-lg text-bronze-900 dark:text-gold-200">💎 مختارات صبايا إب</h2>
+            <button onclick="cycleCols()" class="px-3 py-1 rounded-full bg-white dark:bg-emeraldDark-900 border border-cream-200 dark:border-gold-500/25 text-[11px] font-bold">▦ ${state.gridCols} أعمدة</button>
+          </div>
+        `}
+
+        <!-- 4. شبكة المنتجات -->
+        ${filteredProducts.length === 0 ? `
+          <div class="bg-white dark:bg-emeraldDark-900 rounded-3xl p-8 text-center text-sm border border-cream-200 dark:border-gold-500/20">لا توجد منتجات مطابقة لبحثك.</div>
+        ` : `
+          <div class="grid ${gridClass} gap-3">
+            ${filteredProducts.map(p => {
+              const isFav = state.favs.includes(p.id);
+              const disc = p.oldPriceYER > p.priceYER ? Math.round((1 - p.priceYER / p.oldPriceYER) * 100) : 0;
+              return `
+                <div class="card-hover bento-shadow bg-white dark:bg-emeraldDark-900 rounded-3xl border border-cream-200/80 dark:border-gold-500/20 overflow-hidden flex flex-col">
+                  <div onclick="openQuickView('${p.id}')" class="relative h-40 bg-gradient-to-b from-cream-50 to-cream-100 dark:from-emeraldDark-800 dark:to-emeraldDark-900 flex items-center justify-center cursor-pointer">
+                    ${p.img ? `<img src="${escapeHTML(p.img)}" alt="${escapeHTML(p.name)}" class="w-full h-full object-contain p-3" />` : `<span class="text-5xl">${p.emoji || '✨'}</span>`}
+                    ${disc ? `<span class="absolute bottom-2 right-2 bg-rose-600 text-white text-[10px] font-black px-2 py-0.5 rounded-full">-${disc}%</span>` : ''}
+                    ${p.badge ? `<span class="absolute top-2 right-2 bg-gold-400 text-bronze-900 text-[10px] font-black px-2.5 py-0.5 rounded-full">${escapeHTML(p.badge)}</span>` : ''}
+                    <button onclick="event.stopPropagation(); toggleFav('${p.id}')" class="absolute top-2 left-2 w-8 h-8 rounded-full bg-white/90 dark:bg-emeraldDark-950/80 shadow flex items-center justify-center text-sm">${isFav ? '❤️' : '🤍'}</button>
+                  </div>
+                  <div class="p-3.5 flex flex-col flex-1">
+                    <div class="flex items-center justify-between text-[10px]">
+                      <span class="text-gold-600 font-bold truncate">${escapeHTML(p.brand)}</span>
+                      <span class="text-amber-500 font-bold">★ ${p.rating || 4.9}</span>
+                    </div>
+                    <button onclick="openQuickView('${p.id}')" class="text-right font-bold text-xs sm:text-sm line-clamp-2 mt-1 mb-2.5 hover:text-gold-600">${escapeHTML(p.name)}</button>
+                    <div class="mt-auto">
+                      <div class="flex items-baseline gap-1.5 mb-2.5">
+                        <span class="font-black text-sm text-bronze-900 dark:text-gold-300">${formatYER(p.priceYER)}</span>
+                        ${p.oldPriceYER > p.priceYER ? `<span class="text-[10px] line-through text-bronze-800/40 dark:text-cream-200/40">${formatYER(p.oldPriceYER)}</span>` : ''}
+                      </div>
+                      <button onclick="addToCart('${p.id}')" class="w-full py-2.5 rounded-2xl bg-gradient-to-l from-bronze-900 to-gold-700 dark:from-gold-600 dark:to-gold-500 hover:opacity-95 text-white text-xs font-bold shadow-sm transition">أضيفي للسلة</button>
+                    </div>
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        `}
+      `;
+    }
+
+    function renderCategoryPage() {
+      const cat = state.activeCategory || 'الكوافير';
+      const isSalon = cat === 'الكوافير';
+      const isSupp = cat === 'مكملات غذائية';
+      let items = getAllProducts().filter(p =>
+        isSupp ? (p.category === 'مكملات غذائية' || SUPP_SUBCATS.includes(p.category)) : p.category === cat
+      );
+      if (state.sortBy === 'low') items = [...items].sort((a, b) => a.priceYER - b.priceYER);
+      else if (state.sortBy === 'high') items = [...items].sort((a, b) => b.priceYER - a.priceYER);
+
+      const gridClass = state.gridCols === 4 ? 'grid-cols-2 sm:grid-cols-4' : state.gridCols === 3 ? 'grid-cols-2 sm:grid-cols-3' : 'grid-cols-2';
+      const catObj = CATEGORIES.find(c => c.id === cat) || { icon: '✨', name: cat };
+
+      return `
+        <div class="mb-4">
+          <div class="flex items-center justify-between mb-3">
+            <button onclick="navigate('home')" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white dark:bg-emeraldDark-900 border border-cream-200 dark:border-gold-500/25 text-xs font-bold shadow-sm hover:border-gold-400 transition">
+              <span>→</span><span>رجوع للرئيسية</span>
+            </button>
+            ${!isSalon ? `<button onclick="cycleCols()" class="px-3 py-1.5 rounded-full bg-white dark:bg-emeraldDark-900 border border-cream-200 dark:border-gold-500/25 text-[11px] font-bold">▦ ${state.gridCols} أعمدة</button>` : ''}
+          </div>
+
+          <div class="rounded-3xl bg-gradient-to-l from-emeraldDark-900 via-gold-800 to-bronze-900 text-white p-5 sm:p-6 bento-shadow border border-gold-400/25 flex items-center justify-between">
+            <div>
+              <div class="text-xs text-gold-300 font-bold mb-1">قسم متجر صبايا إب</div>
+              <h2 class="text-xl sm:text-2xl font-black">${escapeHTML(catObj.name)}</h2>
+              <div class="text-xs text-white/80 mt-1">${isSalon ? `${SALON_PACKAGES.length} باقات تجميل وعرائس متاحة للحجز` : `${items.length} منتج متاح الآن`}</div>
+            </div>
+            <div class="w-14 h-14 rounded-2xl bg-white/10 backdrop-blur flex items-center justify-center text-3xl">${catObj.icon}</div>
+          </div>
+        </div>
+
+        ${isSupp ? `
+          <div class="flex gap-2 overflow-x-auto no-scrollbar pb-2 mb-4">
+            ${SUPP_SUBCATS.map(sub => `
+              <button onclick="openCategoryPage('${sub}')" class="shrink-0 px-3.5 py-2 rounded-full bg-white dark:bg-emeraldDark-900 border border-cream-200 dark:border-gold-500/25 text-xs font-bold hover:border-gold-400 transition">${escapeHTML(sub)}</button>
+            `).join('')}
+          </div>
+        ` : ''}
+
+        ${isSalon ? `
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5">
+            ${SALON_PACKAGES.map(pkg => `
+              <div class="card-hover bento-shadow bg-white dark:bg-emeraldDark-900 rounded-3xl p-4 border border-cream-200 dark:border-gold-500/20 flex gap-3 items-start">
+                <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-gold-100 to-amber-50 dark:from-gold-500/20 dark:to-emeraldDark-800 flex items-center justify-center text-3xl shrink-0">${pkg.emoji}</div>
+                <div class="flex-1">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-black text-sm">${escapeHTML(pkg.name)}</span>
+                    <span class="text-[10px] font-bold bg-gold-100 text-gold-800 px-2 py-0.5 rounded-full shrink-0">${escapeHTML(pkg.badge)}</span>
+                  </div>
+                  <p class="text-xs text-bronze-800/70 dark:text-cream-200/70 mt-1">${escapeHTML(pkg.desc)}</p>
+                  <div class="flex items-center justify-between mt-2.5">
+                    <span class="font-black text-gold-600 text-sm">${formatYER(pkg.price)}</span>
+                    <span class="text-[11px] text-bronze-800/60 dark:text-cream-200/60">⏱ ${escapeHTML(pkg.duration)}</span>
+                  </div>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+
+          <form onsubmit="sendSalonBooking(event)" class="bg-white dark:bg-emeraldDark-900 rounded-3xl p-5 border border-gold-300/40 bento-shadow space-y-3">
+            <h3 class="font-black text-base text-bronze-900 dark:text-gold-200">👑 احجزي موعدكِ في كوافير صبايا إب</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <input id="bName" required placeholder="الاسم الكامل" class="w-full rounded-xl px-3 py-2.5 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200 dark:border-gold-500/20" />
+              <input id="bPhone" required placeholder="رقم الجوال" class="w-full rounded-xl px-3 py-2.5 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200 dark:border-gold-500/20" />
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <select id="bPkg" class="w-full rounded-xl px-3 py-2.5 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200 dark:border-gold-500/20">
+                ${SALON_PACKAGES.map(pkg => `<option value="${escapeHTML(pkg.name)}">${escapeHTML(pkg.name)} (${formatYER(pkg.price)})</option>`).join('')}
+              </select>
+              <input id="bDate" type="date" required class="w-full rounded-xl px-3 py-2.5 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200 dark:border-gold-500/20" />
+            </div>
+            <textarea id="bNotes" rows="2" placeholder="ملاحظات إضافية (اختياري)" class="w-full rounded-xl px-3 py-2 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200 dark:border-gold-500/20"></textarea>
+            <button type="submit" class="w-full py-3 rounded-2xl bg-gradient-to-l from-gold-600 to-gold-500 text-white font-bold text-sm shadow">تأكيد الحجز عبر واتساب 💬</button>
+          </form>
+        ` : `
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <div class="text-xs font-bold text-bronze-800/70 dark:text-cream-200/70">الترتيب:</div>
+            <div class="flex gap-1.5">
+              <button onclick="setSort('default')" class="px-3 py-1 rounded-full text-[11px] font-bold border ${state.sortBy === 'default' ? 'bg-gold-500 text-white border-gold-500' : 'bg-white dark:bg-emeraldDark-900 border-cream-200'}">الافتراضي</button>
+              <button onclick="setSort('low')" class="px-3 py-1 rounded-full text-[11px] font-bold border ${state.sortBy === 'low' ? 'bg-gold-500 text-white border-gold-500' : 'bg-white dark:bg-emeraldDark-900 border-cream-200'}">الأقل سعراً</button>
+              <button onclick="setSort('high')" class="px-3 py-1 rounded-full text-[11px] font-bold border ${state.sortBy === 'high' ? 'bg-gold-500 text-white border-gold-500' : 'bg-white dark:bg-emeraldDark-900 border-cream-200'}">الأعلى سعراً</button>
+            </div>
+          </div>
+
+          ${items.length === 0 ? `
+            <div class="bg-white dark:bg-emeraldDark-900 rounded-3xl p-8 text-center text-sm border border-cream-200 dark:border-gold-500/20">لا توجد منتجات في هذا القسم حالياً.</div>
+          ` : `
+            <div class="grid ${gridClass} gap-3">
+              ${items.map(p => {
+                const isFav = state.favs.includes(p.id);
+                const disc = p.oldPriceYER > p.priceYER ? Math.round((1 - p.priceYER / p.oldPriceYER) * 100) : 0;
+                return `
+                  <div class="card-hover bento-shadow bg-white dark:bg-emeraldDark-900 rounded-3xl border border-cream-200/80 dark:border-gold-500/20 overflow-hidden flex flex-col">
+                    <div onclick="openQuickView('${p.id}')" class="relative h-40 bg-gradient-to-b from-cream-50 to-cream-100 dark:from-emeraldDark-800 dark:to-emeraldDark-900 flex items-center justify-center cursor-pointer">
+                      ${p.img ? `<img src="${escapeHTML(p.img)}" alt="${escapeHTML(p.name)}" class="w-full h-full object-contain p-3" />` : `<span class="text-5xl">${p.emoji || '✨'}</span>`}
+                      ${disc ? `<span class="absolute bottom-2 right-2 bg-rose-600 text-white text-[10px] font-black px-2 py-0.5 rounded-full">-${disc}%</span>` : ''}
+                      ${p.badge ? `<span class="absolute top-2 right-2 bg-gold-400 text-bronze-900 text-[10px] font-black px-2.5 py-0.5 rounded-full">${escapeHTML(p.badge)}</span>` : ''}
+                      <button onclick="event.stopPropagation(); toggleFav('${p.id}')" class="absolute top-2 left-2 w-8 h-8 rounded-full bg-white/90 dark:bg-emeraldDark-950/80 shadow flex items-center justify-center text-sm">${isFav ? '❤️' : '🤍'}</button>
+                    </div>
+                    <div class="p-3.5 flex flex-col flex-1">
+                      <div class="flex items-center justify-between text-[10px]">
+                        <span class="text-gold-600 font-bold truncate">${escapeHTML(p.brand)}</span>
+                        <span class="text-amber-500 font-bold">★ ${p.rating || 4.9}</span>
+                      </div>
+                      <button onclick="openQuickView('${p.id}')" class="text-right font-bold text-xs sm:text-sm line-clamp-2 mt-1 mb-2.5 hover:text-gold-600">${escapeHTML(p.name)}</button>
+                      <div class="mt-auto">
+                        <div class="flex items-baseline gap-1.5 mb-2.5">
+                          <span class="font-black text-sm text-bronze-900 dark:text-gold-300">${formatYER(p.priceYER)}</span>
+                          ${p.oldPriceYER > p.priceYER ? `<span class="text-[10px] line-through text-bronze-800/40 dark:text-cream-200/40">${formatYER(p.oldPriceYER)}</span>` : ''}
+                        </div>
+                        <button onclick="addToCart('${p.id}')" class="w-full py-2.5 rounded-2xl bg-gradient-to-l from-bronze-900 to-gold-700 dark:from-gold-600 dark:to-gold-500 hover:opacity-95 text-white text-xs font-bold shadow-sm transition">أضيفي للسلة</button>
+                      </div>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          `}
+        `}
+      `;
+    }
+
+    function renderCategories() {
+      return `
+        <h2 class="font-black text-lg mb-3">جميع الأقسام</h2>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+          ${CATEGORIES.map(c => `
+            <button onclick="openCategoryPage('${c.id}')" class="card-hover bento-shadow p-4 rounded-3xl bg-white dark:bg-emeraldDark-900 border border-cream-200 dark:border-gold-500/20 flex items-center gap-3 text-right">
+              <div class="w-12 h-12 rounded-2xl bg-gradient-to-br ${c.color} dark:from-gold-500/20 dark:to-emeraldDark-800 flex items-center justify-center text-2xl shrink-0">${c.icon}</div>
+              <div class="min-w-0">
+                <div class="font-black text-sm truncate">${escapeHTML(c.name)}</div>
+                <div class="text-[11px] text-bronze-800/60 dark:text-cream-200/60">${getCategoryCount(c.id)} عناصر</div>
+              </div>
+            </button>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function renderFavorites() {
+      const favItems = getAllProducts().filter(p => state.favs.includes(p.id));
+      if (favItems.length === 0) {
+        return `<div class="bg-white dark:bg-emeraldDark-900 rounded-3xl p-8 text-center"><div class="text-4xl mb-2">❤️</div><div class="font-bold mb-3">قائمة المفضلة فارغة</div><button onclick="navigate('home')" class="px-5 py-2 rounded-full bg-gold-500 text-white text-sm font-bold">تصفّحي المتجر</button></div>`;
+      }
+      return `
+        <h2 class="font-black text-lg mb-3">المفضلة (${favItems.length})</h2>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+          ${favItems.map(p => `
+            <div class="card-hover bento-shadow bg-white dark:bg-emeraldDark-900 rounded-3xl border border-cream-200 dark:border-gold-500/20 overflow-hidden flex flex-col">
+              <div onclick="openQuickView('${p.id}')" class="relative h-36 bg-cream-50 dark:bg-emeraldDark-800 flex items-center justify-center cursor-pointer">
+                ${p.img ? `<img src="${escapeHTML(p.img)}" alt="${escapeHTML(p.name)}" class="w-full h-full object-contain p-3" />` : `<span class="text-5xl">${p.emoji || '✨'}</span>`}
+                <button onclick="event.stopPropagation(); toggleFav('${p.id}')" class="absolute top-2 left-2 w-8 h-8 rounded-full bg-white/90 shadow flex items-center justify-center text-sm">❤️</button>
+              </div>
+              <div class="p-3 flex flex-col flex-1">
+                <div class="font-bold text-xs line-clamp-2 mb-2">${escapeHTML(p.name)}</div>
+                <div class="mt-auto">
+                  <div class="font-black text-sm text-gold-600 mb-2">${formatYER(p.priceYER)}</div>
+                  <button onclick="addToCart('${p.id}')" class="w-full py-2 rounded-2xl bg-gold-500 text-white text-xs font-bold">أضيفي للسلة</button>
+                </div>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function renderCart() {
+      const products = getAllProducts();
+      let total = 0;
+      const itemsHtml = state.cart.map(item => {
+        const p = products.find(x => x.id === item.id);
+        if (!p) return '';
+        total += p.priceYER * item.qty;
+        return `
+          <div class="flex items-center gap-3 bg-white dark:bg-emeraldDark-900 p-3 rounded-2xl border border-cream-200 dark:border-gold-500/20">
+            <div class="w-14 h-14 rounded-xl bg-cream-50 dark:bg-emeraldDark-800 flex items-center justify-center text-2xl">${p.emoji || '✨'}</div>
+            <div class="flex-1">
+              <div class="font-bold text-xs sm:text-sm">${escapeHTML(p.name)}</div>
+              <div class="text-gold-600 font-black text-xs">${formatYER(p.priceYER)}</div>
+            </div>
+            <div class="flex items-center gap-2">
+              <button onclick="updateCartQty('${p.id}', -1)" class="w-7 h-7 rounded-lg bg-cream-100 dark:bg-emeraldDark-800 font-bold">-</button>
+              <span class="text-sm font-bold">${item.qty}</span>
+              <button onclick="updateCartQty('${p.id}', 1)" class="w-7 h-7 rounded-lg bg-cream-100 dark:bg-emeraldDark-800 font-bold">+</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      if (state.cart.length === 0) {
+        return `<div class="bg-white dark:bg-emeraldDark-900 rounded-3xl p-8 text-center"><div class="text-4xl mb-2">🛒</div><div class="font-bold mb-3">السلة فارغة حالياً</div><button onclick="navigate('home')" class="px-5 py-2 rounded-full bg-gold-500 text-white text-sm font-bold">تسوقي الآن</button></div>`;
+      }
+
+      const payments = ['واتساب', 'الكريمي', 'محفظة جوالي', 'محفظة جيب'];
+      return `
+        <h2 class="font-black text-lg mb-3">سلة المشتريات</h2>
+        <div class="space-y-2.5 mb-4">${itemsHtml}</div>
+        <form onsubmit="sendCartOrder(event)" class="bg-white dark:bg-emeraldDark-900 rounded-3xl p-4 border border-cream-200 dark:border-gold-500/20 space-y-3">
+          <div class="flex items-center justify-between font-black text-base"><span>الإجمالي</span><span class="text-gold-600">${formatYER(total)}</span></div>
+          <div class="text-xs font-bold">طريقة الدفع (الرقم الرسمي: ${STORE_PHONE})</div>
+          <div class="grid grid-cols-2 gap-2">
+            ${payments.map(m => `<button type="button" onclick="state.paymentMethod='${m}'; render();" class="py-2 rounded-xl text-xs font-bold border ${state.paymentMethod === m ? 'bg-gold-500 text-white border-gold-500' : 'bg-cream-50 dark:bg-emeraldDark-800 border-cream-200'}">${m}</button>`).join('')}
+          </div>
+          <button type="button" onclick="copyText('${STORE_PHONE}', 'تم نسخ رقم الدفع ${STORE_PHONE}')" class="w-full py-1.5 rounded-xl bg-cream-100 dark:bg-emeraldDark-800 text-xs font-bold">📋 نسخ رقم التحويل: ${STORE_PHONE}</button>
+          <input id="cName" required placeholder="الاسم الكامل" class="w-full rounded-xl px-3 py-2 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200" />
+          <input id="cPhone" required placeholder="رقم الجوال" class="w-full rounded-xl px-3 py-2 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200" />
+          <input id="cAddr" required placeholder="العنوان / المنطقة" class="w-full rounded-xl px-3 py-2 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200" />
+          <button type="submit" class="w-full py-3 rounded-2xl bg-emerald-600 text-white font-bold text-sm shadow">إتمام الطلب عبر واتساب 💬</button>
+        </form>
+      `;
+    }
+
+    function renderAccount() {
+      return `
+        <h2 class="font-black text-lg mb-3">حسابي / لوحة المالك</h2>
+        ${!state.ownerUnlocked ? `
+          <div class="bg-white dark:bg-emeraldDark-900 rounded-3xl p-5 border border-cream-200 dark:border-gold-500/20 max-w-md mx-auto">
+            <div class="font-bold text-sm mb-2">🔐 وضع المالك محمي</div>
+            <p class="text-xs text-bronze-800/70 dark:text-cream-200/70 mb-3">الزوار لا يمكنهم تعديل المتجر. لإضافة منتجات أو تعديل الإعدادات أدخل رمز PIN (الافتراضي: 7775).</p>
+            <div class="flex gap-2">
+              <input id="ownerPinInput" type="password" placeholder="أدخل رمز PIN" class="flex-1 rounded-xl px-3 py-2 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200" />
+              <button onclick="unlockOwner()" class="px-4 py-2 rounded-xl bg-gold-500 text-white font-bold text-sm">دخول</button>
+            </div>
+          </div>
+        ` : `
+          <form onsubmit="addCustomProduct(event)" class="bg-white dark:bg-emeraldDark-900 rounded-3xl p-4 border border-gold-300/40 space-y-2.5 mb-4">
+            <div class="font-black text-sm">➕ إضافة منتج جديد</div>
+            <input id="npName" required placeholder="اسم المنتج" class="w-full rounded-xl px-3 py-2 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200" />
+            <div class="grid grid-cols-2 gap-2">
+              <input id="npPrice" type="number" required placeholder="السعر بالريال" class="rounded-xl px-3 py-2 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200" />
+              <input id="npBrand" placeholder="الماركة" class="rounded-xl px-3 py-2 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200" />
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <select id="npCat" class="rounded-xl px-3 py-2 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200">
+                ${CATEGORIES.map(c => `<option value="${c.id}">${c.name}</option>`).join('')}
+              </select>
+              <input id="npEmoji" placeholder="إيموجي (مثلاً 💄)" class="rounded-xl px-3 py-2 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200" />
+            </div>
+            <input id="npImg" placeholder="رابط الصورة (اختياري)" class="w-full rounded-xl px-3 py-2 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200" />
+            <button type="submit" class="w-full py-2.5 rounded-xl bg-gold-500 text-white font-bold text-sm">حفظ المنتج</button>
+          </form>
+
+          <div class="bg-white dark:bg-emeraldDark-900 rounded-3xl p-4 border border-cream-200 dark:border-gold-500/20">
+            <div class="font-bold text-sm mb-2">المنتجات المضافة (${state.customProducts.length})</div>
+            ${state.customProducts.map(p => `
+              <div class="flex items-center justify-between py-2 border-b border-cream-200/60 last:border-0 text-xs">
+                <span>${p.emoji} ${escapeHTML(p.name)} — <b>${formatYER(p.priceYER)}</b></span>
+                <button onclick="deleteCustomProduct('${p.id}')" class="text-rose-500 font-bold">حذف</button>
+              </div>
+            `).join('') || '<div class="text-xs text-bronze-800/60">لا توجد منتجات مضافة بعد.</div>'}
+          </div>
+        `}
+      `;
+    }
+
+    function render() {
+      const root = document.getElementById('appRoot');
+      if (state.route === 'home') root.innerHTML = renderHome();
+      else if (state.route === 'category') root.innerHTML = renderCategoryPage();
+      else if (state.route === 'categories') root.innerHTML = renderCategories();
+      else if (state.route === 'cart') root.innerHTML = renderCart();
+      else if (state.route === 'favorites') root.innerHTML = renderFavorites();
+      else if (state.route === 'account') root.innerHTML = renderAccount();
+    }
+
+    applyTheme();
+    if (LOGO_URL) {
+      const logoEl = document.getElementById('headerLogo');
+      if (logoEl) logoEl.innerHTML = `<div class="w-full h-full rounded-full bg-emeraldDark-900 dark:bg-cream-50 p-0.5 flex items-center justify-center overflow-hidden"><img src="${escapeHTML(LOGO_URL)}" alt="شعار صبايا إب" class="w-full h-full rounded-full object-cover" /></div>`;
+    }
+    updateCartBadge();
+    render();
+    startCountdown();
+    setInterval(() => {
+      if (state.route === 'home') {
+        state.slideIdx = (state.slideIdx + 1) % BANNERS.length;
+        render();
+      }
+    }, 5000);
+  </script>
+</body>
+</html>
