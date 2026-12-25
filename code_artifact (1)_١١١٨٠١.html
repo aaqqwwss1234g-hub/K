@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>صبايا إب لتجميل السيدات | Ibb Sabya</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Tajawal', 'sans-serif'] },
+          colors: {
+            gold: { 50: '#FBF7EB', 100: '#F5E9C8', 200: '#EAD190', 300: '#DFB958', 400: '#D4A537', 500: '#C89B3C', 600: '#A67D28', 700: '#825F1C', 800: '#5E4414' },
+            cream: { 50: '#FEFCF9', 100: '#FBF8F3', 200: '#F3ECE0', 300: '#E6DAC6' },
+            emeraldDark: { 800: '#102F27', 900: '#0B241E', 950: '#071915' },
+            bronze: { 800: '#3D2E1E', 900: '#261C12' }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Tajawal', sans-serif; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .dark body { background-color: #071915; color: #F5F2EA; }
+    @keyframes floatSlow { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-3px)} }
+    .story-ring { background: conic-gradient(from 0deg, #E5C158, #C89B3C, #F5E9C8, #C89B3C); }
+    .card-hover { transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+    .card-hover:hover { transform: translateY(-3px); box-shadow: 0 16px 32px -12px rgba(200,155,60,.28); }
+    .glass-gold { background: linear-gradient(135deg, rgba(255,255,255,0.92), rgba(251,247,235,0.86)); }
+    .dark .glass-gold { background: linear-gradient(135deg, rgba(16,47,39,0.92), rgba(7,25,21,0.96)); }
+    @keyframes goldShimmer { 0%{background-position:200% 0} 100%{background-position:-200% 0} }
+    .gold-shimmer { background: linear-gradient(110deg, #C89B3C 15%, #F5E9C8 45%, #D4A537 55%, #C89B3C 85%); background-size: 200% 100%; animation: goldShimmer 4.5s linear infinite; }
+    .royal-card { background: linear-gradient(145deg, #0B241E 0%, #102F27 55%, #261C12 100%); box-shadow: 0 20px 45px -18px rgba(11,36,30,0.65); }
+    .bento-shadow { box-shadow: 0 12px 30px -14px rgba(38,28,18,0.16); }
+    .dark .bento-shadow { box-shadow: 0 16px 36px -14px rgba(0,0,0,0.55); }
+  </style>
+</head>
+<body class="bg-cream-100 text-bronze-900 dark:bg-emeraldDark-950 dark:text-cream-100 min-h-screen pb-24 transition-colors duration-300">
+
+  <!-- الشريط العلوي الترويجي -->
+  <div class="bg-gradient-to-l from-gold-700 via-gold-500 to-gold-600 text-white text-xs sm:text-sm py-2 px-3">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2 truncate">
+        <span class="bg-white/20 px-2 py-0.5 rounded-full font-bold text-[11px]">جديد</span>
+        <span class="truncate font-medium">حجز كوافير فوري • منتجات أصلية • توصيل داخل إب وجميع المحافظات</span>
+      </div>
+      <button onclick="openInstallModal()" class="shrink-0 bg-white text-gold-700 hover:bg-cream-50 font-bold px-3 py-1 rounded-full text-xs shadow-sm transition">
+        ⬇ حمّل التطبيق
+      </button>
+    </div>
+  </div>
+
+  <!-- الترويسة الرئيسية (Header) -->
+  <header class="sticky top-0 z-40 bg-white/95 dark:bg-emeraldDark-900/95 backdrop-blur border-b border-cream-200 dark:border-emeraldDark-800 shadow-sm">
+    <div class="max-w-7xl mx-auto px-3 py-2 flex items-center gap-2 sm:gap-3">
+      <!-- زر القائمة الجانبية الدائري -->
+      <button onclick="openDrawer()" aria-label="القائمة" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-cream-100 dark:bg-emeraldDark-800 border border-cream-200 dark:border-gold-500/30 flex flex-col items-center justify-center gap-1 shrink-0 hover:border-gold-400 transition">
+        <span class="w-4 sm:w-5 h-0.5 bg-bronze-800 dark:bg-gold-300 rounded-full"></span>
+        <span class="w-3 sm:w-3.5 h-0.5 bg-bronze-800 dark:bg-gold-300 rounded-full self-start mr-2 sm:mr-2.5"></span>
+        <span class="w-4 sm:w-5 h-0.5 bg-bronze-800 dark:bg-gold-300 rounded-full"></span>
+      </button>
+
+      <!-- الشعار -->
+      <button onclick="navigate('home')" class="flex items-center gap-2 shrink-0 text-right group min-w-0">
+        <div id="headerLogo" class="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-gradient-to-br from-gold-300 via-gold-500 to-gold-700 p-[2px] shadow-md ring-2 ring-gold-400/35 overflow-hidden flex items-center justify-center transition-transform duration-300 group-hover:scale-105 shrink-0">
+          <span class="w-full h-full rounded-full bg-emeraldDark-900 dark:bg-cream-50 flex items-center justify-center font-black text-gold-300 dark:text-gold-700 text-xs">صبايا</span>
+        </div>
+        <div class="leading-tight min-w-0">
+          <div class="font-black text-xs sm:text-base text-bronze-900 dark:text-gold-200 tracking-wide whitespace-nowrap">صبايا إب</div>
+          <div class="text-[10px] sm:text-[11px] font-medium text-gold-700 dark:text-gold-400 whitespace-nowrap">لتجميل السيدات</div>
+        </div>
+      </button>
+
+      <!-- شريط البحث لسطح المكتب -->
+      <div class="hidden md:block flex-1 max-w-2xl relative">
+        <input id="searchDesktop" type="search" oninput="handleSearch(this.value)" placeholder="ابحثي عن كوافير، مكملات، شي إن، عطور، عناية..." class="w-full bg-cream-100 dark:bg-emeraldDark-800 border border-cream-200 dark:border-gold-500/20 rounded-full py-2 pr-4 pl-10 text-sm focus:outline-none focus:border-gold-500" />
+        <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-bronze-800/50 dark:text-gold-300">🔍</span>
+      </div>
+
+      <!-- أزرار اليسار: الوضع الليلي/النهاري + السلة -->
+      <div class="flex items-center gap-1.5 mr-auto shrink-0">
+        <button id="themeToggleBtn" onclick="toggleTheme()" aria-label="تبديل الوضع" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-cream-100 dark:bg-emeraldDark-800 border border-cream-200 dark:border-gold-500/30 flex items-center justify-center text-base sm:text-lg hover:border-gold-400 transition">
+          🌙
+        </button>
+        <button onclick="navigate('cart')" aria-label="السلة" class="relative w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-cream-100 dark:bg-emeraldDark-800 border border-cream-200 dark:border-gold-500/30 flex items-center justify-center text-base sm:text-lg hover:border-gold-400 transition">
+          🛒
+          <span id="cartBadge" class="absolute -top-1 -right-1 bg-gold-500 text-white text-[10px] font-bold min-w-[18px] h-[18px] rounded-full flex items-center justify-center px-1 hidden">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- شريط البحث للجوال -->
+    <div class="md:hidden px-3 pb-2 pt-0.5">
+      <div class="relative flex items-center">
+        <input id="searchMobile" type="search" oninput="handleSearch(this.value)" placeholder="ابحثي عن مكمل، كوافير، شي إن..." class="w-full h-10 bg-cream-100 dark:bg-emeraldDark-800 border border-cream-200 dark:border-gold-500/25 rounded-full pr-4 pl-10 text-xs sm:text-sm focus:outline-none focus:border-gold-500" />
+        <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-bronze-800/50 dark:text-gold-300 pointer-events-none">🔍</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- القائمة الجانبية المنزلقة -->
+  <div id="drawerBackdrop" onclick="closeDrawer()" class="fixed inset-0 bg-black/50 backdrop-blur-xs z-50 hidden"></div>
+  <aside id="sideDrawer" class="fixed top-0 right-0 h-full w-80 max-w-[85vw] bg-white dark:bg-emeraldDark-900 z-50 shadow-2xl translate-x-full transition-transform duration-300 flex flex-col overflow-y-auto">
+    <div class="p-4 bg-gradient-to-l from-gold-600 to-gold-500 text-white flex items-center justify-between">
+      <div>
+        <div class="font-black text-base">أقسام متجر صبايا إب</div>
+        <div class="text-xs text-white/85">تسوّقي بكل أناقة وسهولة</div>
+      </div>
+      <button onclick="closeDrawer()" class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center font-bold">✕</button>
+    </div>
+
+    <div class="p-3 space-y-1.5 flex-1">
+      <button onclick="closeDrawer(); openCategoryPage('الكوافير')" class="w-full flex items-center justify-between px-3 py-3 rounded-2xl bg-gradient-to-l from-gold-100 to-amber-50 dark:from-gold-500/20 dark:to-emeraldDark-800 border border-gold-300/60 font-bold">
+        <span class="flex items-center gap-3"><span class="text-lg">👑</span><span>كوافير صبايا إب</span></span>
+        <span class="bg-gold-500 text-white text-[10px] px-2 py-0.5 rounded-full">احجزي</span>
+      </button>
+
+      <div class="pt-2 text-[11px] font-bold text-bronze-800/60 dark:text-gold-300/80 px-3">التصنيفات</div>
+      <button onclick="closeDrawer(); openCategoryPage('مكملات غذائية')" class="w-full flex items-center justify-between px-3 py-2.5 rounded-2xl hover:bg-gold-50 dark:hover:bg-emeraldDark-800 transition">
+        <span class="flex items-center gap-3"><span class="w-8 h-8 rounded-xl bg-gold-50 dark:bg-emeraldDark-800 text-gold-600 flex items-center justify-center text-sm">✦</span><span>مكملات غذائية</span></span>
+        <span class="text-bronze-800/40 dark:text-gold-300/60 text-lg">‹</span>
+      </button>
+      <button onclick="closeDrawer(); openCategoryPage('شي إن')" class="w-full flex items-center justify-between px-3 py-2.5 rounded-2xl hover:bg-gold-50 dark:hover:bg-emeraldDark-800 transition">
+        <span class="flex items-center gap-3"><span class="w-8 h-8 rounded-xl bg-rose-50 dark:bg-emeraldDark-800 text-rose-500 flex items-center justify-center text-sm">👗</span><span>شي إن</span></span>
+        <span class="bg-gold-100 text-gold-800 text-[10px] font-bold px-2 py-0.5 rounded-full">ترند</span>
+      </button>
+      <button onclick="closeDrawer(); openCategoryPage('الجمال والعناية')" class="w-full flex items-center justify-between px-3 py-2.5 rounded-2xl hover:bg-gold-50 dark:hover:bg-emeraldDark-800 transition">
+        <span class="flex items-center gap-3"><span class="w-8 h-8 rounded-xl bg-gold-50 dark:bg-emeraldDark-800 text-gold-600 flex items-center justify-center text-sm">✦</span><span>الجمال والعناية</span></span>
+        <span class="text-bronze-800/40 dark:text-gold-300/60 text-lg">‹</span>
+      </button>
+      <button onclick="closeDrawer(); openCategoryPage('الفيتامينات')" class="w-full flex items-center justify-between px-3 py-2.5 rounded-2xl hover:bg-gold-50 dark:hover:bg-emeraldDark-800 transition">
+        <span class="flex items-center gap-3"><span class="w-8 h-8 rounded-xl bg-gold-50 dark:bg-emeraldDark-800 text-gold-600 flex items-center justify-center text-sm">✦</span><span>الفيتامينات</span></span>
+        <span class="text-bronze-800/40 dark:text-gold-300/60 text-lg">‹</span>
+      </button>
+      <button onclick="closeDrawer(); openCategoryPage('الطاقة')" class="w-full flex items-center justify-between px-3 py-2.5 rounded-2xl hover:bg-gold-50 dark:hover:bg-emeraldDark-800 transition">
+        <span class="flex items-center gap-3"><span class="w-8 h-8 rounded-xl bg-gold-50 dark:bg-emeraldDark-800 text-gold-600 flex items-center justify-center text-sm">⚡</span><span>الطاقة</span></span>
+        <span class="text-bronze-800/40 dark:text-gold-300/60 text-lg">‹</span>
+      </button>
+      <button onclick="closeDrawer(); openCategoryPage('التغذية الرياضية')" class="w-full flex items-center justify-between px-3 py-2.5 rounded-2xl hover:bg-gold-50 dark:hover:bg-emeraldDark-800 transition">
+        <span class="flex items-center gap-3"><span class="w-8 h-8 rounded-xl bg-gold-50 dark:bg-emeraldDark-800 text-gold-600 flex items-center justify-center text-sm">✦</span><span>التغذية الرياضية</span></span>
+        <span class="text-bronze-800/40 dark:text-gold-300/60 text-lg">‹</span>
+      </button>
+
+      <div class="border-t border-cream-200 dark:border-emeraldDark-800 my-2 pt-2 text-[11px] font-bold text-bronze-800/60 dark:text-gold-300/80 px-3">حسابي وخدماتي</div>
+      <button onclick="closeDrawer(); navigate('favorites')" class="w-full flex items-center justify-between px-3 py-2.5 rounded-2xl hover:bg-gold-50 dark:hover:bg-emeraldDark-800 transition">
+        <span class="flex items-center gap-3"><span>❤️</span><span>المفضلة</span></span>
+        <span class="text-bronze-800/40 text-lg">‹</span>
+      </button>
+      <button onclick="closeDrawer(); navigate('account')" class="w-full flex items-center justify-between px-3 py-2.5 rounded-2xl hover:bg-gold-50 dark:hover:bg-emeraldDark-800 transition">
+        <span class="flex items-center gap-3"><span>🔐</span><span>حسابي / لوحة المالك</span></span>
+        <span class="text-bronze-800/40 text-lg">‹</span>
+      </button>
+      <a href="https://wa.me/967777502849" target="_blank" rel="noopener" class="w-full flex items-center justify-between px-3 py-2.5 rounded-2xl bg-emerald-50 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 font-bold">
+        <span class="flex items-center gap-3"><span>💬</span><span>واتساب المتجر (777502849)</span></span>
+        <span>↗</span>
+      </a>
+    </div>
+
+    <div class="p-3 border-t border-cream-200 dark:border-emeraldDark-800">
+      <button onclick="closeDrawer(); openOffers()" class="w-full py-2.5 rounded-2xl bg-rose-900 text-white font-bold text-sm shadow">
+        🔥 عروض وخصومات صبايا إب
+      </button>
+    </div>
+  </aside>
+
+  <!-- المحتوى الرئيسي -->
+  <main id="appRoot" class="max-w-7xl mx-auto px-3 pt-3"></main>
+
+  <!-- شريط التنقل السفلي (4 أيقونات متناسقة بدون المفضلة) -->
+  <nav class="fixed bottom-0 inset-x-0 z-30 bg-white/95 dark:bg-emeraldDark-900/95 backdrop-blur border-t border-cream-200 dark:border-emeraldDark-800 py-2 px-4">
+    <div class="max-w-md mx-auto grid grid-cols-4 gap-2 text-center">
+      <button onclick="navigate('home')" data-nav="home" class="nav-btn flex flex-col items-center gap-0.5 text-xs font-bold text-gold-600">
+        <span class="text-lg">🏠</span><span>الرئيسية</span>
+      </button>
+      <button onclick="navigate('categories')" data-nav="categories" class="nav-btn flex flex-col items-center gap-0.5 text-xs font-bold text-bronze-800/60 dark:text-cream-200/60">
+        <span class="text-lg">▦</span><span>الأقسام</span>
+      </button>
+      <button onclick="navigate('cart')" data-nav="cart" class="nav-btn relative flex flex-col items-center gap-0.5 text-xs font-bold text-bronze-800/60 dark:text-cream-200/60">
+        <span class="text-lg">🛒</span><span>السلة</span>
+      </button>
+      <button onclick="navigate('account')" data-nav="account" class="nav-btn flex flex-col items-center gap-0.5 text-xs font-bold text-bronze-800/60 dark:text-cream-200/60">
+        <span class="text-lg">👤</span><span>حسابي</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- نافذة تثبيت التطبيق -->
+  <div id="installModal" class="fixed inset-0 bg-black/60 z-50 hidden items-center justify-center p-4">
+    <div class="bg-white dark:bg-emeraldDark-900 rounded-3xl max-w-sm w-full p-5 text-center shadow-2xl border border-gold-300/40">
+      <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-gold-400 to-gold-600 text-white text-3xl flex items-center justify-center mb-3 shadow">👑</div>
+      <h3 class="font-black text-lg mb-1">حمّل تطبيق صبايا إب</h3>
+      <p class="text-xs text-bronze-800/70 dark:text-cream-200/70 mb-4">تسوق أسرع وأسهل وحجز كوافير فوري مباشرة من شاشة هاتفك.</p>
+      <div class="text-right bg-cream-100 dark:bg-emeraldDark-800 rounded-2xl p-3 text-xs space-y-1.5 mb-4">
+        <p>• <b>أندرويد (Chrome):</b> اضغط القائمة (⋮) ثم <b>تثبيت التطبيق</b>.</p>
+        <p>• <b>آيفون (Safari):</b> اضغط زر المشاركة ثم <b>إضافة إلى الشاشة الرئيسية</b>.</p>
+      </div>
+      <button onclick="closeInstallModal()" class="w-full py-2.5 rounded-2xl bg-gold-500 text-white font-bold text-sm">حسناً</button>
+    </div>
+  </div>
+
+  <!-- نافذة المعاينة السريعة للمنتج -->
+  <div id="quickViewModal" class="fixed inset-0 bg-black/60 backdrop-blur-xs z-50 hidden items-end sm:items-center justify-center p-0 sm:p-4" onclick="if(event.target===this) closeQuickView()">
+    <div id="quickViewContent" class="bg-white dark:bg-emeraldDark-900 rounded-t-3xl sm:rounded-3xl max-w-md w-full p-5 shadow-2xl border border-gold-300/40 max-h-[85vh] overflow-y-auto"></div>
+  </div>
+
+  <!-- إشعار Toast -->
+  <div id="toast" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 bg-bronze-900 text-white text-xs font-bold px-4 py-2.5 rounded-full shadow-xl hidden whitespace-nowrap"></div>
+
+  <script>
+    const STORE_PHONE = '777502849';
+    const STORE_WA = '967777502849';
+    const DEFAULT_OWNER_PIN = '7775';
+
+    // ✅ 1) رابط صورة الشعار
+    const LOGO_URL = 'https://i.postimg.cc/QtshBgcX/Gemini-Generated-Image.png';
+
+    const CATEGORIES = [
+      { id: 'الكوافير', name: 'الكوافير', icon: '👑', color: 'from-gold-200 to-amber-100' },
+      { id: 'مكملات غذائية', name: 'مكملات غذائية', icon: '🍃', color: 'from-emerald-50 to-gold-50' },
+      { id: 'شي إن', name: 'شي إن', icon: '👗', color: 'from-rose-50 to-amber-100' },
+      { id: 'الجمال والعناية', name: 'الجمال والعناية', icon: '💄', color: 'from-rose-50 to-pink-100' },
+      { id: 'الفيتامينات', name: 'الفيتامينات', icon: '💊', color: 'from-amber-50 to-orange-100' },
+      { id: 'الجهاز الهضمي', name: 'الجهاز الهضمي', icon: '🌿', color: 'from-emerald-50 to-teal-100' },
+      { id: 'التغذية الرياضية', name: 'التغذية الرياضية', icon: '💪', color: 'from-sky-50 to-blue-100' },
+      { id: 'الصحة العامة والمناعة', name: 'الصحة العامة والمناعة', icon: '🛡️', color: 'from-purple-50 to-amber-50' },
+      { id: 'الرضع والأطفال', name: 'الرضع والأطفال', icon: '🍼', color: 'from-yellow-50 to-gold-100' },
+      { id: 'الطاقة', name: 'الطاقة', icon: '⚡', color: 'from-yellow-50 to-amber-100' }
+    ];
+
+    const SALON_PACKAGES = [
+      { id: 's1', name: 'باقة مكياج عرائس ملكي', price: 45000, duration: '3 ساعات', badge: 'الأكثر طلباً', emoji: '👰', desc: 'مكياج عرائس كامل + رموش + تجهيز بشرة وتثبيت 24 ساعة.' },
+      { id: 's2', name: 'مكياج سهرة ناعم أو فخم', price: 15000, duration: 'ساعة ونصف', badge: 'مميز', emoji: '💄', desc: 'إطلالة سهرة متناسقة مع لون الفستان وملامح الوجه.' },
+      { id: 's3', name: 'تسريحة شعر عرائس / سهرة', price: 12000, duration: 'ساعة', badge: 'جديد', emoji: '💇‍♀️', desc: 'تسريحة مرفوعة أو ويفي مع تثبيت احترافي وإكسسوار.' },
+      { id: 's4', name: 'جلسة تنظيف بشرة عميق', price: 10000, duration: '50 دقيقة', badge: 'عناية', emoji: '✨', desc: 'تنظيف عميق، بخار، تقشير لطيف وماسك نضارة.' }
+    ];
+
+    const BASE_PRODUCTS = [
+      { id: "p1", brand: "Sabya Gold", name: "سيروم فيتامين سي للنضارة والإشراق", priceYER: 8500, oldPriceYER: 10500, category: "الجمال والعناية", rating: 4.9, reviews: 184, badge: "الأكثر طلباً", emoji: "✨", img: "", features: ["نضارة فورية", "تفتيح لطيف"], desc: "سيروم مركز يمنح البشرة إشراقة ونضارة طبيعية." },
+      { id: "p2", brand: "Sabya Luxury", name: "مجموعة عطور ملكية نسائية 100 مل", priceYER: 19500, oldPriceYER: 24000, category: "الجمال والعناية", rating: 4.8, reviews: 129, badge: "جديد", emoji: "🌸", img: "", features: ["ثبات عالي", "رائحة فاخرة"], desc: "عطر نسائي فاخر بثبات يدوم طوال اليوم." },
+      { id: "p9", brand: "Vitality Pure", name: "مكمل فيتامينات متعددة للصحة العامة والمناعة", priceYER: 11200, oldPriceYER: 13800, category: "الفيتامينات", rating: 4.9, reviews: 215, badge: "الأكثر طلباً", emoji: "💊", img: "", features: ["فيتامين D3", "فيتامين C", "زنك"], desc: "تركيبة متكاملة لدعم المناعة والنشاط اليومي." },
+      { id: "p10", brand: "Vitality Pure", name: "بروتين نقي 100% للتغذية الرياضية واللياقة", priceYER: 18500, oldPriceYER: 22000, category: "التغذية الرياضية", rating: 4.8, reviews: 164, badge: "جديد", emoji: "💪", img: "", features: ["بروتين نقي", "بدون سكر مضاف"], desc: "بروتين نباتي نقي سريع الامتصاص لدعم اللياقة." },
+      { id: "p11", brand: "SHEIN Curve & Chic", name: "فستان سهرة ناعم بقصة عصرية - إصدار شي إن", priceYER: 16500, oldPriceYER: 20500, category: "شي إن", rating: 4.9, reviews: 142, badge: "ترند شي إن", emoji: "👗", img: "", features: ["قماش ناعم ومريح", "مقاسات متعددة"], desc: "قطعة مختارة من تشكيلة شي إن للسهرات والمناسبات." },
+      { id: "p12", brand: "SHEIN Beauty", name: "حقيبة يد صغيرة ذهبية وإكسسوارات تنسيق - شي إن", priceYER: 9800, oldPriceYER: 12000, category: "شي إن", rating: 4.8, reviews: 96, badge: "جديد", emoji: "👜", img: "", features: ["سلسلة قابلة للإزالة", "خفيفة الوزن"], desc: "إكسسوار أنيق من شي إن يكمّل إطلالتكِ اليومية." },
+      { id: "p13", brand: "Vitality Herbs", name: "مكمل غذائي طبيعي للشعر والأظافر", priceYER: 12500, oldPriceYER: 15000, category: "مكملات غذائية", rating: 4.9, reviews: 178, badge: "الأكثر مبيعاً", emoji: "🍃", img: "", features: ["بيوتين", "كولاجين بحري"], desc: "مكمل غذائي يدعم كثافة الشعر وقوة الأظافر." },
+      { id: 1, brand: "جارو فورميلاز", name: "فولات الميثيل النباتية صرف، 400 مكجم، 60 كبسولة نباتية", price: 10818, category: "الفيتامينات", img: "https://i.postimg.cc/wTB22x5s/1000021935-cutout.png", features: ["الشكل النشط بيولوجياً من حمض الفوليك لسهولة الامتصاص", "يدعم صحة القلب والأوعية الدموية ووظائف الدماغ", "60 كبسولة نباتية مناسبة للنباتيين"] },
+      { id: 2, brand: "دكتورز بيست", name: "فيتامين ب المركب النشط كلياً مع الكواترفوليك، 30 كبسولة نباتية", price: 10684, category: "الفيتامينات", img: "https://i.postimg.cc/G3XJ4w00/1000021955-cutout.png", features: ["يحتوي على فيتامينات ب بأشكالها النشطة بيولوجياً لامتصاص فائق", "يدعم إنتاج الطاقة وصحة الجهاز العصبي والتمثيل الغذائي", "مدعم بحمض الفوليك النشط Quatrefolic"] },
+      { id: 3, brand: "فيوتشربيوتيكس", name: "فيتامين ك 2 + د 3 ، 60 كبسولة", price: 9032, category: "الفيتامينات", img: "https://i.postimg.cc/256dr06d/1000021973-cutout.png", features: ["يدعم صحة العظام القوية (فيتامين ك2 MK-7 مع فيتامين د3)", "يعزز صحة القلب والأوعية الدموية", "خالٍ من الغلوتين والصويا، 60 كبسولة"] },
+      { id: 4, brand: "كاليفورنيا غولد نيوتريشن", name: "Buffered Gold C® ، أسكوربات الصوديوم الذهبية (فيتامين جـ) ، 60 كبسولة نباتية", price: 8514, category: "الفيتامينات", img: "https://i.postimg.cc/nzgNL7k3/1000022324-cutout.png", features: ["فيتامين ج غير حمضي (أسكوربات الصوديوم) بتركيز 750 ملجم", "لطيف جداً على المعدة ويدعم الجهاز المناعي ومضادات الأكسدة", "60 كبسولة نباتية خالية من الغلوتين والصويا"] },
+      { id: 5, brand: "كاليفورنيا غولد نيوتريشن", name: "Gummiology، حلوى علكية بمركب فيتامينات B مع فيتاميني B6 و B12 وحمض الفوليك والبيوتين، بنكهة الفراولة، 45 قطعة علكية نباتية", price: 9522, category: "الفيتامينات", img: "https://i.postimg.cc/zvk0ktc1/1000021931-cutout.png", features: ["يدعم إنتاج الطاقة والتمثيل الغذائي", "يحتوي على فيتامينات B6 و B12 والبيوتين وحمض الفوليك", "حلوى نباتية بنكهة الفراولة اللذيذة وخالية من الجيلاتين"] },
+      { id: 6, brand: "كاليفورنيا غولد نيوتريشن", name: "Vitamin C Gummies 250mg", price: 10500, category: "الفيتامينات", img: "https://i.postimg.cc/90srHbXY/1000019613-Photoroom.png", features: ["مضاد أكسدة قوي يدعم المناعة", "مضغوطات هلامية بنكهة الفواكه الطبيعية", "مناسب للكبار والصغار"] },
+      { id: 7, brand: "كاليفورنيا غولد نيوتريشن", name: "أقراص فيتامين ج للمضغ المعززة بفيتامين أ من بيتا-كاروتين 100%، البرتقال، 90 قرصًا للمضغ نباتيًا", price: 12265, category: "الفيتامينات", img: "https://i.postimg.cc/05pVtHJw/1000022051-cutout.png", features: ["يدعم صحة الجهاز المناعي ومضادات الأكسدة اليومية", "معزز بفيتامين أ من بيتا-كاروتين 100% وفيتامين ج", "90 قرصاً نباتياً للمضغ بنكهة البرتقال وخالٍ من الجيلاتين"] },
+      { id: 8, brand: "كاليفورنيا غولد نيوتريشن", name: "حديد® Ferrochel (مكرر جليسينات)، 36 ملجم، 90 كبسولة نباتية", price: 9253, category: "الفيتامينات", img: "https://i.postimg.cc/2SHcQbBS/1000022043-cutout.png", features: ["يدعم مستويات الحديد وصحة الدم والنشاط اليومي", "مكرر جليسينات الحديد Ferrochel لطيف على المعدة ولا يسبب الإمساك", "90 كبسولة نباتية مناسبة للنباتيين"] },
+      { id: 9, brand: "كاليفورنيا غولد نيوتريشن", name: "حمض الفوليك، خالٍ من الكحول، 1 أونصة سائلة (30 مل)", price: 11458, category: "الفيتامينات", img: "https://i.postimg.cc/MGQT7Brn/1000022013-cutout.png", features: ["الشكل النشط بيولوجياً من حمض الفوليك (Folinic Acid)", "سائل سريع الامتصاص وخالٍ من الكحول والغلوتين والصويا", "عبوة قطارة 30 مل لسهولة الجرعة"] },
+      { id: 10, brand: "كاليفورنيا غولد نيوتريشن", name: "فيتامين (د3) + (ك2)، 60 كبسولة نباتية", price: 8016, category: "الفيتامينات", img: "https://i.postimg.cc/pXcX3CwF/1000022023-cutout.png", features: ["يدعم صحة العظام والأسنان والقلب والأوعية الدموية", "تركيبة متوازنة من فيتامين D3 وفيتامين K2", "60 كبسولة نباتية خالية من الغلوتين والصويا"] },
+      { id: 11, brand: "كاليفورنيا غولد نيوتريشن", name: "قطرات فيتامين د3 للرضع، 10 مكجم (400 وحدة دولية)، 0.34 أونصة سائلة (10 مل)", price: 9112, category: "الفيتامينات", img: "https://i.postimg.cc/tCNmgmqn/1000022029-cutout.png", features: ["يدعم نمو العظام والمناعة للرضع (400 وحدة دولية لكل جرعة)", "قطرات سائلة خالية من الكحول والغلوتين والصويا", "عبوة قطارة 10 مل مناسبة للرضع"] },
+      { id: 12, brand: "كاليفورنيا غولد نيوتريشن", name: "مركب فيتامينات ب المعزز بالفولات والبيوتين وحمض البانتوثنيك وفيتامين ب6، 60 كبسولة نباتية", price: 10900, category: "الفيتامينات", img: "https://i.postimg.cc/dtjGCbZ9/1000021984-cutout.png", features: ["مجموعة متكاملة من فيتامينات ب لدعم الطاقة والتمثيل الغذائي", "مدعم بالفولات النشط Magnafolate والبيوتين وفيتامين ب6", "60 كبسولة نباتية خالية من الغلوتين والصويا"] },
+      { id: 13, brand: "كونتري لايف", name: "فيتامين جـ المخفف ، 100 قرص", price: 14153, category: "الفيتامينات", img: "https://i.postimg.cc/vZhjVCh5/1000022330-cutout.png", features: ["فيتامين سي مخفف لطيف على المعدة الحساسة (1,000 ملجم)", "مدعم بـ 150 ملجم من البيوفلافونويد لتعزيز الامتصاص والمناعة", "100 قرص نباتي معتمد خالٍ من الغلوتين"] },
+      { id: 14, brand: "لايف إكستانشن", name: "أقراص Two-Per-Day، 60 قرص", price: 11713, category: "الفيتامينات", img: "https://i.postimg.cc/vHFvf7qQ/1000021971-cutout.png", features: ["فيتامينات ومعادن متعددة عالية الفعالية لدعم الصحة اليومية", "يحتوي على مضادات أكسدة قوية ومغذيات نشطة بيولوجياً", "60 قرصاً تكفي لمدة شهر كامل"] },
+      { id: 15, brand: "ماري روثس", name: "فيتامينات متعددة سائلة صباحية + لنمو الشعر ، خوخ ومانجو ، 15.22 أونصة سائلة (450 مل)", price: 23098, category: "الفيتامينات", img: "https://i.postimg.cc/cHGJXJVF/1000022015-cutout.png", features: ["يدعم نمو الشعر وكثافته بتركيبة Lustriva المدروسة سريرياً", "فيتامينات متعددة سائلة صباحية لزيادة الطاقة والحيوية اليومية", "بنكهة الخوخ والمانجو الطبيعية، عبوة 450 مل"] },
+      { id: 16, brand: "ميغا فود", name: "Blood Builder Iron Supplement", price: 16900, category: "الفيتامينات", img: "https://i.postimg.cc/2Stmcy6v/1000019619-Photoroom.png", features: ["يعالج نقص الحديد دون الإمساك المعتاد", "مصنوع من طعام حقيقي كامل المغذيات", "يزيد من مستويات الطاقة والحيوية"] },
+      { id: 17, brand: "ناتشورز واي", name: "Alive! أقراص متعدد فيتامينات ممتاز للمضغ للأطفال، بنكهات الكرز والبرتقال والعنب، 60 قرصاً للمضغ", price: 11240, category: "الفيتامينات", img: "https://i.postimg.cc/cCkQ2Y7k/1000021951-cutout.png", features: ["فيتامينات متعددة متكاملة لدعم نمو ومناعة الأطفال", "مدعم بمزيج الفواكه والخضروات الطبيعية", "علكات نباتية لذيذة بنكهات الكرز والبرتقال والعنب"] },
+      { id: 18, brand: "ناتورز باونتي", name: "Vitamin D3 5000 IU", price: 9500, category: "الفيتامينات", img: "https://i.postimg.cc/x16S16ZY/1000019126-Photoroom.png", features: ["يعزز امتصاص الكالسيوم لصحة العظام والأسنان", "يدعم الجهاز المناعي ووظائف الأعصاب", "سهل البلع وسريع الذوبان"] },
+      { id: 19, brand: "ناو فودز", name: "حديد، 18 مل، 120 كبسولة نباتية", price: 10645, category: "الفيتامينات", img: "https://i.postimg.cc/xdCDNHq9/1000021914-cutout.png", features: ["معدن أساسي لدعم مستويات الحديد في الدم", "تركيبة لطيفة على المعدة ولا تسبب الإمساك (Ferrochel)", "120 كبسولة نباتية عالية الامتصاص"] },
+      { id: 20, brand: "ناو فودز", name: "فيتامين أ، 3000 مكجم (10,000 وحدة دولية)، 100 كبسولة هلامية", price: 8013, category: "الفيتامينات", img: "https://i.postimg.cc/VvZjpM95/1000021939-cutout.png", features: ["يدعم صحة العين والرؤية السليمة", "يعزز صحة الجلد والأغشية المخاطية", "يقوي وظائف الجهاز المناعي للجسم"] },
+      { id: 21, brand: "ناو فودز", name: "فيتامين ب-12، 100 قرص استحلاب", price: 8752, category: "الفيتامينات", img: "https://i.postimg.cc/C5C28w81/1000022265-cutout.png", features: ["يدعم صحة الجهاز العصبي وإنتاج الطاقة الخلوية", "تركيز 1,000 مكجم مدعم بحمض الفوليك", "100 قرص استحلاب سريع الذوبان والامتصاص"] },
+      { id: 22, brand: "ناو فودز", name: "فيتامين د 3 وك 2 ، 120 كبسولة", price: 10621, category: "الفيتامينات", img: "https://i.postimg.cc/kXmpqdm9/1000022031-cutout.png", features: ["يدعم صحة العظام والقلب والأوعية الدموية", "يجمع بين فيتامين D3 (1,000 وحدة) وفيتامين K2 (45 مكجم)", "120 كبسولة عالية الجودة"] },
+      { id: 23, brand: "ناو فودز", name: "فيتامين د-3، عالي الفعالية، 2,000 وحدة دولية، 240 كبسولة هلامية", price: 10501, category: "الفيتامينات", img: "https://i.postimg.cc/13zM3m77/1000022063-cutout.png", features: ["يدعم صحة العظام والأسنان والعضلات والجهاز المناعي", "عالي الفعالية بتركيز 2,000 وحدة دولية لكل كبسولة", "240 كبسولة هلامية اقتصادية"] },
+      { id: 24, brand: "نوتريكوست", name: "فيتامين ك 2 + فيتامين د 3، 120 كبسولة هلامية", price: 12816, category: "الفيتامينات", img: "https://i.postimg.cc/KcfQt3Th/1000021937-cutout.png", features: ["يعزز امتصاص الكالسيوم وتوجيهه للعظام والأسنان", "يدعم صحة القلب والشرايين والجهاز المناعي", "تركيبة مزدوجة فعالة (125 مكجم د3 + 100 مكجم ك2)"] },
+      { id: 25, brand: "21 سينتري", name: "علكات هيدرات الإلكتروليت ، برتقال ، 60 علكة", price: 12920, category: "الطاقة", img: "https://i.postimg.cc/jd5JT79V/1000022590-cutout.png", features: ["مركب معادن أساسية لتعويض السوائل ودعم الاستشفاء", "علكات سهلة التناول ومناسبة أثناء التنقل والرياضة", "60 علكة نباتية خالية من الغلوتين بنكهة البرتقال"] },
+      { id: 26, brand: "أوبتيموم نيوتريشن", name: "Gold Standard BCAA Energy", price: 18500, category: "الطاقة", img: "https://i.postimg.cc/c4QXkbJy/1000019605-Photoroom.png", features: ["يعزز طاقة الجسم والتركيز الذهني", "يمنع هدم العضلات أثناء التمارين", "مزيج منعش ولذيذ الطعم"] },
+      { id: 27, brand: "أولماكس", name: "كرياتين، مصنف دوائي، دون نكهات ، 3.53 أونصات (100 جم)", price: 10000, category: "الطاقة", img: "https://i.postimg.cc/nrxYThV3/1000022464-cutout.png", features: ["كرياتين مونوهيدرات نقي مصنف دوائياً (CreaSyn)", "يزيد من القوة العضلية والكتلة والأداء في التمارين عالية الشدة"] },
+      { id: 28, brand: "إكستند", name: "Sport® Recovery، بنكهة توت العليق الأزرق المُثلّج، 10.2 أونصات (288 جم)", price: 18528, category: "الطاقة", img: "https://i.postimg.cc/J0jY4F0g/1000022449-cutout.png", features: ["يحتوي على 5 جم BCAA لدعم الاستشفاء العضلي والترطيب الأساسي", "خالٍ من السكر ومناسب لدعم الأداء الرياضي", "30 حصة بنكهة توت العليق الأزرق المثلج (288 جم)"] },
+      { id: 29, brand: "إكستند", name: "الأحماض الأمينية متشعبة السلسلة (BCAA) بمقدار 7 جم، بنكهة البطيخ، 13.2 أونصة (375 جم)", price: 21941, category: "الطاقة", img: "https://i.postimg.cc/q7gmCqgj/1000022453-cutout.png", features: ["يوفر 7 جم من الأحماض الأمينية BCAA مع الإلكتروليتات للاستشفاء العضلي", "خالٍ تماماً من السكر والكربوهيدرات", "30 حصة بنكهة البطيخ المنعشة (375 جم)"] },
+      { id: 30, brand: "إم أر إم نيوتريشن", name: "ترطيب + معزز للإلكتروليتات ، البرتقال والمانجو ، 4.76 أونصة (135 جم)", price: 9291, category: "الطاقة", img: "https://i.postimg.cc/xC3bfyYs/1000022581-cutout.png", features: ["يعزز توازن السوائل والإلكتروليتات في الجسم بسرعة", "مناسب للرياضيين والنشاط اليومي في الأجواء الحارة", "بنكهة البرتقال والمانجو الطبيعية (135 جم)"] },
+      { id: 31, brand: "إم أر إم نيوتريشن", name: "تعزيز الترطيب + الإلكتروليتات ، توت الأساي ، 4.76 أونصة (135 جم)", price: 9243, category: "الطاقة", img: "https://i.postimg.cc/dttG0XhX/1000022575-cutout.png", features: ["تركيبة ترطيب متوازنة لتعويض الأملاح والمعادن المفقودة", "يدعم النشاط البدني والحيوية طوال اليوم", "بنكهة توت الأساي الطبيعية (135 جم)"] },
+      { id: 32, brand: "إيفلوشن نوتريشن", name: "إلكتروليت ، ترطيب مكثف ، بدون نكهات ، 3.53 أونصة (100 جم)", price: 11703, category: "الطاقة", img: "https://i.postimg.cc/cLP3XLXY/1000022579-cutout.png", features: ["يحتوي على 8 إلكتروليتات أساسية لدعم الترطيب والتحمل", "بدون نكهات ليسهل إضافته إلى الماء أو أي مشروب رياضي", "50 حصة عالية الفعالية (100 جم)"] },
+      { id: 33, brand: "إيفلوشن نوتريشن", name: "إلكتروليت، ترطيب زيادة الكثافة، بنكهة الليمون، 111 جم", price: 12938, category: "الطاقة", img: "https://i.postimg.cc/MTqvFMRQ/1000022596-cutout.png", features: ["يوفر 8 إلكتروليتات أساسية لتعزيز الترطيب والأداء الرياضي", "يساعد في زيادة القدرة على التحمل وتسريع الاستشفاء", "بنكهة الليمون المنعشة، 30 حصة (111 جم)"] },
+      { id: 34, brand: "ترانسبارنت لابس", name: "المجموعة الأساسية ، تركيبة إلكتروليت مرطبة ، نكهة استوائية ، 0.7 رطل (320 جم)", price: 23752, category: "الطاقة", img: "https://i.postimg.cc/15CwVH61/1000022573-cutout.png", features: ["تركيبة ترطيب متقدمة مع التورين وماء جوز الهند والمعادن", "محلى طبيعياً وخالٍ من الألوان والنكهات الاصطناعية", "40 حصة بنكهة استوائية منعشة (320 جم)"] },
+      { id: 35, brand: "تريس", name: "مسحوق إلكتروليت مناسب لنظام كيتو، خالٍ من السكر، بنكهة الليمون الحامض، 11.6 أونصة (330 جم)", price: 24818, category: "الطاقة", img: "https://i.postimg.cc/wT0ccHKg/1000022559-cutout.png", features: ["مصمم خصيصاً لنظام الكيتو والأنظمة منخفضة الكربوهيدرات", "خالٍ تماماً من السكر والكربوهيدرات لتعويض الأملاح ومنع إرهاق الكيتو", "55 حصة بنكهة الليمون الحامض (330 جم)"] },
+      { id: 36, brand: "دكتورز بيست", name: "مساعد الإنزيم Q10 عالي الامتصاص، 60 كبسولة هلامية", price: 12038, category: "الطاقة", img: "https://i.postimg.cc/Kv0g4TQk/1000026589-cutout.png", features: ["يدعم صحة القلب وإنتاج الطاقة في الخلايا", "مدعم بخلاصة BioPerine لزيادة الامتصاص والتوافر الحيوي", "60 كبسولة هلامية بتركيز 100 ملجم"] },
+      { id: 37, brand: "ريل كيتونس", name: "Elevate ، برتقال ، 7 أكياس ، 0.43 أونصة (12.3 جم) لكل كيس", price: 18833, category: "الطاقة", img: "https://i.postimg.cc/28wTchZT/1000022457-cutout.png", features: ["مدعم بكيتونات goBHB مع الدهون الثلاثية MCTs لطاقة فورية", "يعزز التركيز الذهني والترطيب ويدعم حالة الكيتوزية", "7 أكياس بنكهة البرتقال المنعشة"] },
+      { id: 38, brand: "ريل كيتونس", name: "Lipo Burn3X ، 60 كبسولة", price: 21282, category: "الطاقة", img: "https://i.postimg.cc/DfQc0L5R/1000022470-cutout.png", features: ["مدعم بكيتونات goBHB الحاصلة على براءة اختراع والكافيين", "يعزز الطاقة والتركيز ويدعم حرق الدهون والتمثيل الغذائي", "60 كبسولة عالية الفعالية"] },
+      { id: 39, brand: "سالتستيك", name: "كبسولات إلكتروليت، 100 كبسولة نباتية", price: 19722, category: "الطاقة", img: "https://i.postimg.cc/gcyKj8NL/1000022553-cutout.png", features: ["تقلل من الإجهاد الحراري وتقلصات العضلات أثناء التمارين الشاقة", "تحافظ على مستويات الإلكتروليت المتوازنة وتزيد القدرة على التحمل", "100 كبسولة نباتية سهلة البلع"] },
+      { id: 40, brand: "سبورتس ريسورش", name: "Keto Plus MCT Oil", price: 21500, category: "الطاقة", img: "https://i.postimg.cc/zDkNm0vB/1000019618-Photoroom.png", features: ["يعزز طاقة الكيتو والتركيز الذهني السريع", "مستخلص من جوز الهند النقي 100%", "يدعم حرق الدهون وصحة الأنسجة"] },
+      { id: 41, brand: "صانووريور", name: "Sport ، بروتين عضوي نشط ، شيكولاتة ، 2.2 رطل (1 كجم)", price: 31921, category: "الطاقة", img: "https://i.postimg.cc/7h1XyTQz/1000022455-cutout.png", features: ["بروتين نباتي عضوي كامل مع الأحماض الأمينية متشعبة السلسلة BCAA", "يدعم بناء العضلات وتسريع الاستشفاء بعد التمارين", "بنكهة الشوكولاتة الغنية، عبوة 1 كجم"] },
+      { id: 42, brand: "صانووريور", name: "Sport ، لما قبل التمارين الرياضية ، بنكهة توت العليق الأزرق والأناناس ، 11.1 أونصة (315 جم)", price: 27519, category: "الطاقة", img: "https://i.postimg.cc/YCVGzwJs/1000026593-cutout.png", features: ["يعزز الطاقة والتركيز الذهني وتدفق الدم قبل التمرين", "يحتوي على 250 ملجم كافيين طبيعي وبيتا ألانين ول-سيترولين", "بنكهة توت العليق الأزرق والأناناس المنعشة (315 جم)"] },
+      { id: 43, brand: "صانووريور", name: "الترطيب النشط، عصير الأناناس، 18 عبوة، 0.24 أونصة (7 جم) لكل منها", price: 21589, category: "الطاقة", img: "https://i.postimg.cc/NMmk1Hty/1000022461-cutout.png", features: ["يجمع بين الإلكتروليتات المرطبة وفيتامين C للمناعة وفيتامين B12 للطاقة", "18 عبوة فردية عملية سهلة الحمل والاستخدام", "بنكهة عصير الأناناس الطبيعية المنعشة"] },
+      { id: 44, brand: "صانووريور", name: "مزيج Warrior من الخضار الفائقة، بروتين + خضار، بدون نكهات، 1.65 رطل (750 جم)", price: 32532, category: "الطاقة", img: "https://i.postimg.cc/VvF9hPdj/1000022468-cutout.png", features: ["يوفر 19 جم بروتين نباتي عضوي مع حصة كاملة من الخضار الفائقة", "خالٍ من السكر المضاف والنكهات الاصطناعية", "عبوة 750 جم لدعم التغذية المتكاملة وبناء العضلات"] },
+      { id: 45, brand: "كاليفورنيا غولد نيوتريشن", name: "(NMN) أحادي نيوكليوتيد النيكوتيناميد، 175 ملجم، 60 كبسولة نباتية", price: 13351, category: "الطاقة", img: "https://i.postimg.cc/T1CYdJp6/1000022017-cutout.png", features: ["يدعم مستويات NAD+ والطاقة الخلوية والحيوية", "يعزز صحة الخلايا والتمثيل الغذائي والشيخوخة الصحية", "60 كبسولة نباتية بتركيز 175 ملجم لكل كبسولة"] },
+      { id: 46, brand: "كاليفورنيا غولد نيوتريشن", name: "HydrationUP® ، مزيج شراب إلكتروليت مع الكالسيوم والبوتاسيوم وفيتامين ج وفيتامين هـ ، استوائي ، 8 أونصات (227 جم)", price: 18643, category: "الطاقة", img: "https://i.postimg.cc/QNqphsdr/1000022571-cutout.png", features: ["مزيج إلكتروليتات متكامل مع الكالسيوم والبوتاسيوم وفيتامين C و E", "يدعم الترطيب السريع وتعويض المعادن بعد التمرين", "نكهة استوائية طبيعية، عبوة 227 جم"] },
+      { id: 47, brand: "كاليفورنيا غولد نيوتريشن", name: "HydrationUP® ، مزيج شراب إلكتروليت مع الكالسيوم والبوتاسيوم وفيتامين ج وفيتامين هـ ، حمضي ، 8 أونصات (227 جم)", price: 18643, category: "الطاقة", img: "https://i.postimg.cc/fyMmmqBn/1000022569-cutout.png", features: ["مزيج إلكتروليتات متكامل مع الكالسيوم والبوتاسيوم وفيتامين C و E", "يساعد في الحفاظ على توازن السوائل والطاقة اليومية", "نكهة حمضية منعشة، عبوة 227 جم"] },
+      { id: 48, brand: "كاليفورنيا غولد نيوتريشن", name: "الإنزيم المساعد Q10، 100 ملجم، 30 كبسولة هلامية نباتية", price: 8534, category: "الطاقة", img: "https://i.postimg.cc/0j1BnJ56/1000021923-cutout.png", features: ["يدعم إنتاج الطاقة الخلوية وصحة القلب", "مضاد أكسدة قوي مخمر طبيعياً", "30 كبسولة هلامية نباتية سريعة الامتصاص"] },
+      { id: 49, brand: "كاليفورنيا غولد نيوتريشن", name: "مجموعة المنتجات الرياضية، كيرياتين مونوهيدريت نقي، 750 ملجم، 240 كبسولة نباتية صرف", price: 15133, category: "الطاقة", img: "https://i.postimg.cc/dtw4gm2J/1000022055-cutout.png", features: ["يدعم القوة العضلية والأداء البدني والطاقة أثناء التمارين", "كرياتين مونوهيدريت نقي بتركيز 750 ملجم لكل كبسولة", "240 كبسولة نباتية صرف خالية من الغلوتين والصويا"] },
+      { id: 50, brand: "كونول", name: "100 ، Ultra CoQ10 ملجم ، 21 كبسولة هلامية", price: 10195, category: "الطاقة", img: "https://i.postimg.cc/pd4sSwZ0/1000022045-cutout.png", features: ["يدعم صحة القلب وإنتاج الطاقة الخلوية بكفاءة عالية", "تركيبة Ultra CoQ10 قابلة للذوبان في الماء والدهون لامتصاص فائق", "21 كبسولة هلامية بتركيز 100 ملجم"] },
+      { id: 51, brand: "كيور هايدريشن", name: "مزيج الإلكتروليتات المرطب، التوت والرمان، 14 كيسًا، 0.29 أونصة (8.3 جم) لكل كيس", price: 20467, category: "الطاقة", img: "https://i.postimg.cc/286BYZtd/1000022586-cutout.png", features: ["ترطيب متطور قائم على مكونات نباتية وبدون سكر مضاف", "أكياس فردية عملية سهلة الحمل والاستخدام في أي وقت", "14 كيساً بنكهة التوت والرمان الطبيعية"] },
+      { id: 52, brand: "لايف إكستانشن", name: "يوبيكوينول فائق انزيم 100ملجم، 30 كبسولة هلامية", price: 29000, category: "الطاقة", img: "https://i.postimg.cc/zftw6BGv/1000020219-cutout.png", features: ["طاقة خلوية وميتوكندريا", "صحة القلب", "مضادات أكسدة"] },
+      { id: 53, brand: "ناو فودز", name: "CoQ10 100 mg with Hawthorn", price: 19900, category: "الطاقة", img: "https://i.postimg.cc/sfWBpFTb/1000019616-Photoroom.png", features: ["يدعم صحة عضلة القلب وإنتاج الطاقة الخلوية", "مضاد أكسدة قوي يحارب الشيخوخة المبكرة", "مدعم بخلاصة الزعرور لفائدة مضاعفة"] },
+      { id: 54, brand: "ناو فودز", name: "Sports، Effer-Hydrate، بالليمون الحامض، 10 أقراص، 1.8 أونصة (51 جم)", price: 8650, category: "الطاقة", img: "https://i.postimg.cc/nhW4gkc9/1000022565-cutout.png", features: ["أقراص فوارة سريعة الذوبان لتعويض الإلكتروليتات والأملاح", "مثالية للرياضيين وأثناء السفر والنشاط البدني", "10 أقراص فوارة بنكهة الليمون الحامض المنعشة"] },
+      { id: 55, brand: "ناو فودز", name: "Sports، Effer-Hydrate، بخليط التوت، 10 أقراص، 1.8 أونصة (51 جم)", price: 8650, category: "الطاقة", img: "https://i.postimg.cc/DZXBBNrw/1000022451-cutout.png", features: ["أقراص إلكتروليت فوارة لتعزيز الاستشفاء والترطيب السريع", "مثالية لتعويض الأملاح بعد الجري والتمارين الرياضية", "10 أقراص فوارة بنكهة خليط التوت"] },
+      { id: 56, brand: "ناو فودز", name: "استيل-ل-كارنيتين، 500ملجم، 100 كبسولة نباتية", price: 20000, category: "الطاقة", img: "https://i.postimg.cc/rp99qjyY/1000020216-cutout.png", features: ["طاقة خلوية", "دعم إدراكي عصبي", "استقلاب الدهون"] },
+      { id: 57, brand: "ناو فودز", name: "سلسلة المنتجات الرياضية كرياتين مونوهايدريت", price: 6540, category: "الطاقة", img: "https://i.postimg.cc/L58ynm2X/1000020180-Photoroom.png", features: ["دعم الطاقة القصيرة المدى", "الأداء أثناء التدريب عالي الشدة", "قوة وكتلة عضلية خالية من الدهون"] },
+      { id: 58, brand: "ناو فودز", name: "ل-تيروسين، 500 ملجم، 120 كبسولة", price: 11810, category: "الطاقة", img: "https://i.postimg.cc/rsZS3WGK/1000021949-cutout.png", features: ["يدعم اليقظة الذهنية والتركيز وصفاء الذهن", "يساهم في إنتاج النواقل العصبية ووظائف الغدة الدرقية", "يساعد الجسم على التكيف مع الإجهاد الذهني"] },
+      { id: 59, brand: "نوترابيو لابس", name: "Intra Blast ، متطور أثناء التمرين ، بنكهة الفراولة والليمون ، 1.61 رطل (734 جم)", price: 29814, category: "الطاقة", img: "https://i.postimg.cc/j50zdSfN/1000022567-cutout.png", features: ["تركيبة متطورة أثناء التمرين بالأحماض الأمينية والجلوتامين والإلكتروليتات", "يمنع الإجهاد العضلي ويعزز الاستشفاء والقدرة على التحمل", "بنكهة الفراولة والليمون، عبوة كبيرة 734 جم"] },
+      { id: 60, brand: "نوتريكس ريسورش", name: "أحماض أمينية أساسية معززة للترطيب، التفاح والكمثرى، 13.76 أونصة (390 جم)", price: 21932, category: "الطاقة", img: "https://i.postimg.cc/N0hyRP0s/1000022594-cutout.png", features: ["يجمع بين الأحماض الأمينية الأساسية (EAA) وإلكتروليتات الترطيب", "يعزز بناء العضلات والاستشفاء أثناء وبعد التمرين", "بنكهة التفاح والكمثرى اللذيذة، 30 حصة (390 جم)"] },
+      { id: 61, brand: "نوتريكوست", name: "B-Complex 100 mg", price: 12200, category: "الطاقة", img: "https://i.postimg.cc/rFLDjhbt/1000019617-Photoroom.png", features: ["مجموعة فيتامينات ب الكاملة لإنتاج الطاقة", "يدعم صحة الجهاز العصبي وخلايا الدم الحمراء", "يقلل الشعور بالإرهاق والتعب"] },
+      { id: 62, brand: "نوتريكوست", name: "إلكتروليتات ، مركب ترطيب متطور ، توت العليق الأزرق ، 8.4 أونصة (234 جم)", price: 15650, category: "الطاقة", img: "https://i.postimg.cc/KYXKts8H/1000022592-cutout.png", features: ["مركب ترطيب متطور مدعم بـ 7 فيتامينات ومعادن أساسية", "خالٍ من السكر ومحلى بالستيفيا الطبيعية", "60 حصة بنكهة توت العليق الأزرق المنعشة (234 جم)"] },
+      { id: 63, brand: "نوتريكوست", name: "الاداء كرياتين احادي الهيدرات بدون نكهات", price: 25000, category: "الطاقة", img: "https://i.postimg.cc/vHf4kB2C/1000019826-Photoroom.png", features: ["دعم الطاقة السريعة أثناء التمارين القصيرة والعالية الشدة", "قدرة التحمل"] },
+      { id: 64, brand: "نوتريكوست", name: "مركب الإلكتروليت ، 120 كبسولة", price: 12559, category: "الطاقة", img: "https://i.postimg.cc/ydyS1Xs6/1000022577-cutout.png", features: ["يجمع بين 8 إلكتروليتات مرطبة وفيتامينات أساسية", "كبسولات عملية لتعويض الأملاح والمعادن دون سعرات أو سكريات", "120 كبسولة تكفي لفترة طويلة"] },
+      { id: 65, brand: "نون", name: "الترطيب، منتج رياضي، مكمل إلكتروليت غذائي فوار، بنكهة الفراولة والليمون، 10 أقراص", price: 9074, category: "الطاقة", img: "https://i.postimg.cc/DZLPqXhB/1000022459-cutout.png", features: ["أقراص فوارة لتعويض الإلكتروليتات المفقودة أثناء التمارين الرياضية", "تركيبة نظيفة سريعة الذوبان لتعزيز الترطيب والأداء", "10 أقراص فوارة بنكهة الفراولة والليمون"] },
+      { id: 66, brand: "نون", name: "ترطيب رياضي ، أقراص شراب فوارة ، بنكهة العنب ، 10 أقراص", price: 9082, category: "الطاقة", img: "https://i.postimg.cc/Cx5CctYZ/1000022563-cutout.png", features: ["أقراص فوارة غنية بالإلكتروليتات لدعم الترطيب أثناء الرياضة", "خفيفة على المعدة وسهلة التحضير في زجاجة الماء", "10 أقراص فوارة بنكهة العنب اللذيذة"] },
+      { id: 67, brand: "بوارون", name: "Camilia، تسكين آلام التسنين، للأطفال من عمر شهر واحد فأكثر، 15 جرعة سائلة محددة مسبقًا، 0.034 أونصة سائلة (1 مل) لكل جرعة", price: 10643, category: "الصحة العامة", img: "https://i.postimg.cc/P563Wp8G/1000022036-cutout.png", features: ["يساعد على تهدئة آلام اللثة والانزعاج أثناء التسنين للرضع والأطفال (1 شهر+)", "15 جرعة سائلة جاهزة ومحددة مسبقاً (1 مل لكل جرعة) وخالية من الكحول", "تركيبة نباتية لطيفة لا تحتاج إلى فرك اللثة"] },
+      { id: 68, brand: "دكتور موراي", name: "Theracurmin Super، كركمين ذو قوة سريرية، 60 كبسولة نباتية", price: 19997, category: "الصحة العامة", img: "https://i.postimg.cc/QM4bTRPP/1000021967-cutout.png", features: ["كركمين عالي الامتصاص بتقنية متطورة لدعم صحة المفاصل", "مضاد أكسدة قوي يدعم الاستجابة الالتهابية الصحية في الجسم", "60 كبسولة نباتية بتركيز 375 ملجم"] },
+      { id: 69, brand: "دكتورز بيست", name: "High Absorption Magnesium 100%", price: 12900, category: "الصحة العامة", img: "https://i.postimg.cc/5tPPqQ2W/1000019608-Photoroom.png", features: ["يدعم استرخاء العضلات والجهاز العصبي", "يحسن جودة النوم ويقلل الإجهاد", "شكل عالي الامتصاص وغير مزعج للمعدة"] },
+      { id: 70, brand: "دكتورز بيست", name: "سيرين الفوسفاتيديل، 100ملجم، 120 كبسولة نباتية", price: 8080, category: "الصحة العامة", img: "https://i.postimg.cc/mrpLHbFX/1000020196-Photoroom.png", features: ["الذاكرة والتركيز", "الوظيفة الإدراكية العامة", "التكيف مع الإجهاد الذهني"] },
+      { id: 71, brand: "دكتورز بيست", name: "لوتين ، 60 كبسولة هلامية", price: 10831, category: "الصحة العامة", img: "https://i.postimg.cc/280B3WT6/1000026595-cutout.png", features: ["يدعم الوظيفة البصرية وصحة العين والعدسة", "يحتوي على 20 ملجم لوتين نقي في كل كبسولة", "60 كبسولة هلامية عالية الجودة"] },
+      { id: 72, brand: "سبورتس ريسورش", name: "زيت سمك أوميغا 3، قوة ثلاثية، 30 كبسولة هلامية", price: 16704, category: "الصحة العامة", img: "https://i.postimg.cc/T3H0yzZ6/1000022067-cutout.png", features: ["يدعم صحة القلب والدماغ والمفاصل بتركيز ثلاثي القوة", "يوفر 1055 ملجم أوميغا-3 من 1250 ملجم زيت سمك لكل كبسولة", "30 كبسولة هلامية خالية من الغلوتين"] },
+      { id: 73, brand: "سوانسون فيتامينز", name: "Albion®، جليسينات المغنيسيوم، 133 مليجرام، 90 كبسولة نباتية صرف", price: 10295, category: "الصحة العامة", img: "https://i.postimg.cc/Vv9htztL/1000022266-cutout.png", features: ["مغنيسيوم عالي الامتصاص بتقنية Albion® ولطيف على المعدة", "يدعم صحة العضلات والعظام والاسترخاء والراحة الليلية", "90 كبسولة نباتية صرف بتركيز 133 ملجم"] },
+      { id: 74, brand: "سوانسون فيتامينز", name: "أوروتات الليثيوم ، 5 ملجم ، 60 كبسولة نباتية", price: 8777, category: "الصحة العامة", img: "https://i.postimg.cc/SRpDScHs/1000022039-cutout.png", features: ["يدعم صحة الدماغ والجهاز العصبي والاتزان الذهني", "ليثيوم أوروتات بتركيز 5 ملجم لكل كبسولة", "60 كبسولة نباتية عالية الجودة"] },
+      { id: 75, brand: "سوانسون فيتامينز", name: "العناية بالمفاصل ، 120 كبسولة هلامية", price: 15412, category: "الصحة العامة", img: "https://i.postimg.cc/1zczwmTD/1000022619-cutout.png", features: ["يدعم صحة المفاصل ومرونة الحركة اليومية", "معزز بتركيبة TruFlex لتغذية الغضاريف", "120 كبسولة هلامية سهلة البلع"] },
+      { id: 76, brand: "سوانسون فيتامينز", name: "بيكولينات الزنك ، 22 ملجم ، 60 كبسولة", price: 7246, category: "الصحة العامة", img: "https://i.postimg.cc/5NVw64y2/1000021979-cutout.png", features: ["يدعم صحة الجهاز المناعي والنشاط الخلوي", "زنك بيكولينات 22 ملجم عالي الامتصاص", "60 كبسولة نباتية مناسبة للنباتيين"] },
+      { id: 77, brand: "سوانسون فيتامينز", name: "عبعب منوم® Full Spectrum، بمقدار 450 ملجم، 100 كبسولة نباتية صرف", price: 9644, category: "الصحة العامة", img: "https://i.postimg.cc/Y0NPFtF0/1000022268-cutout.png", features: ["يدعم إدارة التوتر والراحة الذهنية والهدوء اليومي", "جذور أشواغاندا كاملة الطيف بتركيز 450 ملجم لكل كبسولة", "100 كبسولة نباتية صرف"] },
+      { id: 78, brand: "سورس ناتورالز", name: "Wellness Formula, Bio-Aligned", price: 15500, category: "الصحة العامة", img: "https://i.postimg.cc/VLYY52p9/1000019615-Photoroom.png", features: ["دعم مناعي شامل متعدد الأعشاب", "يحتوي على الفيتامينات والمعادن ومستخلصات نباتية", "يحمي الجسم في مواسم تغير الطقس"] },
+      { id: 79, brand: "سورس ناتورالز", name: "دعم المناعة المتطور، 120 كبسولة", price: 19500, category: "الصحة العامة", img: "https://i.postimg.cc/SQwdmJ7b/1000020218-cutout.png", features: ["دعم المناعة العامة", "مضادات أكسدة", "دعم الحواجز المخاطية والتناغم المناعي"] },
+      { id: 80, brand: "فيتاماتيك", name: "علكات الأشواجندا + فيتامين د 3 من KSM-66® ، توت العليق الأزرق الطبيعي ، 60 علكة", price: 14044, category: "الصحة العامة", img: "https://i.postimg.cc/Vs7dKNND/1000022615-cutout.png", features: ["يساعد في إدارة التوتر اليومي ودعم الاسترخاء والمزاج", "مدعم بفيتامين د 3 لدعم المناعة وصحة العظام", "60 علكة لذيذة بنكهة توت العليق الأزرق الطبيعي"] },
+      { id: 81, brand: "كاليفورنيا غولد نيوتريشن", name: "Omega-3 Premium Fish Oil", price: 13500, category: "الصحة العامة", img: "https://i.postimg.cc/Hs4rBCJT/1000019125-Photoroom.png", features: ["يدعم صحة القلب والأوعية الدموية", "يحسن وظائف الدماغ والتركيز والذاكرة", "زيت سمك نقي مكرر ومقطر جزيئياً"] },
+      { id: 82, brand: "كاليفورنيا غولد نيوتريشن", name: "بربرين متطور، فيتوسوم بربيفيس، 550 ملجم، 60 كبسولة نباتية", price: 18804, category: "الصحة العامة", img: "https://i.postimg.cc/dVSkmwsf/1000021992-cutout.png", features: ["بربرين بتقنية الفيتوسوم Berbevis لتعزيز الامتصاص والفعالية", "يدعم التمثيل الغذائي والصحة العامة وتوازن السكر", "60 كبسولة نباتية بتركيز 550 ملجم"] },
+      { id: 83, brand: "كاليفورنيا غولد نيوتريشن", name: "بيكولينات الزنك، 50 ملجم، 120 كبسولة نباتية", price: 11236, category: "الصحة العامة", img: "https://i.postimg.cc/Sxt27kSW/1000021994-cutout.png", features: ["يدعم صحة الجهاز المناعي والنشاط الخلوي", "50 ملجم زنك بيكولينات عالي الامتصاص لكل كبسولة", "120 كبسولة نباتية خالية من الغلوتين والصويا"] },
+      { id: 84, brand: "كاليفورنيا غولد نيوتريشن", name: "خلاصة البوسويليا مسحوق الكركم", price: 7100, category: "الصحة العامة", img: "https://i.postimg.cc/RFQ8WPty/1000020177-Photoroom.png", features: ["راحة المفاصل ووظيفة الحركة", "توازن الاستجابة الالتهابية", "مضادات أكسدة نباتية"] },
+      { id: 85, brand: "كاليفورنيا غولد نيوتريشن", name: "غذاء فائق القيمة الغذائية، زيت جوز الهند البكر العضوي المعصور على البارد، 16 أونصة سائلة (473 مل)", price: 13287, category: "الصحة العامة", img: "https://i.postimg.cc/zB4FdTq2/1000021965-cutout.png", features: ["زيت جوز هند عضوي بكر معصور على البارد بدون تكرير", "غني بالدهون الثلاثية متوسطة السلسلة (MCTs) للطاقة", "مناسب للطهي الصحي وللعناية الطبيعية بالبشرة والشعر"] },
+      { id: 86, brand: "كاليفورنيا غولد نيوتريشن", name: "مركب الأستازانتين والكاروتينويد (AstaCarotenoid) المعزز باللوتين والليكوبين والأستازانتين وفيتامين أ، 30 كبسولة هلامية نباتية", price: 14257, category: "الصحة العامة", img: "https://i.postimg.cc/T3hhPFVs/1000022004-cutout.png", features: ["يدعم صحة العين والوظائف الخلوية بمضادات الأكسدة", "يحتوي على أستازانتين ولوتين وزياكسانثين وبيتا كاروتين", "30 كبسولة هلامية نباتية عالية الجودة"] },
+      { id: 87, brand: "كواليتي أوف لايف", name: "Allerfin®، 60 كبسولة نباتية", price: 23035, category: "الصحة العامة", img: "https://i.postimg.cc/fTDB1jcT/1000022057-cutout.png", features: ["يدعم صحة الجيوب الأنفية والتنفس والمناعة الموسمية", "يحتوي على Allerinol™ والكيرسيتين والبروميلين", "60 كبسولة نباتية عالية الجودة"] },
+      { id: 88, brand: "كونول", name: "جليسينات المغنيسيوم ، 60 قرصًا مغلفًا (150 ملجم لكل قرص)", price: 16215, category: "الصحة العامة", img: "https://i.postimg.cc/YS5xR1rx/1000022069-cutout.png", features: ["مغنيسيوم عالي الامتصاص ولطيف على المعدة", "يدعم صحة الأعصاب والعظام والعضلات والراحة", "60 قرصاً مغلفاً سهل البلع (300 ملجم لكل قرصين)"] },
+      { id: 89, brand: "لايف إكستانشن", name: "Super Omega-3، 60 كبسولة هلامية", price: 14689, category: "الصحة العامة", img: "https://i.postimg.cc/C5ybCY42/1000021977-cutout.png", features: ["مزيج متطور من أوميغا-3 مع قشور السمسم وخلاصة الزيتون", "يدعم صحة القلب والأوعية الدموية والدماغ والمناعة", "60 كبسولة هلامية معتمدة النقاء"] },
+      { id: 90, brand: "لايف إكستانشن", name: "Two-Per-Day Multivitamin", price: 14800, category: "الصحة العامة", img: "https://i.postimg.cc/yxRvHfXZ/1000019606-Photoroom.png", features: ["فيتامينات متعددة عالية الفعالية", "مضادات أكسدة قوية لصحة الخلايا", "يدعم الحيوية والنشاط اليومي العام"] },
+      { id: 91, brand: "لايف إكستانشن", name: "الجلوتاثيون، سيستين وفيتامين ج، 100 كبسولة", price: 15165, category: "الصحة العامة", img: "https://i.postimg.cc/wBmvXNbv/1000022009-cutout.png", features: ["يدعم الجهاز المناعي ومضادات الأكسدة في الجسم", "تركيبة متكاملة من الجلوتاثيون والسيستين وفيتامين ج", "100 كبسولة خالية من الغلوتين والكائنات المعدلة وراثياً"] },
+      { id: 92, brand: "لايف إكستانشن", name: "العبعب المنوم المحسن، 60 كبسولة نباتية (125 ملجم لكل كبسولة)", price: 10247, category: "الصحة العامة", img: "https://i.postimg.cc/dtPYNLNW/1000021912-cutout.png", features: ["يساعد في إدارة التوتر والإجهاد اليومي", "يدعم الهدوء النفسي والتركيز الذهني", "كبسولات نباتية عالية الجودة (125 ملجم)"] },
+      { id: 93, brand: "لايف إكستانشن", name: "جليسينات المغنيسيوم، 90 كبسولة نباتية (105 ملجم لكل كبسولة)", price: 14545, category: "الصحة العامة", img: "https://i.postimg.cc/QtbggvF3/1000021941-cutout.png", features: ["مغنيسيوم عالي الامتصاص ولطيف على المعدة", "يدعم استرخاء العضلات وصحة الجهاز العصبي والقلب", "يساعد في تحسين جودة النوم وتقليل التوتر"] },
+      { id: 94, brand: "لايف إكستانشن", name: "كبسولات مغنيسيوم، 500 ملجم، 100 كبسولة نباتية", price: 10401, category: "الصحة العامة", img: "https://i.postimg.cc/NfBpZ713/1000022053-cutout.png", features: ["معدن أساسي يدعم صحة القلب والأوعية الدموية والعضلات والعظام", "يساعد في دعم الوظائف العصبية واسترخاء الجسم", "100 كبسولة نباتية بتركيز 500 ملجم"] },
+      { id: 95, brand: "لايف إكستانشن", name: "ليثيوم، 1000 مكجم، 100 كبسولة نباتية", price: 11681, category: "الصحة العامة", img: "https://i.postimg.cc/4NWhncwz/1000026597-cutout.png", features: ["معدن أساسي لدعم صحة الدماغ والجسم والوظائف الإدراكية", "يساعد في الحفاظ على التوازن العصبي والذهني", "100 كبسولة نباتية بتركيز 1000 مكجم"] },
+      { id: 96, brand: "ليمي", name: "علكات النوم الضيقة، التوت، 60 علكة", price: 22546, category: "الصحة العامة", img: "https://i.postimg.cc/nV2Tq9mb/1000021933-cutout.png", features: ["تساعد على الاسترخاء والنوم العميق والهادئ", "مدعمة بالميلاتونين والمغنيسيوم ومستخلصات البابونج والخزامى", "60 علكة لذيذة بنكهة التوت الطبيعي"] },
+      { id: 97, brand: "ناتشرز واي", name: "Chlorofresh®، كلوروفيل سائل ، نعناع ، 16 أونصة سائلة (480 مل)", price: 13988, category: "الصحة العامة", img: "https://i.postimg.cc/jS92nccQ/1000022002-cutout.png", features: ["يدعم صحة البشرة وتنقية الجسم الطبيعية", "يوفر 132 ملجم كلوروفيل لكل جرعة بنكهة النعناع المنعشة", "عبوة سائلة 480 مل مناسبة للاستخدام اليومي"] },
+      { id: 98, brand: "ناتورز باونتي", name: "كالسيوم ومغنيسيوم وزنك مع فيتامين د3، 100 كبسولات مغلفة", price: 9533, category: "الصحة العامة", img: "https://i.postimg.cc/bvKCY2tM/1000021929-cutout.png", features: ["تركيبة متكاملة لصحة العظام والأسنان والعضلات", "مدعم بفيتامين د3 لزيادة امتصاص الكالسيوم", "100 قرص مغلف لسهولة البلع"] },
+      { id: 99, brand: "ناو فودز", name: "600، KSM-66 Ashwagandha ملجم، 90 كبسولة نباتية", price: 17107, category: "الصحة العامة", img: "https://i.postimg.cc/Jh6qk9vr/1000021961-cutout.png", features: ["خلاصة جذور الأشواغاندا النقية عالية التركيز KSM-66", "يساعد في تخفيف التوتر اليومي وتحسين المزاج والنوم الهادئ", "90 كبسولة نباتية مثبتة سريرياً"] },
+      { id: 100, brand: "ناو فودز", name: "التورين ، 1,000 ملجم ، 100 كبسولة نباتية", price: 10891, category: "الصحة العامة", img: "https://i.postimg.cc/kXsfC6sW/1000022059-cutout.png", features: ["يدعم صحة الجهاز العصبي والوظائف البصرية والقلبية", "حمض أميني بتركيز مضاعف 1,000 ملجم لكل كبسولة", "100 كبسولة نباتية خالية من الغلوتين والصويا"] }
+    ];
+
+    // ✅ 2) روابط صور الإعلانات
+    const BANNERS = [
+      { badge: "👑 جديد صبايا إب", title: "كوافير ومكياج عرائس 100%", sub: "احجزي موعدكِ الآن بكل سهولة", bg: "from-emeraldDark-900 via-gold-800 to-bronze-900", cat: "الكوافير", img: "https://i.postimg.cc/sxmNn7Bq/Gemini-Generated-Image-a43de753e694a6c8.jpg" },
+      { badge: "👑 ترند شي إن", title: "أحدث أزياء وإكسسوارات شي إن", sub: "قطع مختارة وصلت حديثاً", bg: "from-rose-900 via-bronze-900 to-gold-800", cat: "شي إن", img: "https://i.postimg.cc/D06MCLWd/Gemini-Generated-Image-(1).jpg" },
+      { badge: "👑 الأكثر طلباً", title: "فيتامينات ومكملات غذائية أصلية", sub: "لدعم صحتكِ وجمالكِ الداخلي", bg: "from-emeraldDark-950 via-emerald-900 to-gold-700", cat: "مكملات غذائية", img: "https://i.postimg.cc/vThNPf1N/Gemini-Generated-Image-93bb030a99a2f270.jpg" }
+    ];
+
+    let state = {
+      route: 'home',
+      activeCategory: 'الكوافير',
+      suppFilter: 'الكل',
+      selectedProductId: null,
+      prevRoute: 'home',
+      search: '',
+      sortBy: 'default',
+      gridCols: 2,
+      slideIdx: 0,
+      cart: JSON.parse(localStorage.getItem('sabya_cart') || '[]'),
+      favs: JSON.parse(localStorage.getItem('sabya_favs') || '[]'),
+      customProducts: JSON.parse(localStorage.getItem('sabya_custom_products') || '[]'),
+      ownerUnlocked: false,
+      paymentMethod: 'واتساب'
+    };
+
+    const SUPP_SUBCATS = ['الكل', 'الفيتامينات', 'الجهاز الهضمي', 'التغذية الرياضية', 'الصحة العامة والمناعة', 'الرضع والأطفال', 'الطاقة'];
+
+    // ✅ 3) روابط صور البطاقات الأربع الرئيسية
+    const MAIN_TABS = [
+      { id: 'الكوافير', name: 'الكوافير', icon: '👑', sub: '4 باقات حجز', bg: 'from-gold-100 to-amber-50 dark:from-gold-500/20 dark:to-emeraldDark-800', img: 'https://i.postimg.cc/sxmNn7Bq/Gemini-Generated-Image-a43de753e694a6c8.jpg' },
+      { id: 'مكملات غذائية', name: 'المكملات', icon: '🍃', sub: `${SUPP_SUBCATS.length - 1} أقسام`, bg: 'from-emerald-50 to-gold-50 dark:from-emerald-900/40 dark:to-emeraldDark-800', img: 'https://i.postimg.cc/vThNPf1N/Gemini-Generated-Image-93bb030a99a2f270.jpg' },
+      { id: 'شي إن', name: 'شي إن', icon: '👗', sub: 'أزياء وترند', bg: 'from-rose-50 to-amber-50 dark:from-rose-900/30 dark:to-emeraldDark-800', img: 'https://i.postimg.cc/YSXNyR8j/Gemini-Generated-Image-(4).jpg' },
+      { id: 'الجمال والعناية', name: 'الجمال والعناية', icon: '💄', sub: 'بشرة وعطور', bg: 'from-pink-50 to-cream-100 dark:from-emeraldDark-800 dark:to-emeraldDark-900', img: 'https://i.postimg.cc/pTpQNj1S/Gemini-Generated-Image-(5).jpg' }
+    ];
+
+    function getCategoryCount(catId) {
+      if (catId === 'الكوافير') return SALON_PACKAGES.length;
+      if (catId === 'مكملات غذائية') return getAllProducts().filter(p => p.category === 'مكملات غذائية' || SUPP_SUBCATS.includes(p.category)).length;
+      return getAllProducts().filter(p => p.category === catId).length;
+    }
+
+    function escapeHTML(str) {
+      return String(str || '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+    }
+
+    function getAllProducts() {
+      return [...state.customProducts, ...BASE_PRODUCTS].map((p, idx) => ({
+        ...p,
+        id: String(p.id ?? `prod_${idx + 1}`),
+        category: p.category === 'الصحة العامة' ? 'الصحة العامة والمناعة' : p.category,
+        priceYER: Number(p.priceYER ?? p.price ?? 0),
+        rating: Number(p.rating ?? 4.9),
+        reviews: Number(p.reviews ?? 95)
+      }));
+    }
+
+    function formatYER(n) {
+      return Number(n || 0).toLocaleString('en-US') + ' ر.ي';
+    }
+
+    function toggleFav(id) {
+      if (state.favs.includes(id)) state.favs = state.favs.filter(x => x !== id);
+      else state.favs.push(id);
+      localStorage.setItem('sabya_favs', JSON.stringify(state.favs));
+      render();
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => t.classList.add('hidden'), 2600);
+    }
+
+    function applyTheme() {
+      const isDark = localStorage.getItem('sabya_theme') === 'dark';
+      document.documentElement.classList.toggle('dark', isDark);
+      const btn = document.getElementById('themeToggleBtn');
+      if (btn) btn.textContent = isDark ? '☀️' : '🌙';
+    }
+    function toggleTheme() {
+      const next = document.documentElement.classList.contains('dark') ? 'light' : 'dark';
+      localStorage.setItem('sabya_theme', next);
+      applyTheme();
+    }
+
+    function openDrawer() {
+      document.getElementById('drawerBackdrop').classList.remove('hidden');
+      document.getElementById('sideDrawer').classList.remove('translate-x-full');
+    }
+    function closeDrawer() {
+      document.getElementById('drawerBackdrop').classList.add('hidden');
+      document.getElementById('sideDrawer').classList.add('translate-x-full');
+    }
+
+    function openInstallModal() {
+      const m = document.getElementById('installModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+    function closeInstallModal() {
+      const m = document.getElementById('installModal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function navigate(route, push = true) {
+      state.route = route;
+      if (push) history.pushState({ route, cat: state.activeCategory }, '', '#' + route);
+      document.querySelectorAll('.nav-btn').forEach(b => {
+        const active = b.dataset.nav === route;
+        b.classList.toggle('text-gold-600', active);
+        b.classList.toggle('text-bronze-800/60', !active);
+      });
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    window.addEventListener('popstate', e => {
+      if (e.state?.route) {
+        state.route = e.state.route;
+        if (e.state.cat) state.activeCategory = e.state.cat;
+        render();
+      }
+    });
+
+    function openCategoryPage(cat) {
+      state.activeCategory = cat;
+      if (cat === 'مكملات غذائية') state.suppFilter = 'الكل';
+      state.search = '';
+      state.route = 'home';
+      render();
+      setTimeout(() => {
+        const sec = document.getElementById('homeTabSection');
+        if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 60);
+    }
+
+    function openProductPage(id) {
+      state.prevRoute = state.route;
+      state.selectedProductId = String(id);
+      navigate('product');
+    }
+
+    function handleSearch(val) {
+      state.search = val.trim();
+      const d = document.getElementById('searchDesktop');
+      const m = document.getElementById('searchMobile');
+      if (d && d.value !== val) d.value = val;
+      if (m && m.value !== val) m.value = val;
+      if (state.route !== 'home') state.route = 'home';
+      render();
+    }
+
+    function cycleCols() {
+      state.gridCols = state.gridCols === 2 ? 3 : state.gridCols === 3 ? 4 : 2;
+      render();
+    }
+
+    function setSort(val) {
+      state.sortBy = val;
+      render();
+    }
+
+    function openQuickView(id) {
+      openProductPage(id);
+    }
+
+    function closeQuickView() {
+      const m = document.getElementById('quickViewModal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function shareProduct(id) {
+      const p = getAllProducts().find(x => x.id === String(id));
+      if (!p) return;
+      const text = `${p.name} - ${formatYER(p.priceYER)} | متجر صبايا إب لتجميل السيدات`;
+      if (navigator.share) {
+        navigator.share({ title: p.name, text }).catch(() => {});
+      } else {
+        copyText(text, 'تم نسخ تفاصيل المنتج للمشاركة');
+      }
+    }
+
+    function addToCart(id) {
+      id = String(id);
+      const found = state.cart.find(x => x.id === id);
+      if (found) found.qty++;
+      else state.cart.push({ id, qty: 1 });
+      localStorage.setItem('sabya_cart', JSON.stringify(state.cart));
+      updateCartBadge();
+      showToast('تمت الإضافة إلى السلة 🛒');
+    }
+
+    function updateCartQty(id, delta) {
+      id = String(id);
+      const item = state.cart.find(x => x.id === id);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) state.cart = state.cart.filter(x => x.id !== id);
+      localStorage.setItem('sabya_cart', JSON.stringify(state.cart));
+      updateCartBadge();
+      render();
+    }
+
+    function updateCartBadge() {
+      const total = state.cart.reduce((s, x) => s + x.qty, 0);
+      const b = document.getElementById('cartBadge');
+      if (total > 0) { b.textContent = total; b.classList.remove('hidden'); }
+      else b.classList.add('hidden');
+    }
+
+    function openOffers() {
+      state.activeCategory = 'الجمال والعناية';
+      navigate('home');
+      showToast('أفضل العروض والخصومات متاحة الآن');
+    }
+
+    function copyText(txt, msg) {
+      const ta = document.createElement('textarea');
+      ta.value = txt;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      ta.remove();
+      showToast(msg || 'تم النسخ بنجاح');
+    }
+
+    function sendSalonBooking(e) {
+      e.preventDefault();
+      const name = document.getElementById('bName').value.trim();
+      const phone = document.getElementById('bPhone').value.trim();
+      const pkg = document.getElementById('bPkg').value;
+      const date = document.getElementById('bDate').value;
+      const notes = document.getElementById('bNotes').value.trim();
+      const msg = `حجز كوافير جديد - صبايا إب\nالاسم: ${name}\nالجوال: ${phone}\nالباقة: ${pkg}\nالتاريخ: ${date}\nملاحظات: ${notes || 'لا يوجد'}`;
+      window.open(`https://wa.me/${STORE_WA}?text=${encodeURIComponent(msg)}`, '_blank');
+    }
+
+    function sendCartOrder(e) {
+      e.preventDefault();
+      const name = document.getElementById('cName').value.trim();
+      const phone = document.getElementById('cPhone').value.trim();
+      const addr = document.getElementById('cAddr').value.trim();
+      const products = getAllProducts();
+      let total = 0;
+      const lines = state.cart.map(item => {
+        const p = products.find(x => x.id === item.id);
+        if (!p) return '';
+        total += p.priceYER * item.qty;
+        return `- ${p.name} × ${item.qty} (${formatYER(p.priceYER * item.qty)})`;
+      }).filter(Boolean).join('\n');
+      const msg = `طلب جديد من متجر صبايا إب\nالاسم: ${name}\nالجوال: ${phone}\nالعنوان: ${addr}\nطريقة الدفع: ${state.paymentMethod}\n\nالمنتجات:\n${lines}\n\nالإجمالي: ${formatYER(total)}`;
+      window.open(`https://wa.me/${STORE_WA}?text=${encodeURIComponent(msg)}`, '_blank');
+    }
+
+    function unlockOwner() {
+      const pin = document.getElementById('ownerPinInput').value.trim();
+      if (pin === DEFAULT_OWNER_PIN) {
+        state.ownerUnlocked = true;
+        showToast('تم فتح لوحة المالك بنجاح');
+        render();
+      } else {
+        showToast('رمز PIN غير صحيح');
+      }
+    }
+
+    function addCustomProduct(e) {
+      e.preventDefault();
+      const name = document.getElementById('npName').value.trim();
+      const priceYER = Number(document.getElementById('npPrice').value);
+      const category = document.getElementById('npCat').value;
+      const brand = document.getElementById('npBrand').value.trim() || 'صبايا إب';
+      const img = document.getElementById('npImg').value.trim();
+      const emoji = document.getElementById('npEmoji').value.trim() || '✨';
+      if (!name || !priceYER) return;
+      state.customProducts.unshift({ id: 'c' + Date.now(), brand, name, priceYER, oldPriceYER: Math.round(priceYER * 1.15), category, rating: 5.0, reviews: 1, badge: 'جديد', emoji, img, features: [], desc: 'منتج مضاف من لوحة المالك.' });
+      localStorage.setItem('sabya_custom_products', JSON.stringify(state.customProducts));
+      showToast('تمت إضافة المنتج للمتجر بنجاح');
+      render();
+    }
+
+    function deleteCustomProduct(id) {
+      state.customProducts = state.customProducts.filter(x => x.id !== id);
+      localStorage.setItem('sabya_custom_products', JSON.stringify(state.customProducts));
+      showToast('تم حذف المنتج');
+      render();
+    }
+
+    function renderHome() {
+      const b = BANNERS[state.slideIdx % BANNERS.length];
+      const q = (state.search || '').trim().toLowerCase();
+      const allProds = getAllProducts();
+      const filteredProducts = q
+        ? allProds.filter(p =>
+            (p.name || '').toLowerCase().includes(q) ||
+            (p.brand || '').toLowerCase().includes(q) ||
+            (p.category || '').toLowerCase().includes(q)
+          )
+        : allProds.slice(0, 6);
+
+      const gridClass = state.gridCols === 4 ? 'grid-cols-2 sm:grid-cols-4' : state.gridCols === 3 ? 'grid-cols-2 sm:grid-cols-3' : 'grid-cols-2';
+
+      const activeCat = state.activeCategory || 'الكوافير';
+      const isSalon = activeCat === 'الكوافير';
+      const isSupp = activeCat === 'مكملات غذائية';
+      let tabItems = allProds.filter(p => {
+        if (isSupp) {
+          if (state.suppFilter === 'الكل') return p.category === 'مكملات غذائية' || SUPP_SUBCATS.includes(p.category);
+          return p.category === state.suppFilter;
+        }
+        return p.category === activeCat;
+      });
+      if (state.sortBy === 'low') tabItems = [...tabItems].sort((a, b) => a.priceYER - b.priceYER);
+      else if (state.sortBy === 'high') tabItems = [...tabItems].sort((a, b) => b.priceYER - a.priceYER);
+
+      return `
+        ${q ? `
+          <div class="mb-6">
+            <div class="flex items-center justify-between mb-3">
+              <h2 class="font-black text-base text-bronze-900 dark:text-gold-200">نتائج البحث عن: «${escapeHTML(state.search)}» (${filteredProducts.length})</h2>
+              <button onclick="handleSearch('')" class="text-xs font-bold text-rose-600 bg-rose-50 dark:bg-rose-900/30 px-3 py-1 rounded-full">إلغاء البحث ✕</button>
+            </div>
+          </div>
+        ` : `
+          <div onclick="openCategoryPage('${b.cat}')" class="relative rounded-[28px] overflow-hidden bg-gradient-to-l ${b.bg} text-white p-6 sm:p-10 bento-shadow mb-5 cursor-pointer border border-gold-400/25">
+            ${b.img ? `<img src="${escapeHTML(b.img)}" alt="${escapeHTML(b.title)}" class="absolute inset-0 w-full h-full object-cover opacity-50" />` : ''}
+            <div class="absolute -top-20 -left-20 w-56 h-56 rounded-full bg-gold-400/20 blur-3xl pointer-events-none"></div>
+            <div class="relative z-10 max-w-lg">
+              <span class="inline-block bg-gold-400 text-bronze-900 text-[11px] font-black px-3.5 py-1 rounded-full mb-3 shadow">${b.badge}</span>
+              <h1 class="text-2xl sm:text-4xl font-black leading-tight">${b.title}</h1>
+              <p class="text-xs sm:text-sm text-white/85 mt-1.5 mb-5">${b.sub}</p>
+              <div class="flex items-center justify-between gap-3">
+                <span class="inline-flex items-center gap-2 bg-white text-bronze-900 font-black text-xs px-5 py-2.5 rounded-full shadow-lg">
+                  <span>تصفّحي الآن</span><span class="text-gold-600">←</span>
+                </span>
+                <div class="flex items-center gap-1.5">
+                  ${BANNERS.map((_, i) => `<button type="button" onclick="event.stopPropagation(); state.slideIdx=${i}; render();" class="h-1.5 rounded-full transition-all ${i === state.slideIdx ? 'w-7 bg-gold-300' : 'w-1.5 bg-white/40'}"></button>`).join('')}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- البطاقات الأربع الرئيسية -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
+            ${MAIN_TABS.map(tab => {
+              const count = getCategoryCount(tab.id);
+              const hasImg = Boolean(tab.img && tab.img.trim());
+              const isSelected = activeCat === tab.id;
+              return `
+                <button onclick="openCategoryPage('${tab.id}')" class="card-hover bento-shadow relative overflow-hidden p-4 rounded-3xl min-h-[132px] bg-white dark:bg-emeraldDark-900 border ${isSelected ? 'border-gold-500 ring-2 ring-gold-400/50' : 'border-cream-200/90 dark:border-gold-500/20'} text-right flex flex-col justify-between">
+                  ${hasImg ? `
+                    <img src="${escapeHTML(tab.img)}" alt="${escapeHTML(tab.name)}" onerror="this.style.display='none'" class="absolute inset-0 w-full h-full object-cover" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/35 to-black/15"></div>
+                  ` : ''}
+                  <div class="relative z-10 flex items-center justify-between mb-3">
+                    <div class="w-11 h-11 rounded-2xl ${hasImg ? 'bg-white/20 backdrop-blur text-white' : `bg-gradient-to-br ${tab.bg}`} flex items-center justify-center text-2xl">${tab.icon}</div>
+                    <span class="text-[10px] font-black px-2 py-0.5 rounded-full ${hasImg ? 'bg-gold-400 text-bronze-900' : 'bg-cream-100 dark:bg-emeraldDark-800 text-gold-700 dark:text-gold-300'}">${count}</span>
+                  </div>
+                  <div class="relative z-10">
+                    <div class="font-black text-sm ${hasImg ? 'text-white' : 'text-bronze-900 dark:text-gold-100'}">${tab.name}</div>
+                    <div class="text-[11px] ${hasImg ? 'text-white/85' : 'text-bronze-800/60 dark:text-cream-200/60'} mt-0.5 flex items-center justify-between">
+                      <span>${tab.sub}</span><span class="${hasImg ? 'text-gold-300' : 'text-gold-500'} font-bold">‹</span>
+                    </div>
+                  </div>
+                </button>
+              `;
+            }).join('')}
+          </div>
+
+          <!-- محتوى البطاقة المختارة يظهر مباشرة تحتها -->
+          <section id="homeTabSection" class="mb-8 scroll-mt-28">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <div>
+                <h2 class="font-black text-base sm:text-lg text-bronze-900 dark:text-gold-200">
+                  ${isSalon ? '👑 باقات وحجز كوافير صبايا إب' : isSupp ? `🍃 ${state.suppFilter === 'الكل' ? 'جميع المكملات الغذائية' : state.suppFilter}` : `✨ ${escapeHTML(activeCat)}`}
+                </h2>
+                <p class="text-[11px] text-bronze-800/60 dark:text-cream-200/60">${isSalon ? `${SALON_PACKAGES.length} باقات متاحة` : `${tabItems.length} منتج`}</p>
+              </div>
+              ${!isSalon ? `
+                <div class="flex items-center gap-1.5">
+                  <button onclick="setSort('default')" class="px-2.5 py-1 rounded-full text-[11px] font-bold border ${state.sortBy === 'default' ? 'bg-gold-500 text-white border-gold-500' : 'bg-white dark:bg-emeraldDark-900 border-cream-200'}">الافتراضي</button>
+                  <button onclick="setSort('low')" class="px-2.5 py-1 rounded-full text-[11px] font-bold border ${state.sortBy === 'low' ? 'bg-gold-500 text-white border-gold-500' : 'bg-white dark:bg-emeraldDark-900 border-cream-200'}">الأقل</button>
+                  <button onclick="setSort('high')" class="px-2.5 py-1 rounded-full text-[11px] font-bold border ${state.sortBy === 'high' ? 'bg-gold-500 text-white border-gold-500' : 'bg-white dark:bg-emeraldDark-900 border-cream-200'}">الأعلى</button>
+                  <button onclick="cycleCols()" class="px-2.5 py-1 rounded-full bg-white dark:bg-emeraldDark-900 border border-cream-200 dark:border-gold-500/25 text-[11px] font-bold">▦ ${state.gridCols}</button>
+                </div>
+              ` : ''}
+            </div>
+
+            ${isSupp ? `
+              <div class="flex gap-2 overflow-x-auto no-scrollbar pb-2 mb-3">
+                ${SUPP_SUBCATS.map(sub => `
+                  <button onclick="state.suppFilter='${sub}'; render();" class="shrink-0 px-3.5 py-2 rounded-full text-xs font-bold border transition ${state.suppFilter === sub ? 'bg-gold-500 text-white border-gold-500 shadow-sm' : 'bg-white dark:bg-emeraldDark-900 border-cream-200 dark:border-gold-500/25 hover:border-gold-400'}">${escapeHTML(sub)}</button>
+                `).join('')}
+              </div>
+            ` : ''}
+
+            ${isSalon ? `
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+                ${SALON_PACKAGES.map(pkg => `
+                  <div class="card-hover bento-shadow bg-white dark:bg-emeraldDark-900 rounded-3xl p-4 border border-cream-200 dark:border-gold-500/20 flex gap-3 items-start">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-gold-100 to-amber-50 dark:from-gold-500/20 dark:to-emeraldDark-800 flex items-center justify-center text-3xl shrink-0">${pkg.emoji}</div>
+                    <div class="flex-1">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="font-black text-sm">${escapeHTML(pkg.name)}</span>
+                        <span class="text-[10px] font-bold bg-gold-100 text-gold-800 px-2 py-0.5 rounded-full shrink-0">${escapeHTML(pkg.badge)}</span>
+                      </div>
+                      <p class="text-xs text-bronze-800/70 dark:text-cream-200/70 mt-1">${escapeHTML(pkg.desc)}</p>
+                      <div class="flex items-center justify-between mt-2.5">
+                        <span class="font-black text-gold-600 text-sm">${formatYER(pkg.price)}</span>
+                        <span class="text-[11px] text-bronze-800/60 dark:text-cream-200/60">⏱ ${escapeHTML(pkg.duration)}</span>
+                      </div>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+              <form onsubmit="sendSalonBooking(event)" class="bg-white dark:bg-emeraldDark-900 rounded-3xl p-5 border border-gold-300/40 bento-shadow space-y-3">
+                <h3 class="font-black text-base text-bronze-900 dark:text-gold-200">👑 احجزي موعدكِ في كوافير صبايا إب</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  <input id="bName" required placeholder="الاسم الكامل" class="w-full rounded-xl px-3 py-2.5 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200 dark:border-gold-500/20" />
+                  <input id="bPhone" required placeholder="رقم الجوال" class="w-full rounded-xl px-3 py-2.5 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200 dark:border-gold-500/20" />
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  <select id="bPkg" class="w-full rounded-xl px-3 py-2.5 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200 dark:border-gold-500/20">
+                    ${SALON_PACKAGES.map(pkg => `<option value="${escapeHTML(pkg.name)}">${escapeHTML(pkg.name)} (${formatYER(pkg.price)})</option>`).join('')}
+                  </select>
+                  <input id="bDate" type="date" required class="w-full rounded-xl px-3 py-2.5 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200 dark:border-gold-500/20" />
+                </div>
+                <textarea id="bNotes" rows="2" placeholder="ملاحظات إضافية (اختياري)" class="w-full rounded-xl px-3 py-2 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200 dark:border-gold-500/20"></textarea>
+                <button type="submit" class="w-full py-3 rounded-2xl bg-gradient-to-l from-gold-600 to-gold-500 text-white font-bold text-sm shadow">تأكيد الحجز عبر واتساب 💬</button>
+              </form>
+            ` : tabItems.length === 0 ? `
+              <div class="bg-white dark:bg-emeraldDark-900 rounded-3xl p-8 text-center text-sm border border-cream-200 dark:border-gold-500/20">لا توجد منتجات في هذا القسم حالياً.</div>
+            ` : `
+              <div class="grid ${gridClass} gap-3">
+                ${tabItems.map(p => {
+                  const isFav = state.favs.includes(p.id);
+                  const disc = p.oldPriceYER > p.priceYER ? Math.round((1 - p.priceYER / p.oldPriceYER) * 100) : 0;
+                  return `
+                    <div class="card-hover bento-shadow bg-white dark:bg-emeraldDark-900 rounded-3xl border border-cream-200/80 dark:border-gold-500/20 overflow-hidden flex flex-col">
+                      <div onclick="openProductPage('${p.id}')" class="relative h-40 bg-gradient-to-b from-cream-50 to-cream-100 dark:from-emeraldDark-800 dark:to-emeraldDark-900 flex items-center justify-center cursor-pointer">
+                        ${p.img ? `<img src="${escapeHTML(p.img)}" alt="${escapeHTML(p.name)}" class="w-full h-full object-contain p-3" />` : `<span class="text-5xl">${p.emoji || '✨'}</span>`}
+                        ${disc ? `<span class="absolute bottom-2 right-2 bg-rose-600 text-white text-[10px] font-black px-2 py-0.5 rounded-full">-${disc}%</span>` : ''}
+                        ${p.badge ? `<span class="absolute top-2 right-2 bg-gold-400 text-bronze-900 text-[10px] font-black px-2.5 py-0.5 rounded-full">${escapeHTML(p.badge)}</span>` : ''}
+                        <button onclick="event.stopPropagation(); toggleFav('${p.id}')" class="absolute top-2 left-2 w-8 h-8 rounded-full bg-white/90 dark:bg-emeraldDark-950/80 shadow flex items-center justify-center text-sm">${isFav ? '❤️' : '🤍'}</button>
+                      </div>
+                      <div class="p-3.5 flex flex-col flex-1">
+                        <div class="flex items-center justify-between text-[10px]">
+                          <span class="text-gold-600 font-bold truncate">${escapeHTML(p.brand)}</span>
+                          <span class="text-amber-500 font-bold">★ ${p.rating || 4.9}</span>
+                        </div>
+                        <button onclick="openProductPage('${p.id}')" class="text-right font-bold text-xs sm:text-sm line-clamp-2 mt-1 mb-2.5 hover:text-gold-600">${escapeHTML(p.name)}</button>
+                        <div class="mt-auto">
+                          <div class="flex items-baseline gap-1.5 mb-2.5">
+                            <span class="font-black text-sm text-bronze-900 dark:text-gold-300">${formatYER(p.priceYER)}</span>
+                            ${p.oldPriceYER > p.priceYER ? `<span class="text-[10px] line-through text-bronze-800/40 dark:text-cream-200/40">${formatYER(p.oldPriceYER)}</span>` : ''}
+                          </div>
+                          <button onclick="addToCart('${p.id}')" class="w-full py-2.5 rounded-2xl bg-gradient-to-l from-bronze-900 to-gold-700 dark:from-gold-600 dark:to-gold-500 hover:opacity-95 text-white text-xs font-bold shadow-sm transition">أضيفي للسلة</button>
+                        </div>
+                      </div>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+            `}
+          </section>
+        `}
+
+        ${q ? `
+          <div class="grid ${gridClass} gap-3">
+            ${filteredProducts.map(p => {
+              const isFav = state.favs.includes(p.id);
+              const disc = p.oldPriceYER > p.priceYER ? Math.round((1 - p.priceYER / p.oldPriceYER) * 100) : 0;
+              return `
+                <div class="card-hover bento-shadow bg-white dark:bg-emeraldDark-900 rounded-3xl border border-cream-200/80 dark:border-gold-500/20 overflow-hidden flex flex-col">
+                  <div onclick="openProductPage('${p.id}')" class="relative h-40 bg-gradient-to-b from-cream-50 to-cream-100 dark:from-emeraldDark-800 dark:to-emeraldDark-900 flex items-center justify-center cursor-pointer">
+                    ${p.img ? `<img src="${escapeHTML(p.img)}" alt="${escapeHTML(p.name)}" class="w-full h-full object-contain p-3" />` : `<span class="text-5xl">${p.emoji || '✨'}</span>`}
+                    ${disc ? `<span class="absolute bottom-2 right-2 bg-rose-600 text-white text-[10px] font-black px-2 py-0.5 rounded-full">-${disc}%</span>` : ''}
+                    ${p.badge ? `<span class="absolute top-2 right-2 bg-gold-400 text-bronze-900 text-[10px] font-black px-2.5 py-0.5 rounded-full">${escapeHTML(p.badge)}</span>` : ''}
+                    <button onclick="event.stopPropagation(); toggleFav('${p.id}')" class="absolute top-2 left-2 w-8 h-8 rounded-full bg-white/90 dark:bg-emeraldDark-950/80 shadow flex items-center justify-center text-sm">${isFav ? '❤️' : '🤍'}</button>
+                  </div>
+                  <div class="p-3.5 flex flex-col flex-1">
+                    <div class="flex items-center justify-between text-[10px]">
+                      <span class="text-gold-600 font-bold truncate">${escapeHTML(p.brand)}</span>
+                      <span class="text-amber-500 font-bold">★ ${p.rating || 4.9}</span>
+                    </div>
+                    <button onclick="openProductPage('${p.id}')" class="text-right font-bold text-xs sm:text-sm line-clamp-2 mt-1 mb-2.5 hover:text-gold-600">${escapeHTML(p.name)}</button>
+                    <div class="mt-auto">
+                      <div class="flex items-baseline gap-1.5 mb-2.5">
+                        <span class="font-black text-sm text-bronze-900 dark:text-gold-300">${formatYER(p.priceYER)}</span>
+                        ${p.oldPriceYER > p.priceYER ? `<span class="text-[10px] line-through text-bronze-800/40 dark:text-cream-200/40">${formatYER(p.oldPriceYER)}</span>` : ''}
+                      </div>
+                      <button onclick="addToCart('${p.id}')" class="w-full py-2.5 rounded-2xl bg-gradient-to-l from-bronze-900 to-gold-700 dark:from-gold-600 dark:to-gold-500 hover:opacity-95 text-white text-xs font-bold shadow-sm transition">أضيفي للسلة</button>
+                    </div>
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        ` : ''}
+      `;
+    }
+
+    function renderProductPage() {
+      const p = getAllProducts().find(x => x.id === String(state.selectedProductId));
+      if (!p) {
+        return `<div class="bg-white dark:bg-emeraldDark-900 rounded-3xl p-8 text-center"><div class="font-bold mb-3">المنتج غير موجود</div><button onclick="navigate('home')" class="px-5 py-2 rounded-full bg-gold-500 text-white text-sm font-bold">رجوع للرئيسية</button></div>`;
+      }
+      const isFav = state.favs.includes(p.id);
+      const disc = p.oldPriceYER > p.priceYER ? Math.round((1 - p.priceYER / p.oldPriceYER) * 100) : 0;
+      return `
+        <div class="max-w-3xl mx-auto space-y-4">
+          <div class="flex items-center justify-between">
+            <button onclick="navigate('${state.prevRoute || 'home'}')" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white dark:bg-emeraldDark-900 border border-cream-200 dark:border-gold-500/25 text-xs font-bold shadow-sm hover:border-gold-400 transition">
+              <span>→</span><span>رجوع</span>
+            </button>
+            <span class="text-xs font-bold text-gold-700 dark:text-gold-300 bg-gold-50 dark:bg-emeraldDark-900 px-3 py-1 rounded-full border border-gold-200/60">${escapeHTML(p.category)}</span>
+          </div>
+
+          <div class="bg-white dark:bg-emeraldDark-900 rounded-[28px] border border-cream-200 dark:border-gold-500/20 bento-shadow overflow-hidden grid grid-cols-1 md:grid-cols-2">
+            <div class="relative min-h-[260px] sm:min-h-[340px] bg-gradient-to-b from-cream-50 to-cream-100 dark:from-emeraldDark-800 dark:to-emeraldDark-900 flex items-center justify-center p-6">
+              ${p.img ? `<img src="${escapeHTML(p.img)}" alt="${escapeHTML(p.name)}" class="max-h-72 w-full object-contain" />` : `<span class="text-8xl">${p.emoji || '✨'}</span>`}
+              ${disc ? `<span class="absolute top-4 right-4 bg-rose-600 text-white text-xs font-black px-3 py-1 rounded-full shadow">خصم ${disc}%</span>` : ''}
+              <button onclick="toggleFav('${p.id}')" class="absolute top-4 left-4 w-10 h-10 rounded-full bg-white/95 dark:bg-emeraldDark-950/85 shadow flex items-center justify-center text-lg">${isFav ? '❤️' : '🤍'}</button>
+            </div>
+
+            <div class="p-5 sm:p-6 flex flex-col">
+              <div class="flex items-center justify-between text-xs mb-1.5">
+                <span class="font-bold text-gold-600">${escapeHTML(p.brand)}</span>
+                <span class="text-amber-500 font-bold">★ ${p.rating || 4.9} (${p.reviews || 120} تقييم)</span>
+              </div>
+              <h1 class="font-black text-lg sm:text-xl leading-snug mb-3">${escapeHTML(p.name)}</h1>
+
+              <div class="flex items-baseline gap-2.5 mb-4 pb-4 border-b border-cream-200 dark:border-emeraldDark-800">
+                <span class="font-black text-2xl text-bronze-900 dark:text-gold-300">${formatYER(p.priceYER)}</span>
+                ${p.oldPriceYER > p.priceYER ? `<span class="text-sm line-through text-bronze-800/40 dark:text-cream-200/40">${formatYER(p.oldPriceYER)}</span>` : ''}
+              </div>
+
+              ${p.desc ? `<p class="text-xs sm:text-sm text-bronze-800/80 dark:text-cream-200/80 leading-relaxed mb-4">${escapeHTML(p.desc)}</p>` : ''}
+
+              ${(p.features && p.features.length) ? `
+                <div class="mb-5">
+                  <div class="text-xs font-black text-bronze-900 dark:text-gold-200 mb-2">أبرز المميزات:</div>
+                  <ul class="space-y-1.5">
+                    ${p.features.map(f => `<li class="text-xs text-bronze-800/85 dark:text-cream-200/85 flex items-start gap-2"><span class="text-gold-600 font-bold">✓</span><span>${escapeHTML(f)}</span></li>`).join('')}
+                  </ul>
+                </div>
+              ` : ''}
+
+              <div class="mt-auto flex gap-2.5">
+                <button onclick="addToCart('${p.id}')" class="flex-1 py-3.5 rounded-2xl bg-gradient-to-l from-gold-600 to-gold-500 text-white font-black text-sm shadow-md hover:opacity-95 transition">أضيفي إلى السلة 🛒</button>
+                <button onclick="shareProduct('${p.id}')" class="px-4 rounded-2xl bg-cream-100 dark:bg-emeraldDark-800 border border-cream-200 dark:border-gold-500/25 font-bold text-sm">🔗 مشاركة</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderFavorites() {
+      const favItems = getAllProducts().filter(p => state.favs.includes(p.id));
+      if (favItems.length === 0) {
+        return `<div class="bg-white dark:bg-emeraldDark-900 rounded-3xl p-8 text-center"><div class="text-4xl mb-2">❤️</div><div class="font-bold mb-3">قائمة المفضلة فارغة</div><button onclick="navigate('home')" class="px-5 py-2 rounded-full bg-gold-500 text-white text-sm font-bold">تصفّحي المتجر</button></div>`;
+      }
+      return `
+        <h2 class="font-black text-lg mb-3">المفضلة (${favItems.length})</h2>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+          ${favItems.map(p => `
+            <div class="card-hover bento-shadow bg-white dark:bg-emeraldDark-900 rounded-3xl border border-cream-200 dark:border-gold-500/20 overflow-hidden flex flex-col">
+              <div onclick="openQuickView('${p.id}')" class="relative h-36 bg-cream-50 dark:bg-emeraldDark-800 flex items-center justify-center cursor-pointer">
+                ${p.img ? `<img src="${escapeHTML(p.img)}" alt="${escapeHTML(p.name)}" class="w-full h-full object-contain p-3" />` : `<span class="text-5xl">${p.emoji || '✨'}</span>`}
+                <button onclick="event.stopPropagation(); toggleFav('${p.id}')" class="absolute top-2 left-2 w-8 h-8 rounded-full bg-white/90 shadow flex items-center justify-center text-sm">❤️</button>
+              </div>
+              <div class="p-3 flex flex-col flex-1">
+                <div class="font-bold text-xs line-clamp-2 mb-2">${escapeHTML(p.name)}</div>
+                <div class="mt-auto">
+                  <div class="font-black text-sm text-gold-600 mb-2">${formatYER(p.priceYER)}</div>
+                  <button onclick="addToCart('${p.id}')" class="w-full py-2 rounded-2xl bg-gold-500 text-white text-xs font-bold">أضيفي للسلة</button>
+                </div>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function renderCart() {
+      const products = getAllProducts();
+      let total = 0;
+      const itemsHtml = state.cart.map(item => {
+        const p = products.find(x => x.id === item.id);
+        if (!p) return '';
+        total += p.priceYER * item.qty;
+        return `
+          <div class="flex items-center gap-3 bg-white dark:bg-emeraldDark-900 p-3 rounded-2xl border border-cream-200 dark:border-gold-500/20">
+            <div class="w-14 h-14 rounded-xl bg-cream-50 dark:bg-emeraldDark-800 flex items-center justify-center text-2xl">${p.img ? `<img src="${escapeHTML(p.img)}" class="w-full h-full object-contain p-1" />` : (p.emoji || '✨')}</div>
+            <div class="flex-1">
+              <div class="font-bold text-xs sm:text-sm">${escapeHTML(p.name)}</div>
+              <div class="text-gold-600 font-black text-xs">${formatYER(p.priceYER)}</div>
+            </div>
+            <div class="flex items-center gap-2">
+              <button onclick="updateCartQty('${p.id}', -1)" class="w-7 h-7 rounded-lg bg-cream-100 dark:bg-emeraldDark-800 font-bold">-</button>
+              <span class="text-sm font-bold">${item.qty}</span>
+              <button onclick="updateCartQty('${p.id}', 1)" class="w-7 h-7 rounded-lg bg-cream-100 dark:bg-emeraldDark-800 font-bold">+</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      if (state.cart.length === 0) {
+        return `<div class="bg-white dark:bg-emeraldDark-900 rounded-3xl p-8 text-center"><div class="text-4xl mb-2">🛒</div><div class="font-bold mb-3">السلة فارغة حالياً</div><button onclick="navigate('home')" class="px-5 py-2 rounded-full bg-gold-500 text-white text-sm font-bold">تسوقي الآن</button></div>`;
+      }
+
+      const payments = ['واتساب', 'الكريمي', 'محفظة جوالي', 'محفظة جيب'];
+      return `
+        <h2 class="font-black text-lg mb-3">سلة المشتريات</h2>
+        <div class="space-y-2.5 mb-4">${itemsHtml}</div>
+        <form onsubmit="sendCartOrder(event)" class="bg-white dark:bg-emeraldDark-900 rounded-3xl p-4 border border-cream-200 dark:border-gold-500/20 space-y-3">
+          <div class="flex items-center justify-between font-black text-base"><span>الإجمالي</span><span class="text-gold-600">${formatYER(total)}</span></div>
+          <div class="text-xs font-bold">طريقة الدفع (الرقم الرسمي: ${STORE_PHONE})</div>
+          <div class="grid grid-cols-2 gap-2">
+            ${payments.map(m => `<button type="button" onclick="state.paymentMethod='${m}'; render();" class="py-2 rounded-xl text-xs font-bold border ${state.paymentMethod === m ? 'bg-gold-500 text-white border-gold-500' : 'bg-cream-50 dark:bg-emeraldDark-800 border-cream-200'}">${m}</button>`).join('')}
+          </div>
+          <button type="button" onclick="copyText('${STORE_PHONE}', 'تم نسخ رقم الدفع ${STORE_PHONE}')" class="w-full py-1.5 rounded-xl bg-cream-100 dark:bg-emeraldDark-800 text-xs font-bold">📋 نسخ رقم التحويل: ${STORE_PHONE}</button>
+          <input id="cName" required placeholder="الاسم الكامل" class="w-full rounded-xl px-3 py-2 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200" />
+          <input id="cPhone" required placeholder="رقم الجوال" class="w-full rounded-xl px-3 py-2 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200" />
+          <input id="cAddr" required placeholder="العنوان / المنطقة" class="w-full rounded-xl px-3 py-2 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200" />
+          <button type="submit" class="w-full py-3 rounded-2xl bg-emerald-600 text-white font-bold text-sm shadow">إتمام الطلب عبر واتساب 💬</button>
+        </form>
+      `;
+    }
+
+    function renderAccount() {
+      return `
+        <h2 class="font-black text-lg mb-3">حسابي / لوحة المالك</h2>
+        ${!state.ownerUnlocked ? `
+          <div class="bg-white dark:bg-emeraldDark-900 rounded-3xl p-5 border border-cream-200 dark:border-gold-500/20 max-w-md mx-auto">
+            <div class="font-bold text-sm mb-2">🔐 وضع المالك محمي</div>
+            <p class="text-xs text-bronze-800/70 dark:text-cream-200/70 mb-3">الزوار لا يمكنهم تعديل المتجر. لإضافة منتجات أو تعديل الإعدادات أدخل رمز PIN (الافتراضي: 7775).</p>
+            <div class="flex gap-2">
+              <input id="ownerPinInput" type="password" placeholder="أدخل رمز PIN" class="flex-1 rounded-xl px-3 py-2 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200" />
+              <button onclick="unlockOwner()" class="px-4 py-2 rounded-xl bg-gold-500 text-white font-bold text-sm">دخول</button>
+            </div>
+          </div>
+        ` : `
+          <form onsubmit="addCustomProduct(event)" class="bg-white dark:bg-emeraldDark-900 rounded-3xl p-4 border border-gold-300/40 space-y-2.5 mb-4">
+            <div class="font-black text-sm">➕ إضافة منتج جديد</div>
+            <input id="npName" required placeholder="اسم المنتج" class="w-full rounded-xl px-3 py-2 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200" />
+            <div class="grid grid-cols-2 gap-2">
+              <input id="npPrice" type="number" required placeholder="السعر بالريال" class="rounded-xl px-3 py-2 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200" />
+              <input id="npBrand" placeholder="الماركة" class="rounded-xl px-3 py-2 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200" />
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <select id="npCat" class="rounded-xl px-3 py-2 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200">
+                ${CATEGORIES.map(c => `<option value="${c.id}">${c.name}</option>`).join('')}
+              </select>
+              <input id="npEmoji" placeholder="إيموجي (مثلاً 💄)" class="rounded-xl px-3 py-2 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200" />
+            </div>
+            <input id="npImg" placeholder="رابط الصورة (اختياري)" class="w-full rounded-xl px-3 py-2 text-sm bg-cream-50 dark:bg-emeraldDark-800 border border-cream-200" />
+            <button type="submit" class="w-full py-2.5 rounded-xl bg-gold-500 text-white font-bold text-sm">حفظ المنتج</button>
+          </form>
+
+          <div class="bg-white dark:bg-emeraldDark-900 rounded-3xl p-4 border border-cream-200 dark:border-gold-500/20">
+            <div class="font-bold text-sm mb-2">المنتجات المضافة (${state.customProducts.length})</div>
+            ${state.customProducts.map(p => `
+              <div class="flex items-center justify-between py-2 border-b border-cream-200/60 last:border-0 text-xs">
+                <span>${p.emoji} ${escapeHTML(p.name)} — <b>${formatYER(p.priceYER)}</b></span>
+                <button onclick="deleteCustomProduct('${p.id}')" class="text-rose-500 font-bold">حذف</button>
+              </div>
+            `).join('') || '<div class="text-xs text-bronze-800/60">لا توجد منتجات مضافة بعد.</div>'}
+          </div>
+        `}
+      `;
+    }
+
+    function render() {
+      const root = document.getElementById('appRoot');
+      if (state.route === 'home') root.innerHTML = renderHome();
+      else if (state.route === 'product') root.innerHTML = renderProductPage();
+      else if (state.route === 'category') root.innerHTML = renderCategoryPage();
+      else if (state.route === 'categories') root.innerHTML = renderCategories();
+      else if (state.route === 'cart') root.innerHTML = renderCart();
+      else if (state.route === 'favorites') root.innerHTML = renderFavorites();
+      else if (state.route === 'account') root.innerHTML = renderAccount();
+    }
+
+    applyTheme();
+    if (LOGO_URL) {
+      const logoEl = document.getElementById('headerLogo');
+      if (logoEl) logoEl.innerHTML = `<div class="w-full h-full rounded-full bg-emeraldDark-900 dark:bg-cream-50 p-0.5 flex items-center justify-center overflow-hidden"><img src="${escapeHTML(LOGO_URL)}" alt="شعار صبايا إب" class="w-full h-full rounded-full object-cover" /></div>`;
+    }
+    updateCartBadge();
+    render();
+    setInterval(() => {
+      if (state.route === 'home') {
+        state.slideIdx = (state.slideIdx + 1) % BANNERS.length;
+        render();
+      }
+    }, 5000);
+  </script>
+</body>
+</html>
